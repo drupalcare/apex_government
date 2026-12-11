@@ -1,3 +1,4 @@
+# cspell:ignore offcanvas
 name: 'APEX Government'
 type: theme
 description: 'Sub-theme of APEX Theme for public agencies and service portals.'
@@ -11,6 +12,7 @@ php: 8.3
 
 libraries:
   - apex_government/global
+  - apex_government/scheme
 
 # The 28 regions of apex_theme, declared again because Drupal does not
 # inherit regions from a base theme.

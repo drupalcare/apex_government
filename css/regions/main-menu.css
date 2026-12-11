@@ -1,0 +1,29 @@
+/**
+ * @file
+ * APEX Government: the main menu (in the primary navigation bar), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/government/v001/home.html (.apex-nav-primary).
+ * Verdicts (CSS-10): SUB; the spacing uses the variables apex_menu reads (CSS-94);
+ * no APEX setting gives the label weight or the underline. The underline color
+ * is in css/scheme/apex_government-scheme.css (CSS-87); the start alignment is
+ * the block setting menu__alignment, written by mockup_frame.py.
+ */
+
+@layer apex.subtheme {
+  /* The arrow right after its label (28px), and 44px between labels (mockup 45px): 28px gap plus APEX's own 8px label padding on each side, as in the mockup. */
+  .hx-sc-main-menu {
+    --apex-menu-toggler-size: calc(var(--apex-px24) + var(--apex-px4));
+    --apex-menu-toggler-icon-size: var(--apex-px16);
+  }
+
+  .hx-sc-main-menu .apex-menu__menubar {
+    gap: calc(var(--apex-px24) + var(--apex-px4));
+  }
+
+  /* Semibold labels and a 4px underline on the current page, as in the mockup. */
+  .hx-sc-main-menu .apex-menu__link {
+    border-width: 0 0 var(--apex-px4);
+    border-style: solid;
+    font-weight: var(--apex-font-semibold);
+  }
+}

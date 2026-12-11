@@ -1,0 +1,36 @@
+/**
+ * @file
+ * APEX Government: color declarations of the theme's own CSS (website rule CSS-87).
+ *
+ * Only the scheme's own variables are read here; no color value and no new
+ * color variable (CSS-98). Attached last, as the apex_government/scheme library.
+ */
+
+/* The logo tile (css/regions/header.css sets its size): the scheme's light ink. */
+.hx-sc-site-logo .apex-branding__logo-svg {
+  background-color: var(--apex-scheme-ink-light);
+}
+
+/* Main menu underline (css/regions/main-menu.css sets its width): none, and the
+   scheme's secondary seed on the current page, as the mockup draws it. */
+.hx-sc-main-menu :where(.apex-menu__link) {
+  border-color: transparent;
+}
+
+.hx-sc-main-menu [aria-current="page"],
+.hx-sc-main-menu :where(.is-active > .apex-menu__link) {
+  border-color: transparent transparent var(--apex-scheme-secondary);
+}
+
+/* The search button: filled in the header region's button roles, as the mockup draws it. */
+.hx-sc-search .apex-search-box__submit {
+  color: var(--r-button-text);
+  border-color: var(--r-button-background);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-search .apex-search-box__submit:where(:hover) {
+  color: var(--r-button-text-hover);
+  border-color: var(--r-button-background-hover);
+  background-color: var(--r-button-background-hover);
+}

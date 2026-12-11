@@ -1,0 +1,43 @@
+/**
+ * @file
+ * APEX Government: the footer columns (headings, menus, social links), layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/government/v001/home.html (.apex-footer .foot).
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, Government's own look; APEX has no setting for the footer
+ * heading size or a menu shown as a column. The column widths are the APEX setting
+ * layout__footer_3col, written by mockup-to-spec.py. The contact lines' icon size is
+ * a Paragraphs Bundles field, never CSS (the icon list in Paragraphs Bundles replaces them).
+ */
+
+@layer apex.subtheme {
+  /* Column headings: the APEX lg text size (20px at desktop), medium, in the body font, 6px above the first line, as in the mockup. */
+  :where(.hx-sc-footer-block, .hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government, .hx-sc-social-links) h2 {
+    margin: 0 0 var(--apex-px6);
+    font-family: inherit;
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-medium);
+  }
+
+  /* The two footer menus: one link per line, 40px lines, the icon right before its words, as in the mockup. */
+  :where(.hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government) .apex-menu__menubar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  :where(.hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government) .apex-menu__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+  }
+
+  /* Social links: small icons beside their names, side by side, as in the mockup. */
+  .hx-sc-social-links .apex-social__list {
+    justify-content: flex-start;
+    gap: var(--apex-px24);
+  }
+
+  .hx-sc-social-links .apex-social__icon {
+    inline-size: var(--apex-px16);
+    block-size: var(--apex-px16);
+  }
+}
