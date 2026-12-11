@@ -34,10 +34,23 @@
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px24);
+    padding-inline: 0;
   }
 
   .hx-sc-social-links .apex-social__icon {
     inline-size: var(--apex-px16);
     block-size: var(--apex-px16);
+  }
+
+  /* A 5px line along the top of the footer, as in the mockup (color: css/scheme/apex_government-scheme.css). */
+  .apex-footer {
+    border-block-start: calc(var(--apex-px4) + var(--apex-border-thin)) solid;
+  }
+
+  /* Footer columns 1.6fr, 1fr and 1fr from APEX's 992px footer breakpoint, as in the mockup; APEX's presets are whole numbers. */
+  @media (min-width: 62rem) {
+    .apex-footer__inner.apex-grid {
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr);
+    }
   }
 }

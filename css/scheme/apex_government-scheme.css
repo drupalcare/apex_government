@@ -34,3 +34,8 @@
   border-color: var(--r-button-background-hover);
   background-color: var(--r-button-background-hover);
 }
+
+/* The line along the top of the footer: the region's button color, as in the mockup. */
+.apex-footer {
+  border-color: var(--r-button-background);
+}
