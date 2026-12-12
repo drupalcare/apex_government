@@ -4,21 +4,13 @@
  *
  * Markup: built by js/step-tracker.js from the page's bare <ol>; every class
  * here is added by that script, so without JavaScript nothing changes.
+ * The step header and the "Show all steps" button are in css/pb/step-tracker.css
+ * (Paragraphs Bundles resets buttons outside any layer).
  * Colors are not here: the scheme file sets them (CSS-87, CSS-98). The line
  * beside the steps uses currentColor until the scheme gives it a color.
  */
 
 @layer apex.subtheme {
-  .apex-gov-steps__all {
-    margin-block-end: var(--apex-px16);
-    cursor: pointer;
-    font: inherit;
-    font-weight: var(--apex-font-medium);
-    min-block-size: var(--apex-px48);
-    min-inline-size: var(--apex-px48);
-    padding-inline: var(--apex-px16);
-  }
-
   .apex-gov-steps {
     margin: 0;
     padding: 0;
@@ -34,24 +26,6 @@
 
   .apex-gov-steps__step:last-child {
     padding-block-end: 0;
-  }
-
-  .apex-gov-steps__header {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    margin: 0;
-    padding: 0;
-    column-gap: var(--apex-px16);
-    text-align: start;
-    border: 0;
-    font: inherit;
-    inline-size: 100%;
-    min-block-size: var(--apex-px48);
-  }
-
-  button.apex-gov-steps__header {
-    cursor: pointer;
   }
 
   .apex-gov-steps__label {
@@ -85,12 +59,6 @@
     margin-block-end: 0;
   }
 
-  .apex-gov-steps__all:focus-visible,
-  .apex-gov-steps__header:focus-visible {
-    outline: var(--apex-border-thick) solid currentColor;
-    outline-offset: var(--apex-px4);
-  }
-
   /* Closed steps hide on screen only; a printed page shows every step. */
   @media screen {
     .apex-gov-steps__panel--closed {
@@ -99,7 +67,6 @@
   }
 
   @media print {
-    .apex-gov-steps__all,
     .apex-gov-steps__state {
       display: none;
     }

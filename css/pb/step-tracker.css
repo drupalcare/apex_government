@@ -1,0 +1,53 @@
+/**
+ * @file
+ * APEX Government: the step-by-step's buttons, restated after the Paragraphs Bundles reset.
+ *
+ * Paragraphs Bundles resets every link and button in its paragraphs with
+ * `all: unset`, outside any cascade layer, at specificity 0,1,1
+ * (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99). A layered rule
+ * cannot win against it, so the "Show all steps" button and the step header
+ * (a button, or a div when the steps do not toggle) live here, also outside a
+ * layer, naming the PB class (CSS-88 exception; 0,2,0).
+ * The reset keeps `cursor: pointer` and `outline: revert` on buttons; the
+ * focus ring is restated below. The rest of the step layout:
+ * css/components/step-tracker.css. Colors: css/scheme/apex_government-scheme.css.
+ */
+
+.paragraphs-bundles .apex-gov-steps__all {
+  display: inline-block;
+  margin-block-end: var(--apex-px16);
+  padding-inline: var(--apex-px16);
+  cursor: pointer;
+  text-align: center;
+  border: 0;
+  font: inherit;
+  font-weight: var(--apex-font-medium);
+  min-block-size: var(--apex-px48);
+  min-inline-size: var(--apex-px48);
+}
+
+.paragraphs-bundles .apex-gov-steps__header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  column-gap: var(--apex-px16);
+  text-align: start;
+  border: 0;
+  font: inherit;
+  inline-size: 100%;
+  min-block-size: var(--apex-px48);
+}
+
+.apex-gov-steps__all:focus-visible,
+.apex-gov-steps__header:focus-visible {
+  outline: var(--apex-border-thick) solid currentColor;
+  outline-offset: var(--apex-px4);
+}
+
+@media print {
+  .paragraphs-bundles .apex-gov-steps__all {
+    display: none;
+  }
+}
