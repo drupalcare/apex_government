@@ -59,3 +59,36 @@
 .apex-gov-task-finder__link:hover {
   color: var(--r-link-hover);
 }
+
+/* Service-page step-by-step (css/components/step-tracker.css sets its layout). */
+.apex-gov-steps__step {
+  border-inline-start-color: var(--r-border);
+}
+
+.apex-gov-steps__header {
+  color: var(--r-heading);
+  background-color: transparent;
+}
+
+.apex-gov-steps__label {
+  color: var(--r-text);
+}
+
+.apex-gov-steps__state {
+  color: var(--r-link);
+}
+
+.apex-gov-steps__all {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.apex-gov-steps__all:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+.apex-gov-steps__all:focus-visible,
+.apex-gov-steps__header:focus-visible {
+  outline-color: var(--apex-focus-ring-color);
+}

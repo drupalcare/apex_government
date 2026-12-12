@@ -25,3 +25,15 @@ task_finder:
       css/components/task-finder.css: {}
   dependencies:
     - apex_government/global
+
+# Service-page step-by-step (feature GV2); the script acts only on service pages.
+step_tracker:
+  css:
+    theme:
+      css/components/step-tracker.css: {}
+  js:
+    js/step-tracker.js: {}
+  dependencies:
+    - apex_government/global
+    - core/drupal
+    - core/once
