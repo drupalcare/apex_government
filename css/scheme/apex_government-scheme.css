@@ -39,3 +39,23 @@
 .apex-footer {
   border-color: var(--r-button-background);
 }
+
+/* Front-page task finder (css/components/task-finder.css sets its layout). */
+.apex-gov-task-finder__button {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.apex-gov-task-finder__button:hover,
+.apex-gov-task-finder__button:focus-visible {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+.apex-gov-task-finder__link {
+  color: var(--r-link);
+}
+
+.apex-gov-task-finder__link:hover {
+  color: var(--r-link-hover);
+}

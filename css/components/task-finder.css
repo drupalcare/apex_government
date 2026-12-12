@@ -1,0 +1,73 @@
+/**
+ * @file
+ * APEX Government: the front-page task finder, layout and type only.
+ *
+ * Markup: templates/partials/_task-finder.html.twig. Colors are not here:
+ * the scheme file sets them (CSS-87, CSS-98).
+ */
+
+@layer apex.subtheme {
+  .apex-gov-task-finder {
+    display: grid;
+    gap: var(--apex-px16);
+  }
+
+  .apex-gov-task-finder__title,
+  .apex-gov-task-finder__subtitle {
+    margin: 0;
+  }
+
+  .apex-gov-task-finder__subtitle {
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-semibold);
+  }
+
+  .apex-gov-task-finder__label {
+    display: block;
+    margin-block-end: var(--apex-px8);
+    font-weight: var(--apex-font-medium);
+  }
+
+  .apex-gov-task-finder__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--apex-px8);
+  }
+
+  .apex-gov-task-finder__input {
+    flex: 1 1 calc(var(--apex-px32) * 6);
+    min-block-size: var(--apex-px48);
+  }
+
+  .apex-gov-task-finder__button {
+    cursor: pointer;
+    font-weight: var(--apex-font-medium);
+    min-block-size: var(--apex-px48);
+    min-inline-size: var(--apex-px48);
+    padding-inline: var(--apex-px24);
+  }
+
+  .apex-gov-task-finder__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--apex-px8);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .apex-gov-task-finder__link {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: var(--apex-px48);
+    padding-inline: var(--apex-px16);
+    border: var(--apex-border-thin) solid currentColor;
+  }
+
+  .apex-gov-task-finder__input:focus-visible,
+  .apex-gov-task-finder__button:focus-visible,
+  .apex-gov-task-finder__link:focus-visible {
+    outline: var(--apex-border-thick) solid currentColor;
+    outline-offset: var(--apex-px4);
+  }
+}

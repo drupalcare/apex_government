@@ -1,0 +1,20 @@
+{#
+/**
+ * @file
+ * APEX Government page: the front-page task finder.
+ *
+ * Extends apex_theme's page.html.twig and overrides one block, slot_hero:
+ * the parent's hero, then the task finder. The finder's variables
+ * (apex_government_search_action, apex_government_popular_tasks) are set by
+ * apex_subtheme_helper's ApexGovernment::preprocessPage() on the front page
+ * only, so interior pages print nothing extra.
+ */
+#}
+{% extends '@apex_theme/layout/page.html.twig' %}
+
+{% block slot_hero %}
+  {{ parent() }}
+  {% if apex_government_search_action or apex_government_popular_tasks %}
+    {{ include('@apex_government/partials/_task-finder.html.twig') }}
+  {% endif %}
+{% endblock %}

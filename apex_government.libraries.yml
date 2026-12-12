@@ -17,3 +17,11 @@ scheme:
       css/scheme/apex_government-scheme.css: {}
   dependencies:
     - apex_government/global
+
+# Front-page task finder (feature GV1), attached by partials/_task-finder.html.twig.
+task_finder:
+  css:
+    theme:
+      css/components/task-finder.css: {}
+  dependencies:
+    - apex_government/global

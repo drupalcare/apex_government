@@ -1,0 +1,34 @@
+{#
+/**
+ * @file
+ * APEX Government: the front-page task finder (no JavaScript).
+ *
+ * Variables (front page only, from ApexGovernment::preprocessPage()):
+ * - apex_government_search_action: search page URL, or NULL (form omitted).
+ * - apex_government_popular_tasks: list of {label, url}, max 8 (list omitted
+ *   when empty).
+ */
+#}
+{{ attach_library('apex_government/task_finder') }}
+<section class="apex-gov-task-finder" aria-labelledby="apex-gov-task-finder-title">
+  <h2 id="apex-gov-task-finder-title" class="apex-gov-task-finder__title">{{ 'What do you need to do?'|t }}</h2>
+  {% if apex_government_search_action %}
+    <form class="apex-gov-task-finder__form" role="search" action="{{ apex_government_search_action }}" method="get">
+      <label class="apex-gov-task-finder__label" for="apex-gov-task-finder-keys">{{ 'Search services and information'|t }}</label>
+      <div class="apex-gov-task-finder__row">
+        <input class="apex-gov-task-finder__input apex-input" type="search" id="apex-gov-task-finder-keys" name="keys" autocomplete="off">
+        <button class="apex-gov-task-finder__button" type="submit">{{ 'Search'|t }}</button>
+      </div>
+    </form>
+  {% endif %}
+  {% if apex_government_popular_tasks %}
+    <nav class="apex-gov-task-finder__tasks" aria-labelledby="apex-gov-task-finder-tasks-title">
+      <h3 id="apex-gov-task-finder-tasks-title" class="apex-gov-task-finder__subtitle">{{ 'Popular tasks'|t }}</h3>
+      <ul class="apex-gov-task-finder__list">
+        {% for task in apex_government_popular_tasks %}
+          <li class="apex-gov-task-finder__item"><a class="apex-gov-task-finder__link" href="{{ task.url }}">{{ task.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  {% endif %}
+</section>
