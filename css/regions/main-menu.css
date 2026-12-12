@@ -10,14 +10,16 @@
  */
 
 @layer apex.subtheme {
-  /* The arrow right after its label (28px), and 44px between labels (mockup 45px): 28px gap plus APEX's own 8px label padding on each side, as in the mockup. */
+  /* The arrow right after its label (28px), labels with no side padding, and the items spread across the whole bar with at least 24px between them, so all eight fit on one row at 1440 as in the mockup. */
   .hx-sc-main-menu {
     --apex-menu-toggler-size: calc(var(--apex-px24) + var(--apex-px4));
     --apex-menu-toggler-icon-size: var(--apex-px16);
+    --apex-menu-padding-inline: 0;
   }
 
   .hx-sc-main-menu .apex-menu__menubar {
-    gap: calc(var(--apex-px24) + var(--apex-px4));
+    gap: var(--apex-px24);
+    justify-content: space-between;
   }
 
   /* Semibold labels and a 4px underline on the current page, as in the mockup. */
