@@ -12,4 +12,16 @@
     justify-content: flex-start;
     gap: 0 var(--apex-px24);
   }
+
+  /* Rows of 40px with no APEX link padding (they measured 50px), all labels regular weight (Home measured 700). */
+  :where(.hx-sc-menu-block-footer-menu),
+  :where(.hx-sc-menu-block-footer-menu) .apex-menu {
+    --apex-menu-padding-block: 0;
+  }
+
+  .hx-sc-menu-block-footer-menu .apex-menu__link {
+    align-items: center;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+    font-weight: var(--apex-font-normal);
+  }
 }

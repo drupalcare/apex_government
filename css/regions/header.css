@@ -32,15 +32,34 @@
   }
 
   /* The search field and its button on one line, 48px high, square, as in the mockup. */
+  /* The search block may shrink in the header row (APEX sets flex-shrink: 0 on every header child). */
+  .apex-header__inner > .hx-sc-search {
+    flex-shrink: 1;
+  }
+
+  /* At most 420 wide; on a phone the field shrinks so the form never passes the screen edge (mockup: flex: 1, min-width: 0). */
   .hx-sc-search .apex-search-block-form {
     display: flex;
     align-items: stretch;
+    inline-size: calc(var(--apex-px32) * 13 + var(--apex-px4));
+    max-inline-size: 100%;
   }
 
   .hx-sc-search .apex-search-box__input {
-    inline-size: calc(var(--apex-px32) * 10 + var(--apex-px8));
+    inline-size: 100%;
     block-size: var(--apex-px48);
     border-radius: var(--apex-radius-none);
+  }
+
+  /* No gap between field and button, and no space under the field (APEX's form item margin): the form is 420 wide and 48 high, as in the mockup. */
+  .hx-sc-search .apex-search-block-form {
+    gap: 0;
+  }
+
+  .hx-sc-search :where(.form-item) {
+    flex: 1 1 auto;
+    min-inline-size: 0;
+    margin: 0;
   }
 
   /* Drupal's form actions wrapper, which the block has no class of its own for: no line or space above the button. */
@@ -52,7 +71,7 @@
 
   .hx-sc-search .apex-search-box__submit {
     block-size: var(--apex-px48);
-    padding-inline: var(--apex-px24);
+    padding-inline: var(--apex-px20);
     border-radius: var(--apex-radius-none);
     font-weight: var(--apex-font-medium);
   }

@@ -1,0 +1,14 @@
+/**
+ * @file
+ * APEX Government: the contact lines in the first footer column (icon rows), layout only.
+ *
+ * Source: the approved mockup, mockups/view/government/v001/home.html (.foot a: 40px rows).
+ * In css/pb/ because it overrides Paragraphs Bundles' own styles, which sit
+ * outside the cascade layers (website rule CSS-88); every selector names a Paragraphs Bundles class.
+ */
+
+/* Each contact line is 40px high with its icon and words centred on it (the rows measured 25px). */
+.hx-sc-footer-block .hx-sc-band-icon .pb-content__full {
+  align-items: center;
+  min-block-size: calc(2rem + 0.5rem);
+}

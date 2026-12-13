@@ -11,11 +11,11 @@
  */
 
 @layer apex.subtheme {
-  /* Column headings: the APEX lg text size (20px at desktop), medium, in the body font, 6px above the first line, as in the mockup. */
+  /* Column headings: 20px (fixed; the APEX lg size follows the base size and gave 22.5px), medium, in the body font, 6px above the first line, as in the mockup. */
   :where(.hx-sc-footer-block, .hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government, .hx-sc-social-links) h2 {
     margin: 0 0 var(--apex-px6);
     font-family: inherit;
-    font-size: var(--apex-text-lg);
+    font-size: var(--apex-px20);
     font-weight: var(--apex-font-medium);
   }
 
@@ -26,7 +26,14 @@
     gap: 0;
   }
 
+  /* No link padding of APEX's menu, so the 40px line is the whole row (it measured 50px). */
+  :where(.hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government),
+  :where(.hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government) .apex-menu {
+    --apex-menu-padding-block: 0;
+  }
+
   :where(.hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government) .apex-menu__link {
+    align-items: center;
     min-block-size: calc(var(--apex-px32) + var(--apex-px8));
   }
 
@@ -37,9 +44,31 @@
     padding-inline: 0;
   }
 
+  /* The icon is 1.15em with .45em before the name, 40px lines, no underline, as in the mockup. */
+  .hx-sc-social-links .apex-social__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+    text-decoration: none;
+  }
+
+  .hx-sc-social-links .apex-social__link:hover {
+    text-decoration: underline;
+  }
+
   .hx-sc-social-links .apex-social__icon {
-    inline-size: var(--apex-px16);
-    block-size: var(--apex-px16);
+    inline-size: 1.15em;
+    block-size: 1.15em;
+  }
+
+  /* Links of the contact block: no underline until hover, as in the mockup. */
+  .hx-sc-footer-block a {
+    text-decoration: none;
+  }
+
+  .hx-sc-footer-block a:hover {
+    text-decoration: underline;
   }
 
   /* A 5px line along the top of the footer, as in the mockup (color: css/scheme/apex_government-scheme.css). */
@@ -51,6 +80,7 @@
   @media (min-width: 62rem) {
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: calc(var(--apex-px24) + var(--apex-px4));
     }
   }
 }

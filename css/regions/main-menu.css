@@ -15,6 +15,7 @@
     --apex-menu-toggler-size: calc(var(--apex-px24) + var(--apex-px4));
     --apex-menu-toggler-icon-size: var(--apex-px16);
     --apex-menu-padding-inline: 0;
+    --apex-menu-padding-block: 0;
   }
 
   .hx-sc-main-menu .apex-menu__menubar {
@@ -22,10 +23,29 @@
     justify-content: space-between;
   }
 
-  /* Semibold labels and a 4px underline on the current page, as in the mockup. */
+  /* Regular labels, semibold on the current page only, and a 4px underline on the current page; 52px high with no padding, as in the mockup. */
   .hx-sc-main-menu .apex-menu__link {
+    align-items: center;
+    min-block-size: calc(var(--apex-px48) + var(--apex-px4));
     border-width: 0 0 var(--apex-px4);
     border-style: solid;
+    font-weight: var(--apex-font-normal);
+  }
+
+  .hx-sc-main-menu .apex-menu__link[aria-current="page"],
+  .hx-sc-main-menu :where(.is-active > .apex-menu__link) {
     font-weight: var(--apex-font-semibold);
+  }
+
+  /* Below the fold the menu button is a compact control (71px wide in the mockup), not APEX's full-width bar
+   * (apex_menu apex-menu-standard.css sets the wrapper and button to inline-size 100%). Hidden above the fold by APEX. */
+  .hx-sc-main-menu .apex-menu__mobile,
+  .hx-sc-main-menu .mobile-menubar-toggler-button {
+    inline-size: auto;
+  }
+
+  /* The mockup's menu button starts the bar on the left (x16); APEX's wrapper ends it (justify-content: flex-end). */
+  .hx-sc-main-menu .apex-menu__mobile {
+    align-self: flex-start;
   }
 }

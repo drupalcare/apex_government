@@ -7,10 +7,14 @@
  * padding setting (width__region_padding_inline_*) is one fixed value or a
  * fluid scale that stays at 16px, not steps. This sets the variable APEX's
  * regions read (--apex-region-padding-inline, apex_theme/css/base/apex-tokens.css),
- * inside the page only (.apex-page). Below 48rem APEX's own fluid value stays.
+ * inside the page only (.apex-page). Below 48rem 16px, as in the mockup (APEX's own fluid value is about 10px on a phone).
  */
 
 @layer apex.subtheme {
+  .apex-page {
+    --apex-region-padding-inline: var(--apex-px16);
+  }
+
   @media (min-width: 48rem) {
     .apex-page {
       --apex-region-padding-inline: var(--apex-px24);
