@@ -60,6 +60,13 @@
     min-block-size: var(--apex-px48);
   }
 
+  /* The open phone list: 44px rows, as in the mockup (the 52px row is the desktop bar's). */
+  @media (max-width: 61.99rem) {
+    .hx-sc-main-menu .apex-menu__link {
+      min-block-size: calc(var(--apex-px48) - var(--apex-px4));
+    }
+  }
+
   /* Labels 17px (the mockup's 1.0625rem), 16px between 62rem and 80rem. */
   @media (min-width: 62rem) and (max-width: 79.99rem) {
     .hx-sc-main-menu .apex-menu__link {
