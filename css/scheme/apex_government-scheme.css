@@ -1,3 +1,4 @@
+/* cspell:ignore vvjf */
 /**
  * @file
  * APEX Government: color declarations of the theme's own CSS (website rule CSS-87).
@@ -91,4 +92,88 @@
 .apex-gov-steps__all:focus-visible,
 .apex-gov-steps__header:focus-visible {
   outline-color: var(--apex-focus-ring-color);
+}
+
+/* ---- Home page content sections (css/pb/sections.css sets their layout) ----
+   Grounds are the mockup's: navy bands (project sheet, closing band), tint bands
+   (topic shelf, meeting cards), the street notice on the accent. Only the scheme's
+   own seeds are read (CSS-98); the tint is the secondary seed mixed into the light ink. */
+.hx-sc-callout-alert-strip,
+.hx-sc-callout-alert-strip > .pb-ui-inner {
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --pb-tx: var(--apex-scheme-ink-light);
+  --pb-alert-state-color: var(--apex-scheme-accent);
+  --pb-sl-card-bg: var(--apex-scheme-accent);
+
+  color: var(--apex-scheme-ink-light);
+  background-color: var(--apex-scheme-accent);
+}
+
+.hx-sc-gallery-carousel-shelf,
+.hx-sc-rows-vvjf-hand {
+  --r-background: color-mix(in sRGB, var(--apex-scheme-secondary) 10%, var(--apex-scheme-ink-light));
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: color-mix(in sRGB, var(--apex-scheme-secondary) 80%, var(--apex-scheme-primary));
+  --r-link-hover: var(--apex-scheme-primary);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-primary) 25%, var(--apex-scheme-ink-light));
+  --r-button-background: var(--apex-scheme-secondary);
+  --r-button-text: var(--apex-scheme-ink-light);
+  --r-button-background-hover: var(--apex-scheme-primary);
+  --r-button-text-hover: var(--apex-scheme-ink-light);
+  --pb-tx: var(--r-text);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+}
+
+.hx-sc-band-image-background-side-sheet,
+.hx-sc-prose-simple-action-band {
+  --r-background: var(--apex-scheme-primary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-link-hover: var(--apex-scheme-ink-light);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 30%, var(--apex-scheme-primary));
+  --r-button-background: var(--apex-scheme-secondary);
+  --r-button-text: var(--apex-scheme-ink-light);
+  --r-button-background-hover: var(--apex-scheme-ink-light);
+  --r-button-text-hover: var(--apex-scheme-primary);
+  --pb-tx: var(--r-text);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+}
+
+.hx-sc-prose-simple-action-band a {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-prose-simple-action-band a:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+.hx-sc-features-two-columns-hero-text .pb-hero__button {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-features-two-columns-hero-text .pb-hero__button:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+.hx-sc-features-two-columns-hero-text .pb-col-right :is(dl, dd) {
+  border-color: var(--r-border);
+}
+
+.hx-sc-band-tabs-dock .pb-tabs__tablist {
+  background-color: var(--apex-scheme-primary);
 }

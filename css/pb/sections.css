@@ -1,0 +1,394 @@
+/* cspell:ignore vvjf */
+/**
+ * @file
+ * APEX Government: the home page content sections, layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/government/v001/home.html
+ * (rules for #pb-alert-10, #pb-hero-11, .gov-today, #pb-carousel-15,
+ * #pb-slideshow-16, #pb-image-background-17, #pb-tabs-19, .gov-band, and the
+ * phone blocks at 48rem and 62rem).
+ * Colors are not here: css/scheme/apex_government-scheme.css sets them (CSS-87, CSS-98).
+ * Outside any layer on purpose: Paragraphs Bundles' own CSS is outside any layer and resets links and
+ * buttons inside `.paragraphs-bundles` with `all: unset`
+ * (paragraphs_bundles/css/paragraphs-bundles-base.css:93-99), so a layered rule would lose.
+ * CSS-88 exception for css/pb/ (round 2): each rule that overrides a Paragraphs Bundles (PB) or
+ * APEX pattern rule repeats that rule's own PB classes plus the section class, so it is one
+ * class stronger and every selector names a PB class. The PB rule it beats is cited at each block
+ * (module paths below are relative to apex/modules/apex_patterns/css/ for pb-sl-*, and to
+ * paragraphs_bundles/modules/paragraphs_bundles_patterns/patterns/ for the four pb-pattern files).
+ * Tokens: --apex-px8/12/16/24/32/48 (apex_theme css/base/apex-variables.css:105-114),
+ * --apex-font-medium (apex-variables.css:89), --apex-border-thin (apex-variables.css:600).
+ */
+
+/*
+ * Street notice (pb-sl-alert--strip). Beats patterns/pb-sl-alert/pb-sl-alert--strip.css:
+ * the card frame (:7-16), the tinted top cell (:18-27), the title (:87-98, and :100 and the
+ * phone rules :113 and :138 with :has(), 8 classes), the paragraph (:104) and the grid
+ * columns (:124-126, 7 classes); also pb-sl-alert.css:15-17. One icon cell, one title, one line.
+ */
+.paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip {
+  padding: 0;
+  border: 0;
+}
+
+.paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip > .pb-ui-inner:has(> .pb-alert--top) {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip .pb-alert--top {
+  grid-area: 1 / 1;
+  padding: 10px 10px 10px 14px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip > .pb-ui-inner:has(.pb-alert__content) .pb-alert__content > .pb-content__title {
+  grid-area: 1 / 2;
+  align-self: auto;
+  margin: 0;
+  padding: 10px 16px 0 0;
+  font-size: 1.0625rem;
+  font-weight: var(--apex-font-medium);
+  line-height: 1.3;
+}
+
+.paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip .pb-alert__content [class*="hx-it-"] {
+  grid-area: 2 / 2;
+  padding: 0 16px 10px 0;
+}
+
+.paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip .pb-alert__content p {
+  font-size: 1.0625rem;
+}
+
+@media (min-width: 62rem) {
+  .paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip > .pb-ui-inner:has(> .pb-alert--top) {
+    grid-template-columns: auto auto minmax(0, 1fr);
+  }
+
+  .paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip > .pb-ui-inner:has(.pb-alert__content) .pb-alert__content > .pb-content__title {
+    padding-block: 10px;
+  }
+
+  .paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip .pb-alert__content [class*="hx-it-"] {
+    grid-area: 1 / 3;
+    padding-block: 10px;
+  }
+}
+
+/*
+ * First screen. Beats pb-sl-two-col--hero-text.css:28-37 (text box: margin, padding, radius,
+ * 5 classes) and :39-43 (heading: 2xl, bold, 4 classes).
+ */
+.paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero .pb-hero__text-inner:not(.pb-u-shadow--4, .pb-u-shadow--2) {
+  display: block;
+  max-inline-size: none;
+  margin: 0;
+  padding: 20px;
+  border-radius: 0;
+}
+
+.paragraphs-bundles.pb-sl-two-col.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero__text-inner .pb-content__title {
+  margin: 0;
+  font-size: clamp(2.25rem, 1.6rem + 2vw, 3rem);
+  font-weight: var(--apex-font-medium);
+  line-height: 1.2;
+}
+
+.hx-sc-features-two-columns-hero-text .pb-hero__text-inner p {
+  margin-block: 14px 18px;
+  font-size: 1.125rem;
+}
+
+.hx-sc-features-two-columns-hero-text .pb-hero__action {
+  margin-block: 0;
+}
+
+.hx-sc-features-two-columns-hero-text .pb-hero__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 20px;
+  text-decoration: none;
+  font-size: 1.375rem;
+  font-weight: var(--apex-font-medium);
+  gap: 14px;
+  min-block-size: 56px;
+}
+
+@media (min-width: 48rem) {
+  .paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero .pb-hero__text-inner:not(.pb-u-shadow--4, .pb-u-shadow--2) {
+    padding: 28px;
+  }
+}
+
+/*
+ * Today column: heading 26px. Beats pb-sl-two-col.css:35-40 (xl, bold, 5 classes) and :31-33
+ * (margin 0): the PB selector with the section class and .pb-col-right added.
+ */
+.paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-hero-text .pb-col-right :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) .pb-content__title {
+  margin: 0;
+  padding: 0;
+  font-size: 1.625rem;
+  font-weight: var(--apex-font-medium);
+}
+
+.hx-sc-features-two-columns-hero-text .pb-col-right h3 {
+  margin-block: 12px 0;
+  font-size: 1.25rem;
+}
+
+.hx-sc-features-two-columns-hero-text .pb-col-right dl {
+  margin-block: 8px 0;
+  border-block-start: var(--apex-border-thin) solid;
+}
+
+.hx-sc-features-two-columns-hero-text .pb-col-right dt,
+.hx-sc-features-two-columns-hero-text .pb-col-right dd {
+  display: inline;
+}
+
+.hx-sc-features-two-columns-hero-text .pb-col-right dt {
+  float: inline-start;
+  clear: inline-start;
+  padding-block: 8px;
+  font-weight: 600;
+}
+
+.hx-sc-features-two-columns-hero-text .pb-col-right dd {
+  display: block;
+  margin: 0;
+  text-align: end;
+  white-space: nowrap;
+  border-block-end: var(--apex-border-thin) solid;
+  padding-block: 8px;
+}
+
+/*
+ * Services directory and sign-up: the section heading. Beats pb-sl-two-col.css:35-40
+ * (xl, bold, 5 classes), the same selector with the section class added.
+ */
+.paragraphs-bundles.pb-sl-two-col.hx-sc-features-two-columns-layout :is(.pb-simple__inner, .pb-icon__inner):not(.pb-accordion__pane *) .pb-content__title {
+  margin-block: 0 var(--apex-px16);
+  font-size: clamp(1.625rem, 1.4rem + 0.8vw, 2rem);
+  font-weight: var(--apex-font-medium);
+  line-height: 1.2;
+}
+
+/*
+ * Topic shelf and the meetings cards sit on a tint band that runs edge to edge (mockup .gov-band).
+ */
+.hx-sc-gallery-carousel-shelf,
+.hx-sc-rows-vvjf-hand {
+  padding-block: calc(var(--apex-px8) * 5);
+  clip-path: inset(0 -100vmax);
+}
+
+/*
+ * Topic shelf headings: section heading 26-32px and slide heading 19px (mockup #pb-carousel-15 h3).
+ * pb-sl-carousel.css:36-39 sets only color (inside :where), so nothing stronger is beaten; the
+ * PB classes keep it clear of the other carousels.
+ */
+.paragraphs-bundles.pb-sl-carousel.hx-sc-gallery-carousel-shelf .pb-carousel__track-inner > .pb-content__title {
+  margin-block: 0 var(--apex-px16);
+  font-size: clamp(1.625rem, 1.4rem + 0.8vw, 2rem);
+  font-weight: var(--apex-font-medium);
+  line-height: 1.2;
+}
+
+.paragraphs-bundles.pb-sl-carousel.hx-sc-gallery-carousel-shelf .pb-carousel__slide .pb-content__title {
+  font-size: 1.1875rem;
+}
+
+/*
+ * News ledger. Beats pb-pattern-slideshow-ledger.css:164-173 (uppercase caption, .14em tracking,
+ * opacity .75, 13px; 5 classes), mockup #pb-slideshow-16 .pb-slideshow__title.
+ */
+.paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-ledger.hx-sc-band-slideshow-ledger .pb-content__full > .pb-content__title {
+  margin-block: 0 var(--apex-px16);
+  font-size: clamp(1.625rem, 1.4rem + 0.8vw, 2rem);
+  font-weight: var(--apex-font-medium);
+  line-height: 1.2;
+}
+
+.paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-ledger.hx-sc-band-slideshow-ledger .pb-slideshow__slide-inner > .pb-slideshow__title {
+  letter-spacing: 0;
+  text-transform: none;
+  opacity: 1;
+  font-size: 1rem;
+}
+
+/* Project sheet, on the navy ground: same full-width run. The PB pattern sets no heading size. */
+.hx-sc-band-image-background-side-sheet {
+  padding-block: calc(var(--apex-px8) * 5);
+  clip-path: inset(0 -100vmax);
+}
+
+.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet .pb-content__title {
+  margin-block: 0 var(--apex-px12);
+  font-size: clamp(1.625rem, 1.4rem + 0.8vw, 2rem);
+  font-weight: var(--apex-font-medium);
+}
+
+.hx-sc-band-image-background-side-sheet dl > * {
+  padding-block: var(--apex-px8);
+}
+
+/*
+ * Office dock: 16px tabs and a 32px panel heading. Beats pb-pattern-tabs-dock.css:108-123
+ * (tab button 15px/600, 4 classes + button) and the section heading (no PB size, 0,2,0).
+ */
+.paragraphs-bundles.pb-tabs.pb-pattern--tabs-dock.hx-sc-band-tabs-dock .pb-tabs__tablist > button {
+  font-size: 1rem;
+}
+
+.paragraphs-bundles.pb-tabs.pb-pattern--tabs-dock.hx-sc-band-tabs-dock .pb-content__full > .pb-content__title:not(.pb-tabs__panel *) {
+  margin-block: 0 var(--apex-px16);
+  font-size: clamp(1.625rem, 1.4rem + 0.8vw, 2rem);
+  font-weight: var(--apex-font-medium);
+  line-height: 1.2;
+}
+
+.paragraphs-bundles.pb-tabs.pb-pattern--tabs-dock.hx-sc-band-tabs-dock .pb-tabs__panel .pb-content__title {
+  font-size: 2rem;
+  font-weight: var(--apex-font-medium);
+}
+
+/*
+ * Closing band on navy. Beats pb-pattern-simple-action-band.css:6-8 (inner padding, inside
+ * :where), :25-31 (heading clamp 20-32px, bold; 4 classes) and :53-68 (button 2px border,
+ * 999px radius, 1rem; 5 classes + a).
+ */
+.hx-sc-prose-simple-action-band {
+  padding-block: calc(var(--apex-px8) * 5);
+  clip-path: inset(0 -100vmax);
+}
+
+.paragraphs-bundles.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner {
+  padding-block: 0;
+}
+
+.paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .pb-content__title {
+  margin-block: 0 var(--apex-px16);
+  font-size: clamp(1.625rem, 1.4rem + 0.8vw, 2rem);
+  font-weight: var(--apex-font-medium);
+  line-height: 1.2;
+}
+
+.paragraphs-bundles.paragraph--type--simple-bundle.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link a {
+  padding: 8px 20px;
+  font-weight: var(--apex-font-medium);
+  min-block-size: 48px;
+}
+
+/*
+ * Round 3. Section headings take the heading role. Beats paragraphs_bundles
+ * css/paragraphs-bundles-custom.css:119-121 (`.paragraphs-bundles .pb-ui-inner :where(h1..h6)`,
+ * color: inherit, 0,2,0, no layer): these selectors are 0,4,1 or more. Dark bands are left out on
+ * purpose: their scheme block sets --r-heading to the light ink and they already measure right.
+ * Tabs dock is left out: the mockup (home.html:159) sets `#pb-tabs-19 .pb-content__title{color:inherit}`.
+ */
+.hx-pg-home .hx-sc-features-two-columns-layout .pb-ui-inner h2,
+.hx-pg-home .hx-sc-band-slideshow-ledger .pb-ui-inner h2,
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:not(.hx-sc-footer-block *) .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
+
+/*
+ * Services directory heading (pb-link link-directory, in the two-column layout; the paragraph has
+ * no section class of its own). Beats pb-pattern-link-directory.css:17-23 (clamp 18-24px, 600,
+ * 4 classes, so the apex_theme --apex-h2-font-size variable route does not reach it): 5 classes.
+ */
+.hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-content__title {
+  margin-block: 0 var(--apex-px16);
+  font-size: clamp(1.625rem, 1.4rem + 0.8vw, 2rem);
+  font-weight: var(--apex-font-medium);
+  line-height: 1.2;
+}
+
+/*
+ * Services directory height (mockup home.html:142 and :172, #pb-link-13). Beats
+ * pb-pattern-link-directory.css:6-10 (padding, in :where), :29-41 (two-column rows, padding-block)
+ * and :48-56 (small-caps label, 6 classes; mine 7). Mockup: no inner padding, one-column rows
+ * with 10px/4px padding, 1rem plain label, and from 48rem the rows run in two columns under a
+ * heading that spans both.
+ */
+.hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory > .pb-ui-inner {
+  padding: 0;
+}
+
+.hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-link-section {
+  grid-template-columns: minmax(0, 1fr);
+  padding-block: 10px 4px;
+}
+
+.hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-link-section > :first-child:not(:last-child) {
+  letter-spacing: 0;
+  font-size: 1rem;
+  font-variant-caps: normal;
+}
+
+@media (min-width: 48rem) {
+  .hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-link__inner > .pb-content__full {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 32px;
+  }
+
+  .hx-sc-features-two-columns-layout .paragraphs-bundles.pb-link.pb-pattern--link-directory .pb-link__inner > .pb-content__full > .pb-content__title {
+    grid-column: 1 / -1;
+  }
+}
+
+/*
+ * News ledger height (mockup home.html:151). Beats pb-pattern-slideshow-ledger.css:7-11 (inner
+ * padding, :where), :14-17 (stage max-width, :where) and :182-186 (image 4/3, 7 classes; mine 8).
+ */
+.hx-sc-band-slideshow-ledger.pb-pattern--slideshow-ledger > .pb-ui-inner {
+  padding: 0;
+}
+
+.hx-sc-band-slideshow-ledger.pb-pattern--slideshow-ledger .pb-slideshow__stage {
+  max-width: none;
+}
+
+.paragraphs-bundles.pb-slideshow.pb-pattern--slideshow-ledger.hx-sc-band-slideshow-ledger .pb-slideshow__slide-inner > .pb-image .pb-image__wrapper {
+  aspect-ratio: 3 / 2;
+}
+
+/*
+ * Office dock height (mockup home.html:161, from 62rem only). Beats pb-pattern-tabs-dock.css:22-25
+ * (min-height clamp(520px, 82vh, 860px), 4 classes; mine 5).
+ */
+@media (min-width: 62rem) {
+  .paragraphs-bundles.pb-tabs.pb-pattern--tabs-dock.hx-sc-band-tabs-dock .pb-tabs__panel {
+    min-height: max(36rem, 40vw);
+  }
+}
+
+/*
+ * Lead, 2026-12-12, measured by disabling stylesheets one at a time:
+ * - The topic shelf title reads --apex-text-4xl (apex_patterns css/patterns/pb-sl-carousel/pb-sl-carousel--shelf.css:187-189,
+ *   0,6,1). The mockup title is 49px at 1440 and 33px at 390, so the section sets that variable.
+ * - The prose heading paragraphs ("Court Street, date by date", "Upcoming public meetings") are reached only by
+ *   apex_theme css/typography/apex-typography-base.css:166-167 (layer apex.tokens). The mockup is 32px/500 at 1440
+ *   and 26px at 390. Pixel ends because the theme root size shrinks on phones.
+ */
+.hx-sc-gallery-carousel-shelf {
+  --apex-text-4xl: clamp(33px, 27.06px + 1.524vw, 49px);
+}
+
+.hx-sc-prose-simple {
+  --apex-h2-font-size: clamp(26px, 23.77px + 0.571vw, 32px);
+}
+
+.hx-pg-home .hx-sc-prose-simple .pb-content__full > h2 {
+  font-weight: 500;
+}
