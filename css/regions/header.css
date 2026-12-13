@@ -11,6 +11,11 @@
  */
 
 @layer apex.subtheme {
+  /* A 5px line under the header, as in the mockup (color: css/scheme/apex_government-scheme.css). */
+  .apex-header {
+    border-block-end: calc(var(--apex-px4) + var(--apex-border-thin)) solid;
+  }
+
   /* Logo 44px high on a tile with 6px and 8px around it (72 by 56), as in the mockup. */
   .hx-sc-site-logo .apex-branding__logo-svg {
     padding: var(--apex-px6) var(--apex-px8);

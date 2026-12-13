@@ -7,6 +7,16 @@
  */
 
 @layer apex.subtheme {
+  /* The row has no padding of its own: the 1px line and 10px above and below belong to the list, as in the mockup. */
+  .apex-nav-footer__inner {
+    padding-block: 0;
+  }
+
+  .hx-sc-menu-block-footer-menu .apex-menu__menubar {
+    padding-block: var(--apex-px10);
+    border-block-start: var(--apex-border-thin) solid;
+  }
+
   /* One row from the left, 24px between links, as in the mockup. */
   .hx-sc-menu-block-footer-menu .apex-menu__menubar {
     justify-content: flex-start;
@@ -17,6 +27,14 @@
   :where(.hx-sc-menu-block-footer-menu),
   :where(.hx-sc-menu-block-footer-menu) .apex-menu {
     --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+  }
+
+  /* 20px icons with 8px before the label, as in the mockup (Home measures 74px: icon, gap and label). */
+  .hx-sc-menu-block-footer-menu .apex-menu__icon {
+    inline-size: var(--apex-px20);
+    block-size: var(--apex-px20);
+    margin-inline-end: var(--apex-px8);
   }
 
   .hx-sc-menu-block-footer-menu .apex-menu__link {

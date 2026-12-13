@@ -1,7 +1,7 @@
 # cspell:ignore offcanvas
 name: 'APEX Government'
 type: theme
-description: 'Sub-theme of APEX Theme for public agencies and service portals.'
+description: 'Sub-theme of APEX Theme for public agencies and service portals. <a href="https://docs.flashwebcenter.com/apex-government">Documentation</a>, <a href="https://government.flashwebcenter.com">Live demo</a>'
 package: APEX
 base theme: apex_theme
 core_version_requirement: ^11.3 || ^12

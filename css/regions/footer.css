@@ -11,6 +11,13 @@
  */
 
 @layer apex.subtheme {
+  /* These regions keep the mockup's 1.125rem text on a phone (its body size at every width); APEX's fluid base would make it smaller. */
+  :where(.apex-footer, .apex-nav-footer) {
+    --apex-text-base: 1.125rem;
+
+    font-size: 1.125rem;
+  }
+
   /* Column headings: 20px (fixed; the APEX lg size follows the base size and gave 22.5px), medium, in the body font, 6px above the first line, as in the mockup. */
   :where(.hx-sc-footer-block, .hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government, .hx-sc-social-links) h2 {
     margin: 0 0 var(--apex-px6);
@@ -37,11 +44,16 @@
     min-block-size: calc(var(--apex-px32) + var(--apex-px8));
   }
 
+  /* 10px above the social links, as in the mockup (.gov-social). */
+  .hx-sc-social-links {
+    margin-block-start: var(--apex-px10);
+  }
+
   /* Social links: small icons beside their names, side by side, as in the mockup. */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px24);
-    padding-inline: 0;
+    padding: 0;
   }
 
   /* The icon is 1.15em with .45em before the name, 40px lines, no underline, as in the mockup. */
@@ -50,6 +62,7 @@
     align-items: center;
     gap: 0.45em;
     min-block-size: calc(var(--apex-px32) + var(--apex-px8));
+    padding: 0;
     text-decoration: none;
   }
 
@@ -76,11 +89,57 @@
     border-block-start: calc(var(--apex-px4) + var(--apex-border-thin)) solid;
   }
 
+  /* 36px above and below the columns, none inside each column (APEX pads both by 24px), 28px between columns, as in the mockup. */
+  .apex-footer__inner.apex-grid {
+    padding-block: calc(var(--apex-px32) + var(--apex-px4));
+    gap: calc(var(--apex-px24) + var(--apex-px4));
+  }
+
+  .apex-footer__slot-inner--1,
+  .apex-footer__slot-inner--2,
+  .apex-footer__slot-inner--3 {
+    padding-block: 0;
+  }
+
+  /* The copyright line: 16px type (APEX's block uses its extra-small size) and 16px above and below, as in the mockup. */
+  .apex-copyright__inner {
+    padding-block: var(--apex-px16);
+  }
+
+  .apex-copyright .apex-copyright-block {
+    font-size: var(--apex-px16);
+  }
+
+  /* 6px between the wrapped lines of the copyright line (mockup .copy gap 6px 32px); APEX's collapse at 768px uses its xs space. */
+  .apex-copyright .apex-copyright-block__content,
+  .apex-copyright .apex-copyright-block__primary {
+    gap: var(--apex-px6) var(--apex-px32);
+  }
+
   /* Footer columns 1.6fr, 1fr and 1fr from APEX's 992px footer breakpoint, as in the mockup; APEX's presets are whole numbers. */
   @media (min-width: 62rem) {
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr);
-      column-gap: calc(var(--apex-px24) + var(--apex-px4));
+    }
+  }
+
+  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-copyright .apex-copyright-block {
+      text-align: start;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary {
+      gap: var(--apex-px8);
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right {
+      display: block;
+      text-align: end;
+    }
+
+    .hx-sc-copyright .apex-copyright-block__primary-right > span {
+      display: inline;
     }
   }
 }

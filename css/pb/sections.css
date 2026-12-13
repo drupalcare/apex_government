@@ -186,9 +186,94 @@
  * Topic shelf and the meetings cards sit on a tint band that runs edge to edge (mockup .gov-band).
  */
 .hx-sc-gallery-carousel-shelf,
-.hx-sc-rows-vvjf-hand {
+.hx-sc-rows-vvjf-hand,
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-hand) {
   padding-block: calc(var(--apex-px8) * 5);
   clip-path: inset(0 -100vmax);
+}
+
+/*
+ * Meetings: the heading and lede paragraph and the cards are one tinted band (mockup .gov-band over
+ * the heading, lede and cards). The intro takes the band's top padding and the cards the bottom;
+ * the box-shadow ground comes from the scheme file's grouped rule. Needs checking: no gap between the two.
+ */
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-hand) {
+  padding-block-end: 0;
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+}
+
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-hand) + .hx-sc-rows-vvjf-hand {
+  padding-block-start: 0;
+}
+
+/*
+ * Hero (mockup home.html:136-138): the task panel first, the drawing beside it from 48rem and under it on
+ * phones, in a 1px frame. Beats apex_patterns pb-sl-two-col--hero-text.css:1-5 (frame/radius), :7-11
+ * (min height 420), :13-16 (image absolute) and :19-27 (image fill); prefix is 3 classes.
+ */
+.paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero {
+  block-size: auto;
+  border: 1px solid var(--r-border);
+}
+
+.paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero .hero-bundle-inner {
+  display: flex;
+  flex-direction: column;
+  block-size: auto;
+  min-block-size: 0;
+}
+
+.paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero .pb-u-image-full {
+  position: relative;
+  inset: auto;
+  order: 2;
+  block-size: auto;
+}
+
+.paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero .pb-u-image-full :is(div, picture) {
+  block-size: auto;
+}
+
+.paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero .pb-u-image-full img {
+  block-size: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: 60% 30%;
+}
+
+.paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero .pb-hero__text-wrapper {
+  position: static;
+  block-size: auto;
+  background: var(--r-form-background);
+}
+
+@media (min-width: 48rem) {
+  .paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero .hero-bundle-inner {
+    flex-direction: row;
+  }
+
+  .paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero :is(.pb-hero__text-wrapper, .pb-u-image-full) {
+    flex: 1 1 0;
+    inline-size: auto;
+    min-inline-size: 0;
+  }
+
+  .paragraphs-bundles.pb-sl-two-col--hero-text.hx-sc-features-two-columns-hero-text .pb-hero .pb-u-image-full img {
+    position: absolute;
+    inset: 0;
+    block-size: 100%;
+    aspect-ratio: auto;
+    object-position: 62% 50%;
+  }
+}
+
+/* Topic shelf (mockup home.html:140-141): two slides across between 48rem and 62rem. */
+@media (min-width: 48rem) and (max-width: 61.99rem) {
+  .hx-sc-gallery-carousel-shelf .pb-carousel__slide {
+    max-inline-size: 50%;
+  }
 }
 
 /*

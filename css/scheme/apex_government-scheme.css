@@ -36,6 +36,16 @@
   background-color: var(--r-button-background-hover);
 }
 
+/* The lines under the header and the menu bar, and above the footer menu row: the region's own roles, as in the mockup. */
+.apex-header {
+  border-color: var(--r-button-background);
+}
+
+.apex-nav-primary,
+.hx-sc-menu-block-footer-menu .apex-menu__menubar {
+  border-color: var(--r-border);
+}
+
 /* The line along the top of the footer: the region's button color, as in the mockup. */
 .apex-footer {
   border-color: var(--r-button-background);
@@ -112,12 +122,18 @@
   background-color: var(--apex-scheme-accent);
 }
 
+/* The tint is the mockup's own #e6eff2 (.gov-tint, home.html:57); the old mix came out near #e0eded.
+   The link is the mockup's #00686a (5.64:1 on the tint, measured by script 2026-12-13). The meetings
+   intro paragraph (heading and lede) sits in the same band, so it takes the same roles. */
 .hx-sc-gallery-carousel-shelf,
-.hx-sc-rows-vvjf-hand {
-  --r-background: color-mix(in sRGB, var(--apex-scheme-secondary) 10%, var(--apex-scheme-ink-light));
+.hx-sc-rows-vvjf-hand,
+.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-hand) {
+  --apex-gov-tint: #e6eff2;
+  --apex-gov-tint-link: #00686a;
+  --r-background: var(--apex-gov-tint);
   --r-text: var(--apex-scheme-ink-dark);
   --r-heading: var(--apex-scheme-primary);
-  --r-link: color-mix(in sRGB, var(--apex-scheme-secondary) 80%, var(--apex-scheme-primary));
+  --r-link: var(--apex-gov-tint-link);
   --r-link-hover: var(--apex-scheme-primary);
   --r-border: color-mix(in sRGB, var(--apex-scheme-primary) 25%, var(--apex-scheme-ink-light));
   --r-button-background: var(--apex-scheme-secondary);
