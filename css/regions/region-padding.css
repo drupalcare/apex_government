@@ -10,6 +10,14 @@
  */
 
 @layer apex.subtheme {
+  /* Pages whose body is a list of sections on a content type other than the section page (meetings, news, contact):
+     APEX pads the main container and its content slot both (24px 32px each), so these pages sat 32px further in and
+     24px lower than the mockup's one 24px 32px page wrapper (mockups/view/government/v001/meeting-detail.html
+     `.gov-page`). The content slot keeps its padding; the container's is removed. */
+  body:not(.page-node-type-pb-content) .apex-main:has(.node.apex-ct-sections, .node--view-mode-full > .node__content > .paragraphs-bundles:first-child) > .apex-main__inner {
+    padding: 0;
+  }
+
   .apex-footer__slot-inner--1 {
     padding-inline: 0;
   }

@@ -9,6 +9,7 @@ global:
       css/regions/footer-menu.css: {}
       css/regions/breadcrumb.css: {}
       css/pb/highlight-alert.css: {}
+      css/pb/page-hero.css: {}
       css/pb/footer-icon.css: {}
       css/pb/sections.css: {}
   dependencies:
