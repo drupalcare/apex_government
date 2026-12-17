@@ -193,3 +193,587 @@
 .hx-sc-band-tabs-dock .pb-tabs__tablist {
   background-color: var(--apex-scheme-primary);
 }
+
+/* Shared look (round 19): VVJ accordion and tab controls. apex_form's apex-form-pb-button-revert.css gives every .button
+   inside a Paragraphs Bundles paragraph the theme's button surface (0,4,0, outside the layers), which also painted these
+   controls solid. Each rule below restores what the pattern's own stylesheet sets. */
+.apex-page .paragraphs-bundles .vvj-pattern .vvja-button.vvja-button {
+  color: inherit;
+  background-color: transparent;
+}
+
+.apex-page .paragraphs-bundles .vvj-pattern .vvjt-button.vvjt-button {
+  color: var(--vvj-muted);
+  background-color: transparent;
+}
+
+.apex-page .paragraphs-bundles .vvj-pattern .vvjt-button.vvjt-button:is(:hover, .active) {
+  color: var(--vvj-ink);
+}
+
+.apex-page .paragraphs-bundles .vvj-pattern--vvjt-folder .vvjt-button.vvjt-button {
+  background-color: color-mix(in sRGB, var(--vvj-card-bg) 45%, transparent);
+}
+
+.apex-page .paragraphs-bundles .vvj-pattern--vvjt-folder .vvjt-button.vvjt-button.active {
+  background-color: var(--vvj-card-bg);
+}
+
+@container vvj-region (max-width: 767.98px) {
+  .apex-page .paragraphs-bundles .vvj-pattern--vvjt-contents .vvjt-button.vvjt-button.active {
+    color: var(--vvjt-tab-active-text);
+    background-color: var(--vvjt-tab-active-bg);
+  }
+}
+
+/* A heading's own field wrapper takes the heading's color; the bridge file gives a section's text color to every div. */
+.apex-page .paragraphs-bundles.paragraphs-bundles :is(h1, h2, h3, h4) :where(.apex-field, .field, .field__item) {
+  color: inherit;
+}
+
+/* Section headings take the heading role, as in the mockups; Paragraphs Bundles sets them to the text color. */
+.apex-page .apex-main .paragraphs-bundles .pb-ui-inner :where(h2, h3, h4) {
+  color: var(--r-heading);
+}
+
+/* Flip card figures take the pattern's own color for its dark ground, not the page's text color. */
+.apex-page .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures :is(.flipbox-front, .flipbox-back, .vvj-count) {
+  color: var(--vvj-stage-color);
+}
+
+/* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
+.apex-page .apex-main .pb-3d-flip-box__front:is(.hx-sc-band-grid, .hx-sc-band-grid *) {
+  background: var(--r-form-background);
+}
+
+.apex-page .apex-main .pb-hero .pb-hero__button {
+  color: var(--r-button-text);
+  background: var(--r-button-background);
+}
+
+body.hx-pg-landing-department-detail .apex-main .pb-sl-two-col--facing:is(.hx-sc-features-two-columns-facing, .hx-sc-features-two-columns-facing *) li {
+  border-bottom-color: var(--r-border);
+  background: none;
+}
+
+body:is(.hx-pg-landing-topic-hub, .hx-pg-listing-departments) .apex-main .pb-sl-grid--icon-cards .icon-wrapper :is(.pb-svg, svg, path) {
+  color: var(--r-link);
+  fill: var(--r-link);
+}
+
+body.hx-pg-page-document .apex-main .pb-sl-two-col--picture-text:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) a {
+  color: var(--r-button-text);
+  background: var(--r-button-background);
+}
+
+body.hx-pg-home .apex-main :is(.pb-slideshow) p a {
+  color: var(--r-link);
+}
+
+body.hx-pg-page-meeting .apex-main .pb-accordion__pane a {
+  color: var(--r-link);
+}
+
+body.hx-pg-listing-meetings .apex-main .pb-tabs__panel:is(.hx-sc-band-tabs-folder, .hx-sc-band-tabs-folder *) a {
+  color: var(--r-link);
+}
+
+body.hx-pg-article-court-street .apex-main .pb-is-active:is(.hx-sc-gallery-carousel-image-row, .hx-sc-gallery-carousel-image-row *) {
+  background-color: var(--r-heading);
+}
+
+body.hx-pg-listing-news .apex-main .pb-sl-hero--caption .pb-hero__text-inner {
+  background: var(--apex-scheme-primary);
+}
+
+body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(.pb-svg, svg, path) {
+  color: var(--r-link);
+  fill: var(--r-link);
+}
+
+@media (max-width: 47.99rem) {
+  body.hx-pg-landing-transparency .apex-main .pb-sl-text--table tbody tr {
+    border-bottom-color: var(--r-border);
+  }
+
+  body.hx-pg-landing-transparency .apex-main .pb-sl-text--table tbody tr:nth-child(even) :is(th, td) {
+    background: none;
+  }
+}
+/* End of the ported pattern colors. */
+
+/* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
+   as the region's own roles on that section; the ground runs to both screen edges. */
+.apex-page .hx-pg-about-design .hx-sc-intro-simple-inset,
+.apex-page .hx-pg-home .hx-sc-callout-alert-strip,
+.apex-page .hx-pg-home .hx-sc-band-tabs-dock,
+.apex-page .hx-pg-listing-leaders .hx-sc-intro-simple-inset-titled {
+  --r-background: var(--apex-scheme-ink-light);
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: #00686a;
+  --r-link-hover: var(--apex-scheme-primary);
+  --r-border: #cdd5dd;
+  --r-form-background: #fff;
+  --r-button-background: var(--apex-scheme-secondary);
+  --r-button-text: #fff;
+  --r-button-background-hover: var(--apex-scheme-primary);
+  --r-button-text-hover: #fff;
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .hx-pg-home .hx-sc-gallery-carousel-shelf,
+.apex-page .hx-pg-home .hx-sc-prose-simple:nth-child(10),
+.apex-page .hx-pg-home .hx-sc-rows-vvjf-hand,
+.apex-page .hx-pg-listing-services .hx-sc-band-carousel-switchboard {
+  --r-background: var(--apex-scheme-ink-light);
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: #00686a;
+  --r-link-hover: var(--apex-scheme-primary);
+  --r-border: #bccad2;
+  --r-form-background: #fff;
+  --r-button-background: var(--apex-scheme-secondary);
+  --r-button-text: #fff;
+  --r-button-background-hover: var(--apex-scheme-primary);
+  --r-button-text-hover: #fff;
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+/* End of the generated band grounds. */
+
+/* Footer icons follow the footer text color. */
+.apex-page .apex-footer .pb-icon .pb-svg svg,
+.apex-page [class*="footer"] .pb-icon .pb-svg svg {
+  color: var(--r-text);
+}
+
+/* Round 22, home page by its mockup (home.html) */
+
+/* Meeting cards: the front face is navy and the day block is teal, so month, day, weekday and board name read in the button text color (the bridge sets inherited dark text on every span and div). */
+.apex-page .hx-pg-home .hx-sc-rows-vvjf-hand .flipbox-front :is(.gov-day, .gov-day span, .gov-day b, .vvj-kicker, .vvj-title) {
+  color: var(--r-button-text);
+}
+
+/* The topic shelf and the meetings band (heading, cards, link) sit on the mockup's light blue ground (.gov-tint, #e6eff2); the round 19 band block above gave them the page ground. */
+.apex-page .hx-pg-home :is(.hx-sc-gallery-carousel-shelf, .hx-sc-rows-vvjf-hand, .hx-sc-prose-simple:nth-child(10), .hx-sc-prose-simple:nth-child(12)) {
+  --r-background: #e6eff2;
+  --r-text: var(--apex-scheme-ink-dark);
+  --r-heading: var(--apex-scheme-primary);
+  --r-link: #00686a;
+  --r-link-hover: var(--apex-scheme-primary);
+  --r-border: #bccad2;
+  --pb-tx: var(--r-text);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+/* Offices and counters: the heading sits on the page ground, as in the mockup; the panel text on the navy fade reads light. */
+.apex-page .hx-pg-home .hx-sc-band-tabs-dock > .pb-ui-inner {
+  background: transparent;
+}
+
+.apex-page .hx-pg-home .hx-sc-band-tabs-dock .pb-tabs__panel > :not(.pb-image) {
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+
+  color: var(--r-text);
+}
+
+/* Service alerts: one white box with a navy border. */
+.apex-page .hx-pg-home .hx-sc-features-two-columns-layout .pb-col-right .pb-layout-col__content {
+  border-color: var(--r-heading);
+  background-color: var(--r-form-background, #fff);
+}
+
+/* Closing band: a boxed band on the page ground (the shared navy ground above is for the project sheet); the "ask us a question" link is a plain link, only the button is filled. */
+.apex-page .hx-pg-home .hx-sc-prose-simple-action-band {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.apex-page .hx-pg-home .hx-sc-prose-simple-action-band .field--name-pb-content-body a {
+  color: var(--r-link);
+  background-color: transparent;
+}
+
+/* Round 26, inner pages by their mockups */
+
+/* Meetings: the board tabs sit on the light blue ground (.gov-tint) with a white panel. */
+.apex-page .hx-pg-listing-meetings .hx-sc-band-tabs-folder.hx-sc-band-tabs-folder {
+  --r-background: #e6eff2;
+  --r-border: #bccad2;
+  --pb-pattern-folder-card: #fff;
+
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .hx-pg-listing-meetings .hx-sc-band-tabs-folder.hx-sc-band-tabs-folder .pb-tabs__inner {
+  background-color: transparent;
+}
+
+/* Inner pages: the closing band is a boxed band on the page ground (as on the home page); the lighter navy box carries the color. */
+.apex-page :is(.hx-pg-page-meeting, .hx-pg-service-building-permit, .hx-pg-project-court-street, .hx-pg-page-person, .hx-pg-landing-department-detail, .hx-pg-listing-projects, .hx-pg-listing-documents) .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+  background-color: transparent;
+  box-shadow: none;
+  clip-path: none;
+}
+
+/* Meeting page: the agenda and the other meetings sit on the light blue ground (.gov-tint). */
+.apex-page .hx-pg-page-meeting :is(.hx-sc-band-accordion-agenda, .hx-sc-gallery-carousel-text-row).hx-sc-band-accordion-agenda,
+.apex-page .hx-pg-page-meeting .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row {
+  --r-background: #e6eff2;
+  --r-border: #bccad2;
+
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .hx-pg-page-meeting .hx-sc-band-accordion-agenda.hx-sc-band-accordion-agenda > .pb-ui-inner {
+  background-color: transparent;
+}
+
+/* The closing band link is an outlined pill on the box, as in the mockup. */
+.apex-page .hx-pg-page-meeting .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-body a {
+  color: var(--r-heading);
+  border-color: var(--r-heading);
+  background-color: transparent;
+}
+
+/* Documents library: the search band is navy and the kinds band is light blue, as in the mockup. */
+.apex-page .hx-pg-listing-documents .hx-sc-facts-widget-search.hx-sc-facts-widget-search,
+.apex-page .hx-pg-listing-documents .hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-facts-widget-search) {
+  --r-background: var(--apex-scheme-primary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 30%, var(--apex-scheme-primary));
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-primary);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .hx-pg-listing-documents .hx-sc-tabs-index.hx-sc-tabs-index {
+  --r-background: #e6eff2;
+  --r-border: #bccad2;
+
+  background-color: var(--r-background);
+  box-shadow: 0 0 0 100vmax var(--r-background);
+  clip-path: inset(0 -100vmax);
+}
+
+/* Grounds that run to both edges (layout: css/pb/sections.css). */
+.apex-page .apex-main article.apex-ct-sections.hx-pg-page-meeting > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-accordion-agenda) {
+  background-color: #e6eff2;
+  box-shadow: 0 0 0 100vmax #e6eff2;
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .apex-main .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-grid) {
+  background-color: #e6eff2;
+  box-shadow: 0 0 0 100vmax #e6eff2;
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .apex-main .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
+  background-color: #e6eff2;
+  box-shadow: 0 0 0 100vmax #e6eff2;
+  clip-path: inset(0 -100vmax);
+}
+
+.apex-page .apex-main .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-two-columns__column:last-child {
+  padding: 24px;
+  border: 1px solid var(--r-heading);
+}
+
+/* Icons stand bare on the card, as the mockups draw them; layout in css/pb/sections.css. */
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__header .icon-wrapper {
+  --apex-icon-ground: transparent;
+
+  border-color: transparent;
+  box-shadow: none;
+}
+
+.apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__header .icon-wrapper .pb-svg svg {
+  color: #00686a;
+}
+
+/* Inner pages, round 30: grounds. */
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-project-court-street, .hx-pg-service-building-permit) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(h2):has(+ .hx-sc-prose-simple ol),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-documents .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-index),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-services .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-report-311 .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-facts-widget-bars),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-top),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-page-meeting .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-accordion-agenda),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-project-court-street, .hx-pg-service-building-permit) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-documents .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-services .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-report-311 .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-page-meeting .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-band-accordion-agenda.hx-sc-band-accordion-agenda.hx-sc-band-accordion-agenda,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-contact, .hx-pg-listing-departments, .hx-pg-listing-locations, .hx-pg-listing-projects, .hx-pg-landing-topic-hub, .hx-pg-landing-transparency) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-article-court-street) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-page-meeting .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-services .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-page-status .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-topic-hub .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-transparency .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-meetings .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder {
+  --r-background: #e6eff2;
+  --r-border: #bccad2;
+
+  background-color: #e6eff2;
+  box-shadow: 0 0 0 100vmax #e6eff2;
+  clip-path: inset(0 -100vmax);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-facts-widget-search),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-facts-widget-search.hx-sc-facts-widget-search {
+  --r-background: var(--apex-scheme-primary);
+  --r-text: var(--apex-scheme-ink-light);
+  --r-heading: var(--apex-scheme-ink-light);
+  --r-link: var(--apex-scheme-ink-light);
+  --r-border: color-mix(in sRGB, var(--apex-scheme-ink-light) 30%, var(--apex-scheme-primary));
+  --r-button-background: var(--apex-scheme-ink-light);
+  --r-button-text: var(--apex-scheme-primary);
+
+  color: var(--r-text);
+  background-color: var(--r-background);
+}
+
+:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-facts-widget-search), body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-facts-widget-search.hx-sc-facts-widget-search) :is(h2, label) {
+  color: var(--r-heading);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline h1.pb-content__title.pb-content__title {
+  color: var(--apex-scheme-primary);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+  background-color: transparent;
+  box-shadow: none;
+  clip-path: none;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner.pb-ui-inner {
+  background-color: #163d6d;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-link > a:not(:hover, :focus-visible) {
+  background-color: transparent;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box .pb-3d-flip-box__front {
+  background-color: #fff;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li::before {
+  color: #fff;
+  background-color: var(--apex-scheme-primary);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li:nth-child(2) {
+  border-color: var(--r-link);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table :is(thead, tbody tr:nth-child(odd)) th {
+  background: none;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple dt {
+  color: var(--r-heading);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead h1.pb-content__title.pb-content__title {
+  color: var(--apex-scheme-primary);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-report-311, .hx-pg-page-status, .hx-pg-listing-news) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-signup) .pb-two-columns > .pb-col-right,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard > .pb-ui-inner {
+  background-color: #fff;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard {
+  --pb-pattern-stage-bg: #fff;
+  --pb-pattern-stage-color: var(--r-text);
+  --pb-pattern-stage-muted: var(--r-text);
+  --pb-pattern-stage-line: var(--r-border);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard :is(h2, h3) {
+  color: var(--r-heading);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-glossary.hx-sc-rows-vvjt-glossary .vvjt-pane,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjt-glossary.hx-sc-rows-vvjt-glossary .vvjt-pane :is(a, p, li, h3) {
+  color: var(--apex-scheme-ink-light);
+}
+
+body .apex-page .hx-pg-article-court-street.hx-pg-article-court-street .hx-sc-gallery-carousel-image-row .pb-is-active.pb-is-active {
+  background-color: transparent;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .icon-wrapper {
+  --apex-icon-ground: transparent;
+
+  color: var(--r-link);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjr-index.hx-sc-rows-vvjr-index .front-box {
+  border: 1px solid var(--r-border);
+  background-color: #fff;
+}
+
+:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol) > li {
+  color: var(--r-heading);
+}
+
+:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol) > li > p {
+  color: var(--r-text);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay :is(.hx-sc-features-two-columns-media-row-reverse .pb-col-left p:nth-of-type(2), .hx-sc-band-two-columns p) {
+  background-color: #fff;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay .hx-sc-features-two-columns-media-row-reverse .pb-col-left p:nth-of-type(2) {
+  border-color: #c03835;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .field--name-pb-content-link-secondary > a {
+  color: var(--r-link);
+}
+
+body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand .vvj-figure {
+  color: var(--r-button-text);
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet :is(dl, dt, dd) {
+  border-color: rgb(255, 255, 255, 0.3);
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet .field--name-pb-content-body > p:first-child {
+  color: #fff;
+  background-color: #008082;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-pattern--slideshow-ledger.hx-sc-band-slideshow-ledger .pb-slideshow__nav.pb-slideshow__number.pb-slideshow__nav--nav {
+  background-color: #dbe9ea;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__slide {
+  background-color: #dfebee;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__dots,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-ui-btn {
+  background-color: #e1eef0;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-pattern--slideshow-ledger.hx-sc-band-slideshow-ledger .pb-slideshow__nav-btn.pb-is-active.pb-is-active,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__dot.pb-is-active.pb-is-active {
+  color: #fff;
+  background-color: #043264;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left p:nth-of-type(2) {
+  border-color: #c03835;
+}
+
+body.hx-pg-home .apex-page .apex-main .hx-sc-prose-simple .field--name-pb-content-body > ol > li {
+  color: var(--r-heading);
+}
+
+body.hx-pg-home .apex-page .apex-main .hx-sc-prose-simple .field--name-pb-content-body > ol > li > p {
+  color: var(--r-text);
+}
+
+/* Log in, round 32: the panel wears the heading color, its words the page ground. */
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
+  border-color: var(--r-border);
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) {
+  background-color: var(--r-heading);
+}
+
+body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section:not(.block-local-tasks-block, .block-system-main-block) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles :is(h1, div, p, a, span) {
+  color: var(--r-background);
+  background-color: transparent;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .user-login-form .form-actions input.form-submit {
+  color: #fff;
+  background-color: #008082;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local > a {
+  color: var(--r-link);
+  background: none;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local > svg {
+  color: var(--r-link);
+  fill: currentColor;
+}
+
+body:is(.path-user-login, .path-user-password).path-user .apex-page .apex-main .tabs.tabs.primary > li.task-local.is-active > a {
+  color: var(--r-text);
+}
+
+body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .apex-search-result .apex-ct h3.apex-listing__heading a {
+  color: var(--r-link);
+}
+
+/* End of log in. */
+
+/* Last details, round 37. */
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
+  background: var(--r-heading);
+}
+
+body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro :is(h1, p, div) {
+  color: var(--r-background);
+}
+
+/* On phones the opening keeps its dark ground under the picture. */
+@media (max-width: 61.99rem) {
+  body .apex-page .apex-main .hx-pg-listing-meetings .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture,
+  body .apex-page .apex-main .hx-pg-listing-projects .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture,
+  body .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture,
+  body .apex-page .apex-main .hx-pg-listing-meetings .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture :is(.hero-bundle-inner, .pb-hero__text-wrapper, .pb-hero__text-inner),
+  body .apex-page .apex-main .hx-pg-listing-projects .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture :is(.hero-bundle-inner, .pb-hero__text-wrapper, .pb-hero__text-inner),
+  body .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture :is(.hero-bundle-inner, .pb-hero__text-wrapper, .pb-hero__text-inner) {
+    background: var(--r-heading);
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-meetings .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture :is(h1, h1 *, p),
+  body .apex-page .apex-main .hx-pg-listing-projects .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture :is(h1, h1 *, p),
+  body .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture :is(h1, h1 *, p) {
+    color: var(--r-background);
+  }
+}

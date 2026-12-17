@@ -1,0 +1,31 @@
+{#
+/**
+ * @file
+ * Theme override for the front of a meeting card: the day block and the name.
+ *
+ * The kicker field reads "Sep 1, Wednesday". The month and day fill the block
+ * and the weekday stays above the name. A kicker in any other form is shown
+ * as the view renders it.
+ *
+ * Available variables:
+ * - view: The view that the field belongs to.
+ * - output: The processed output of the field.
+ *
+ * @see template_preprocess_views_view_field()
+ */
+#}
+{% set parts = view.field.kicker.last_render|render|striptags|trim|split(', ') %}
+{% set day = parts|first|split(' ') %}
+{% if parts|length == 2 and day|length == 2 %}
+  <div class="vvj-group">
+    <div class="vvj-media">
+      <span class="gov-day"><span>{{ day|first }}</span> <b>{{ day|last }}</b></span>
+    </div>
+    <div class="vvj-caption">
+      <span class="vvj-kicker">{{ parts|last }}</span>
+      <h3 class="vvj-title">{{ view.field.title.last_render }}</h3>
+    </div>
+  </div>
+{% else %}
+  {{ output }}
+{% endif %}
