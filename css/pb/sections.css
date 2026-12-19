@@ -3978,3 +3978,455 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     margin-block: 0;
   }
 }
+
+/* Round 44, pages by their mockups */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image,
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__inner {
+    align-content: start;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper.pb-image__wrapper,
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper.pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper.pb-image__wrapper {
+    aspect-ratio: 16 / 9;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg,
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg {
+    position: absolute;
+    inset: 0;
+    display: block;
+    overflow: hidden;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg > svg,
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg > svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title {
+    padding: 16px 24px 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc {
+    padding: 8px 24px 24px;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc p {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tab {
+    padding: 16px 24px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__panel {
+    padding: 32px;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg > svg {
+    inset-block: 50% auto;
+    inset-inline: 0 auto;
+    translate: 0 -50%;
+    inline-size: 100%;
+    block-size: auto;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right h3.pb-content__title {
+    margin-block-end: 9px;
+    font-size: 25px;
+    line-height: 1.25;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right ul {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-left {
+    align-self: flex-start;
+  }
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs.pb-u-vertical-tabs .pb-tabs__panel.pb-tabs__panel {
+    padding: 32px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel.pb-tabs__panel .pb-col-right .field--name-pb-content-body > ul.gov-list,
+  body .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel.pb-tabs__panel .pb-col-right .field--name-pb-content-body > ul {
+    margin: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right .field--name-pb-content-body > ul {
+    margin: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-image__wrapper.pb-image__wrapper {
+    min-block-size: 0;
+  }
+}
+
+/* Round 44, phone rules for the same page */
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image,
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__inner {
+    align-content: start;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper.pb-image__wrapper,
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper.pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper.pb-image__wrapper {
+    aspect-ratio: 16 / 9;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg,
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg {
+    position: absolute;
+    inset: 0;
+    display: block;
+    overflow: hidden;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg > svg,
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg > svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title {
+    padding: 16px 24px 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc {
+    padding: 8px 24px 24px;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc p {
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tab {
+    padding: 16px 24px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__panel {
+    padding: 32px;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg > svg {
+    inset-block: 50% auto;
+    inset-inline: 0 auto;
+    translate: 0 -50%;
+    inline-size: 100%;
+    block-size: auto;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right h3.pb-content__title {
+    margin-block-end: 9px;
+    font-size: 25px;
+    line-height: 1.25;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right ul {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-left {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs.pb-u-vertical-tabs .pb-tabs__panel.pb-tabs__panel {
+    padding: 32px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel.pb-tabs__panel .pb-col-right .field--name-pb-content-body > ul.gov-list,
+  body .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel.pb-tabs__panel .pb-col-right .field--name-pb-content-body > ul {
+    margin: 0;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right .field--name-pb-content-body > ul {
+    margin: 0;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-locations .hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-image__wrapper.pb-image__wrapper {
+    min-block-size: 0;
+  }
+}
+
+/* Round 44b, projects page by its mockup */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image,
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__inner {
+    align-content: start;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper.pb-image__wrapper,
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper.pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    inline-size: 100%;
+    block-size: auto;
+    min-block-size: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper.pb-image__wrapper {
+    aspect-ratio: 4 / 3;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper.pb-image__wrapper {
+    aspect-ratio: 16 / 9;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg,
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg {
+    position: absolute;
+    inset: 0;
+    display: block;
+    overflow: hidden;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg > svg,
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg > svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title {
+    padding: 16px 24px 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc {
+    padding: 8px 24px 24px;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc p {
+    margin-block: 0;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tab {
+    padding: 16px 24px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__panel {
+    padding: 32px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right h3.pb-content__title {
+    margin-block-end: 9px;
+    font-size: 25px;
+    line-height: 1.25;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right .field--name-pb-content-body > p,
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right ul {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-left {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image,
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__inner {
+    align-content: start;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper.pb-image__wrapper,
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper.pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    inline-size: 100%;
+    block-size: auto;
+    min-block-size: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper.pb-image__wrapper {
+    aspect-ratio: 4 / 3;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper.pb-image__wrapper {
+    aspect-ratio: 16 / 9;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg,
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg {
+    position: absolute;
+    inset: 0;
+    display: block;
+    overflow: hidden;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg > svg,
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg > svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title {
+    padding: 16px 24px 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc {
+    padding: 8px 24px 24px;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc p {
+    margin-block: 0;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tab {
+    padding: 16px 24px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__panel {
+    padding: 32px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right h3.pb-content__title {
+    margin-block-end: 9px;
+    font-size: 25px;
+    line-height: 1.25;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right .field--name-pb-content-body > p,
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-right ul {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__panel .pb-col-left {
+    align-self: flex-start;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-content__full > h2.pb-content__title {
+    margin-block-end: 9px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__tab {
+    padding: 13px 20px;
+    font-size: 17px;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs .pb-tabs__panel {
+    padding: 26px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner {
+    padding: 20px 17px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .pb-content__full {
+    padding-inline: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-projects .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .pb-content__title {
+    font-size: 22px;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-projects .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-content__full > h2.pb-content__title.pb-content__title {
+    margin-block-end: 9px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs.pb-u-vertical-tabs .pb-tabs__tab.pb-tabs__tab {
+    padding: 13px 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-projects .hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-tabs__tabset.pb-u-vertical-tabs.pb-u-vertical-tabs .pb-tabs__panel.pb-tabs__panel {
+    padding: 26px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-projects .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner.pb-ui-inner.pb-ui-inner {
+    padding: 20px 17px;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-projects :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner.pb-ui-inner.pb-ui-inner {
+    padding: 20px 17px;
+  }
+}
