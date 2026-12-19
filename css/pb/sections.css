@@ -3762,3 +3762,219 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     margin-block: 0;
   }
 }
+
+/* Round 42: news list sections keep the mockup's 48px of air above and below. */
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption,
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+    padding-block: 48px;
+  }
+}
+
+@media (min-width: 62rem) {
+  /* Round 42: story cards are 416px tall and the picture crops to fill. */
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+    padding-block-end: 48px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-content__full > h2.pb-content__title {
+    margin-block-end: 66px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-three-columns {
+    block-size: 416px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-image-section__inner .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    flex: 1 1 auto;
+    min-block-size: 0;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-image-section__inner .pb-svg--art svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+    translate: 0 -50%;
+  }
+
+  /* Gazette: 48px of air inside the tinted band, type sizes of the mockup. */
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette {
+    padding-block: 88px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row .views-field-title h3 {
+    font-size: 25px;
+    line-height: 31.25px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row .views-field-apex-published-date,
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row .views-field-apex-summary {
+    font-size: 17px;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  /* Round 42 phone: hero keeps its air and a square-ish picture inside the gutter. */
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption {
+    padding-block: 39px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-u-image-full {
+    margin-inline: 0;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-u-image-full > .pb-svg {
+    inline-size: 100%;
+    block-size: 300px;
+    margin-inline: 0;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption .pb-hero__text-inner {
+    padding: 13px;
+  }
+
+  /* Story cards: image 215px tall, text cards without doubled paragraph gaps. */
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight {
+    padding-block-end: 39px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-content__full > h2.pb-content__title {
+    margin-block-end: 57px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-image-section__inner .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    flex: 1 1 auto;
+    block-size: 215px;
+    min-block-size: 0;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-image-section__inner .pb-svg--art svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    inline-size: 100%;
+    max-inline-size: none;
+    block-size: auto;
+    translate: 0 -50%;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner {
+    padding: 26px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight .pb-card-text-section__inner p {
+    margin-block: 0;
+  }
+
+  /* Gazette: side stories show their summary lines, as on the mockup. */
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette .views-row:not(:first-child) .views-field-apex-summary {
+    display: block;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
+    padding-block: 39px;
+  }
+}
+
+/* Round 42b and 43, pay page related pages on a phone: compact cards, text from the card edge. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-service-pay .hx-sc-rows-vvjr-index.hx-sc-rows-vvjr-index .reveal-inner .reveal-item {
+    block-size: 148px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjr-index.hx-sc-rows-vvjr-index .reveal-inner .vvj-head {
+    padding-inline-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-pay .hx-sc-rows-vvjr-index.hx-sc-rows-vvjr-index .reveal-inner .reveal-item > .front-box {
+    align-content: start;
+    padding: 16px;
+  }
+}
+
+/* Round 42c, careers page: table, accordion and steps match the mockup's height. */
+@media (min-width: 62rem), (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-intro-simple-table.hx-sc-intro-simple-table .apex-table__wrapper {
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-intro-simple-table.hx-sc-intro-simple-table table {
+    margin-block-end: 24px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-intro-simple-table.hx-sc-intro-simple-table table caption {
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__sections > .pb-content__title {
+    grid-area: 1 / 1;
+    margin-block: 0 11px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__sections > .pb-grid__expand-button {
+    grid-area: 1 / 1;
+    align-self: start;
+    justify-self: end;
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__item > .pb-accordion__heading {
+    margin-block-end: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__item > .pb-accordion__heading {
+    min-block-size: 54px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-intro-simple-table.hx-sc-intro-simple-table :is(th, td) {
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__item > .pb-accordion__heading {
+    min-block-size: 48px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-accordion__sections > .pb-grid__expand-button {
+    block-size: 44px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-intro-simple-table.hx-sc-intro-simple-table :is(th, td) {
+    padding: 9.75px 8px 9.75px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol {
+    gap: 13px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 6px 13px;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li::before {
+    grid-area: 1 / 1 / span 2;
+    align-self: start;
+    margin-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-landing-careers .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li > p {
+    grid-column: 2;
+    margin-block: 0;
+  }
+}
