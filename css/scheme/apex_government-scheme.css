@@ -673,7 +673,7 @@ body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand
 }
 
 body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet :is(dl, dt, dd) {
-  border-color: rgb(255, 255, 255, 0.3);
+  border-color: #ffffff4d;
 }
 
 body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet .field--name-pb-content-body > p:first-child {

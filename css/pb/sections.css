@@ -3613,3 +3613,152 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     padding-block: 12px;
   }
 }
+
+/* Round 38, pages by their mockups */
+@media (min-width: 62rem) {
+  /* Home: the alert strip drops its extra padding; the controls keep their 44px targets. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-callout-alert-strip.hx-sc-callout-alert-strip .pb-alert--top {
+    padding-block: 0;
+  }
+
+  /* Home: the alerts card packs tighter, as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-simple__inner {
+    row-gap: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .apex-field--text-formatted > p:first-child {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-layout-col__content > .paragraph:last-child p {
+    margin-block: 8px 0;
+  }
+
+  /* Home: the news link sits close under the slideshow. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger + .hx-sc-prose-simple {
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger + .hx-sc-prose-simple p {
+    margin-block: 0;
+  }
+
+  /* Home: the meetings band loses its doubled gaps. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-hand) .pb-content__full > p {
+    margin-block: 6px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand + .hx-sc-prose-simple p {
+    margin-block: 16px 0;
+  }
+
+  /* Home: the closing banner pads once, inside its dark ground. */
+  body .apex-page .apex-main .hx-pg-home .node__content > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+    padding-block: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  /* All services: the "who you are" card keeps its words on the card's own edge and drops doubled gaps. */
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__title,
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__lede {
+    margin-block-end: 0;
+    padding-inline: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__lede {
+    margin-block-end: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__lede p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__slide {
+    padding-block: 0;
+  }
+}
+
+/* Round 38b, phone */
+@media (max-width: 47.9375rem) {
+  /* Home: the alerts card packs tighter, as in the mockup. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-simple__inner {
+    row-gap: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .apex-field--text-formatted > p:first-child {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-layout-col__content > .paragraph:last-child p {
+    margin-block: 8px 0;
+  }
+
+  /* Home: the news link and the meetings band lose their doubled gaps. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger + .hx-sc-prose-simple {
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger + .hx-sc-prose-simple p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-hand) .pb-content__full > p {
+    margin-block: 6px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand + .hx-sc-prose-simple p {
+    margin-block: 16px 0;
+  }
+
+  /* All services: the closing banner pads like the mockup. */
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-services :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner.pb-ui-inner.pb-ui-inner {
+    padding-block: 18px;
+  }
+
+  /* All services: the topic picture crops to a wide strip. */
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg--art {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-tabs-image-side.hx-sc-tabs-image-side .pb-image__wrapper .pb-svg--art svg {
+    block-size: auto;
+    inline-size: 100%;
+    inset-block-start: 50%;
+    inset-inline-start: 0;
+    max-inline-size: none;
+    position: absolute;
+    translate: 0 -50%;
+  }
+
+  /* All services: the "who you are" card keeps its words on the card edge and drops doubled gaps. */
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-carousel__track-inner {
+    padding-block-start: 20px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__title,
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__lede {
+    margin-block-end: 0;
+    padding-inline: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__lede {
+    margin-block-end: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__lede p,
+  body .apex-page .apex-main .hx-pg-listing-services .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-image__desc p {
+    margin-block: 0;
+  }
+}
