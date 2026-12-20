@@ -4430,3 +4430,26 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     padding: 20px 17px;
   }
 }
+
+/* Round 47, projects hero on a phone */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-listing-projects .node__content > .hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture {
+    margin-inline: 16px;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-projects .node__content > .hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-wrapper {
+    padding-inline: 0;
+  }
+}
+
+/* Round 48, projects hero intro on a phone */
+@media (max-width: 47.9375rem) {
+  /* The intro keeps the mockup's default text rendering, which reads heavier, and its 24px line. */
+  body .apex-page .apex-main .hx-pg-listing-projects .node__content > .hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-wrapper p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    -webkit-font-smoothing: auto;
+    -moz-osx-font-smoothing: auto;
+  }
+}
