@@ -4453,3 +4453,56 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     -moz-osx-font-smoothing: auto;
   }
 }
+
+/* Round 60: the log-in page drops the stacked wrapper spacing, as on SaaS. */
+@media (min-width: 62rem) {
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-main__inner.apex-main__inner {
+    padding-block: 0;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content {
+    block-size: auto;
+    margin-block: 0;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content > .apex-main__slot-inner {
+    block-size: auto;
+    padding-block: 24px 0;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content.apex-region--content {
+    grid-template-rows: auto auto;
+    block-size: auto;
+    min-block-size: 0;
+    margin-block: 23px 0;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content > section.block-local-tasks-block {
+    padding-block-end: 34px;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-main__inner.apex-main__inner {
+    padding-block: 0;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content {
+    block-size: auto;
+    margin-block: 0;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content > .apex-main__slot-inner {
+    block-size: auto;
+    padding-block: 0;
+  }
+
+  body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content.apex-region--content {
+    margin-block: 24px 0;
+  }
+}
+
+/* Round 61, pages by their mockups */
+body.hx-pg-about .apex-main .paragraphs-bundles.pb-sl-two-col--facing.pb-sl-two-col--facing .pb-simple__inner .field--name-pb-content-body > p {
+  margin-block: 0;
+}

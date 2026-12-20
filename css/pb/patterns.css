@@ -68,8 +68,9 @@ body:is(.hx-pg-about, .hx-pg-about-design, .hx-pg-article-court-street, .hx-pg-c
   padding: 0;
 }
 
-body.hx-pg-about .apex-main .pb-sl-two-col--facing :is(p, a, dt, dd) {
+body:is(.hx-pg-about, .hx-pg-landing-department-detail) .apex-main .pb-sl-two-col--facing.pb-sl-two-col--facing.pb-sl-two-col--facing :is(p, a, dt, dd) {
   font-size: 1.0625rem;
+  line-height: 1.6;
 }
 
 @media (max-width: 47.99rem) {
