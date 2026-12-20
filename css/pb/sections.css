@@ -4506,3 +4506,103 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 body.hx-pg-about .apex-main .paragraphs-bundles.pb-sl-two-col--facing.pb-sl-two-col--facing .pb-simple__inner .field--name-pb-content-body > p {
   margin-block: 0;
 }
+
+/* Round 66, pages by their mockups */
+/* Project page: the round 30 rule removed the band padding; give it back at the mockup's values. */
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple:nth-child(2) {
+    padding-block: 24px 40px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top {
+    padding-block: 48px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band:last-child {
+    margin-block-end: 24px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top .pb-tabs__tablist {
+    margin-block-end: 32px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top .pb-tabs__panel {
+    padding-block-end: 32px;
+  }
+}
+
+/* Project page on phones and tablets: the picture keeps 400px and crops like the wide one; the dates stack with no row gap; the tabs band has its air. */
+@media (max-width: 61.99rem) {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full > .pb-svg {
+    position: relative;
+    overflow: hidden;
+    block-size: 400px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-u-image-full > .pb-svg > svg {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 50%;
+    inline-size: auto;
+    block-size: 100%;
+    max-inline-size: none;
+    translate: -50% 0;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol {
+    row-gap: 0;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top {
+    padding-block: 39px;
+  }
+}
+
+/* Round 66b, pages by their mockups */
+/* Project page on phones: the mockup sets no margin on the paragraphs and lists in the hero, tabs and band text. */
+@media (max-width: 61.99rem) {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-aperture.hx-sc-hero-aperture .pb-hero__text-inner .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top .pb-tabs__panel .field--name-pb-content-body > :is(p, ul) {
+    margin-block: 0;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple:nth-child(2) {
+    margin-block-end: 13px;
+    padding-block: 19.5px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple:nth-child(2) h2.pb-content__title.pb-content__title {
+    margin-block-end: 13px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple:nth-child(2) .field--name-pb-content-body > dl {
+    margin-block-end: 0;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner.pb-ui-inner.pb-ui-inner {
+    padding-block: 20px;
+    padding-inline: 17px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title.pb-content__title.pb-content__title {
+    margin-block-end: 0;
+  }
+}
+
+/* Project page on phones: the dates list takes the mockup's item spacing, with the air below each item. */
+@media (max-width: 61.99rem) {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li {
+    padding-block: 0 20px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li > p {
+    margin-block: 0;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li:last-child {
+    padding-block-end: 7px;
+  }
+}
