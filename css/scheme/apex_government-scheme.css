@@ -777,3 +777,9 @@ body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bund
     color: var(--r-background);
   }
 }
+
+/* Round 69, pages by their mockups */
+.apex-page .apex-main .hx-pg-landing-department-detail .hx-sc-features-two-columns-facing .field--name-pb-content-link a {
+  color: #fff;
+  background-color: #008082;
+}
