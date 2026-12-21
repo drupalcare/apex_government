@@ -1,0 +1,588 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 094a7c42-5e23-5a79-b3b7-9da0d298f89f
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    585b5d4f-7ac1-51a2-b744-8eab9d5a51e2: taxonomy_term
+    7bd178a5-2599-52eb-b645-edb6c03b4e9a: file
+    6476cac2-4788-5ba1-ae7c-108ebf15dd67: node
+    46f56c73-e12e-5159-92e1-271828316027: node
+    f3ed93d3-d362-55c1-92d3-84ebf0fb7388: node
+    31bde549-3103-5715-bfd2-24c6f5a43ef1: node
+    f160b00f-3c48-5fdd-abf7-27d0f103c876: node
+    eab103af-29b0-59fe-8b46-cc0e92188b37: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Applications open for the 2028 Neighborhood Grant Program'
+  created:
+    -
+      value: 1796140800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-neighborhood-open
+  path:
+    -
+      alias: /news/neighborhood-grant-2028-open
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>The program closes to new applications on September 30. Read the notice before you apply.</p><h2>Applications are open until September 30</h2><p>The 2028 Neighborhood Grant Program opened for applications on July 30. It closes to new applications on September 30.</p><p>The public notice has the details of the program and how to apply. Read it first, and ask Planning if anything is unclear.</p><p>The City Council decides how the program will be run next year at its meeting on September 14. Residents can speak at that meeting.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 585b5d4f-7ac1-51a2-b744-8eab9d5a51e2
+  apex_featured_image:
+    -
+      alt: 'Neighbors planting a shared garden'
+      title: ''
+      width: 1600
+      height: 800
+      entity: 7bd178a5-2599-52eb-b645-edb6c03b4e9a
+  apex_published_date:
+    -
+      value: '2027-07-30T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e02351cd-03e5-531f-8571-e0a2e1481ff5
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The program closes to new applications on September 30. Read the notice before you apply.</p><p>Planning</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'July 30, 2027'
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-grants-12eb87'
+          pb_content_title:
+            -
+              value: 'Applications open for the 2028 Neighborhood Grant Program'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d8a6e6d8-7353-59ff-b943-adf125ade75f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The 2028 Neighborhood Grant Program opened for applications on July 30. It closes to new applications on September 30.</p><p>The public notice has the details of the program and how to apply. Read it first, and ask Planning if anything is unclear.</p><p>The City Council decides how the program will be run next year at its meeting on September 14. Residents can speak at that meeting.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Read the public notice'
+              options: {  }
+              target_uuid: 6476cac2-4788-5ba1-ae7c-108ebf15dd67
+              uri: 'internal:/public-notices'
+          pb_content_title:
+            -
+              value: 'Applications are open until September 30'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9e742bfa-facf-5ce6-a094-27c338323f03
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Where</dt><dd>Read the notice online, or ask at the Permit Center, 415 Water Street</dd><dt>When</dt><dd>July 30 to September 30, 2027</dd><dt>Who is affected</dt><dd>Neighbors and groups who want to apply; the notice has the details</dd><dt>Contact</dt><dd>Planning and Development, through the contact page, or call 311</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Key facts'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: edd40f15-9620-5fbf-a4a6-775e4c89c54e
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7608d07b-7707-589b-b855-6973ace19d10
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 6476cac2-4788-5ba1-ae7c-108ebf15dd67
+                      uri: 'internal:/public-notices'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_government:government-notice-board-23d9eb'
+                  pb_content_title:
+                    -
+                      value: 'The public notice for the program'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 30b58953-1b7b-593d-b411-23069e59f7f1
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 46f56c73-e12e-5159-92e1-271828316027
+                      uri: 'internal:/meetings/city-council-14-september-2027'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_government:government-council-table-ca612f'
+                  pb_content_title:
+                    -
+                      value: 'The council meeting on September 14'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_title:
+            -
+              value: 'Plan around the work'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f014c580-48ed-5e54-a5e1-9007dc92cf9b
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4f9c8273-a019-50a7-b87c-82c92adc9791
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Public Works</p><p>August 5, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: f3ed93d3-d362-55c1-92d3-84ebf0fb7388
+                      uri: 'internal:/news/leaf-collection-starts-4-october'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-leaves-9dfcf1'
+                  pb_content_title:
+                    -
+                      value: 'Leaf collection starts October 4'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-neighborhood-open-rows-news-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2be2846e-ac13-565d-ad5d-851d9ecd7d95
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Water and Sewer</p><p>August 3, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 31bde549-3103-5715-bfd2-24c6f5a43ef1
+                      uri: 'internal:/news/court-street-work-begins'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-courtstreet-7d3bea'
+                  pb_content_title:
+                    -
+                      value: 'Water main replacement on Court Street begins August 16'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-neighborhood-open-rows-news-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f4c7a232-8b70-593e-b721-c3b172a2d503
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Planning</p><p>July 22, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: f160b00f-3c48-5fdd-abf7-27d0f103c876
+                      uri: 'internal:/news/how-a-rezoning-works'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-rezoning-268bf2'
+                  pb_content_title:
+                    -
+                      value: 'How a rezoning works'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-neighborhood-open-rows-news-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ed54423c-cbfa-57f3-9fbd-7527e76f518d
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Finance</p><p>July 15, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: eab103af-29b0-59fe-8b46-cc0e92188b37
+                      uri: 'internal:/news/reading-your-property-tax-bill'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-taxbill-365825'
+                  pb_content_title:
+                    -
+                      value: 'Reading your property tax bill'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-neighborhood-open-rows-news-i4
+          pb_content_title:
+            -
+              value: 'More news'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 2
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--image hx-sc-gallery-carousel-image-row'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 24
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+  apex_summary:
+    -
+      value: 'The program closes to new applications on September 30.'
+  field_meta_tags:
+    -
+      value: '{"description":"The 2028 Neighborhood Grant Program is open for applications from July 30 and closes to new applications on September 30.","title":"Applications open for the 2028 Neighborhood Grant Program"}'

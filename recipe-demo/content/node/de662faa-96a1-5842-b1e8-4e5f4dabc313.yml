@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: de662faa-96a1-5842-b1e8-4e5f4dabc313
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c3f3cb79-eb72-5a96-980b-068a20362d63: node
+    15e722cc-05a1-571a-903a-1cf623c910e1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'All services and topics, A to Z'
+  created:
+    -
+      value: 1796072400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-all-services-and-topics-a-to-z
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '32 services'
+  fw_row_label:
+    -
+      value: 'Find anything else'
+  fw_row_link:
+    -
+      title: 'See all services'
+      options: {  }
+      target_uuid: c3f3cb79-eb72-5a96-980b-068a20362d63
+      uri: 'internal:/all-services-and-topics-a'
+  fw_row_list:
+    -
+      entity: 15e722cc-05a1-571a-903a-1cf623c910e1
+  fw_row_text:
+    -
+      value: '<p>Find a service by topic, by its first letter or by who you are.</p>'
+      format: fw_basic

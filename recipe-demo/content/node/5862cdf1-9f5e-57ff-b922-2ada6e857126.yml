@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5862cdf1-9f5e-57ff-b922-2ada6e857126
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    fbdd1282-7701-58ba-8698-9cfd8b344ae8: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'O to P'
+  created:
+    -
+      value: 1796101200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-o-to-p
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '5 services'
+  fw_row_list:
+    -
+      entity: fbdd1282-7701-58ba-8698-9cfd8b344ae8
+  fw_row_tab:
+    -
+      value: 'O to P'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="/services/birth-or-death-certificate">Order a birth, death or marriage certificate</a></li><li><a href="/services/order-or-replace-a-bin">Order or replace a cart</a></li><li><a href="/pay-apply-and-renew#ways">Pay a parking ticket</a></li><li><a href="/pay-apply-and-renew#ways">Pay property tax</a></li><li><a href="/pay-apply-and-renew#ways">Pay your water and sewer bill</a></li></ul>'
+      format: fw_basic

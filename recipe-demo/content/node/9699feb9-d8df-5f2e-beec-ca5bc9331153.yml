@@ -1,0 +1,790 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9699feb9-d8df-5f2e-beec-ca5bc9331153
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    ea47e456-8994-5482-bac6-49615dd98fd7: node
+    7d73941a-9ab2-5820-a972-71afc40e5c8d: file
+    5005e597-2112-53db-83a9-df747b2ad508: node
+    a503d45a-7a86-5bf5-a621-e520b362c6fe: node
+    f29c1d7e-05f9-549d-81af-66a4e51b5554: node
+    8e176594-7800-5eec-834d-f16e319fd885: node
+    46f56c73-e12e-5159-92e1-271828316027: node
+    29a8c56e-a2f4-5e9e-87f8-ad01c3293c30: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Police Civilian Review Board, September 2, 2027'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-police-civilian-2027
+  path:
+    -
+      alias: /meetings/police-civilian-review-2-september-2027
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_location:
+    -
+      entity: ea47e456-8994-5482-bac6-49615dd98fd7
+  apex_event_start:
+    -
+      value: '2027-09-02T23:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: meeting
+  apex_featured_image:
+    -
+      alt: 'People around a meeting table'
+      title: ''
+      width: 1600
+      height: 2133
+      entity: 7d73941a-9ab2-5820-a972-71afc40e5c8d
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 70ad5130-8ae9-5d69-9415-f1fe782264e3
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Residents on the board look at complaints and police policy. The public may listen and speak.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Read the agenda'
+              options: {  }
+              target_uuid: 9699feb9-d8df-5f2e-beec-ca5bc9331153
+              uri: 'internal:/meetings/police-civilian-review-2-september-2027'
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-meetings-8db4da'
+          pb_content_title:
+            -
+              value: 'Police Civilian Review Board, September 2, 2027'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ffe1cade-df01-5f2f-952e-7178e53c8a72
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>When</dt><dd>Thursday, September 2, 2027, 6pm</dd><dt>Where</dt><dd>Meeting Room A, first floor, City Hall, 200 Civic Center Plaza</dd><dt>From home</dt><dd>Open to the public, in person only. Read the packet before you come</dd><dt>To speak</dt><dd>Fill in a speaker card at the door, with your name and the item number</dd><dt>Access</dt><dd>Call 555-0177 about disability access and sign language, or 555-0188 about interpreters</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Date and place'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 811f45d5-d2fa-545c-98ec-8e38955ba5b4
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4d5e10ca-40ed-5994-bddf-67a5ea4c0e2b
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7358a820-96b9-53dd-aae2-0932b1eb6f59
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The clerk calls the roll, and the board approves the minutes of its last meeting.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-police-civilian-2027-agenda-meeting-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Roll call and minutes'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9a0b9b61-5a27-5e6b-9cd9-d5a5dd4e6088
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3b78f2e6-3253-5482-b95b-38e1b66dbecc
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Residents speak on anything that is not on the agenda. The chair calls the speaker cards in order.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-police-civilian-2027-agenda-meeting-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Public comment'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ca52452d-c770-55ac-9972-cf3b60432f01
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 056b3be0-29ca-5061-93f9-dce780eacf73
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The board reviews the complaints it has received since its last meeting.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-police-civilian-2027-agenda-meeting-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Complaints received'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 76e1175f-8733-5d31-986e-44ac7ecfa372
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 56267557-ea9a-5b76-9cb6-e9586234f65f
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The board discusses a policy on the agenda and hears from residents.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-police-civilian-2027-agenda-meeting-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Police policy'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: db8ddd93-7765-5ebc-8e90-021fac0722cf
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0293adf2-985f-53de-abe5-27c3666c5ff9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Staff explain how a resident can bring a complaint to the board.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Contact us'
+                              options: {  }
+                              target_uuid: 5005e597-2112-53db-83a9-df747b2ad508
+                              uri: 'internal:/contact-us'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-police-civilian-2027-agenda-meeting-i5-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'How to make a complaint'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0b735c67-1a77-5a82-afef-3804dd9d99f1
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 93c8e148-80ce-569e-9697-873df1bc1c99
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The chair sets the date of the next meeting.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-police-civilian-2027-agenda-meeting-i6-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Reports and next dates'
+          pb_content_title:
+            -
+              value: 'The agenda'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: false
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--accordion-agenda hx-sc-band-accordion-agenda'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4345e624-42f0-557e-9671-5061edcc5106
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Forms, maps, reports and guides are kept in one place.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Documents library'
+              options: {  }
+              target_uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+              uri: 'internal:/forms-and-documents-library'
+          pb_content_title:
+            -
+              value: 'Looking for a city paper?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 99d25c1c-f37d-5661-8576-01c10fea5a45
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5943d499-f3d7-5b67-a255-f20bf502e2a0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Wednesday, September 1</p><p>Parks, playing fields, pools and trails.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Parks meeting'
+                      options: {  }
+                      target_uuid: f29c1d7e-05f9-549d-81af-66a4e51b5554
+                      uri: 'internal:/meetings/parks-advisory-1-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'Parks and Recreation Advisory Board'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-police-civilian-2027-cards-meetings-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2276da52-de85-56a6-bc86-ebdb5235f13e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Thursday, September 9</p><p>What gets built in the city, and where.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Planning meeting'
+                      options: {  }
+                      target_uuid: 8e176594-7800-5eec-834d-f16e319fd885
+                      uri: 'internal:/meetings/planning-commission-9-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'Planning Commission'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-police-civilian-2027-cards-meetings-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e71649f1-0002-5470-9627-0763f3237671
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Tuesday, September 14</p><p>Votes on city plans and programs.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Council meeting'
+                      options: {  }
+                      target_uuid: 46f56c73-e12e-5159-92e1-271828316027
+                      uri: 'internal:/meetings/city-council-14-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'City Council'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-police-civilian-2027-cards-meetings-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7beeff3c-9aef-5f90-b59a-6f6e9badc6ec
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Thursday, September 16</p><p>Old buildings and what happens to them.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Preservation meeting'
+                      options: {  }
+                      target_uuid: 29a8c56e-a2f4-5e9e-87f8-ad01c3293c30
+                      uri: 'internal:/meetings/historic-preservation-16-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'Historic Preservation Board'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-police-civilian-2027-cards-meetings-i4
+          pb_content_title:
+            -
+              value: 'Other meetings'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 2
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--text hx-sc-gallery-carousel-text-row'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: arrows
+          pb_display_slide_gap:
+            -
+              value: 24
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+  apex_summary:
+    -
+      value: 'Residents on the board look at complaints and police policy. The public may listen and speak.'
+  field_meta_tags:
+    -
+      value: '{"description":"The Police Civilian Review Board meets Thursday, September 2, 2027, at 6pm. See the agenda, how to speak and how to reach the room."}'

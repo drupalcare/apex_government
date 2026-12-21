@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: c8dcebd3-984a-5889-a278-2b6aec6765d2
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    02a65113-abb1-58a6-b716-8f1db3af8a39: menu_link_content
+    fc8b243c-10c3-511a-bd66-7dbb97c3733d: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Public meetings and events'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: fc8b243c-10c3-511a-bd66-7dbb97c3733d
+      uri: 'internal:/public-meetings-and-events'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 9
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:02a65113-abb1-58a6-b716-8f1db3af8a39'
+  revision_translation_affected:
+    -
+      value: true

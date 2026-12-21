@@ -1,0 +1,855 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9b3c46aa-a498-5488-bf61-bba8fe1894ff
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    2f36cee2-7f73-5e3b-adf1-75226d2da2c9: node
+    7e8c80a4-28df-599b-a5a4-1d21cd863b11: node
+    88189fba-7c76-519d-be58-3dcf16ff7c93: node
+    5005e597-2112-53db-83a9-df747b2ad508: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Projects and initiatives'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-projects
+  path:
+    -
+      alias: /projects-and-initiatives
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"What the city is building and repairing now: the Court Street water main, the Elm Street streetscape and 12th Street resurfacing."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6495cdaa-bb3e-5cbf-b129-9396ef5bc87b
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>New pipes, better sidewalks and smoother roads. See what is being built, where it is and when it ends.</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-works-crew-3ce8d4'
+          pb_content_title:
+            -
+              value: 'Projects and initiatives'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-aperture hx-sc-hero-aperture'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 93d87bfe-eda0-57cf-ae8f-daa2adb03f82
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6316a257-abd1-5d54-bde1-50416df10ab4
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>In progress, phase 2 of 3</strong></p><p>Replacing 3.2 miles of iron pipe laid in 1938.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 2f36cee2-7f73-5e3b-adf1-75226d2da2c9
+                      uri: 'internal:/projects/court-street-water-main'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-courtstreet-7d3bea'
+                  pb_content_title:
+                    -
+                      value: 'Court Street water main'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-projects-cards-projects-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 13430c5c-0c49-5a2c-81fd-81fb6e1b1d0f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>In design</strong></p><p>Wider sidewalks, street trees and safer crossings.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 7e8c80a4-28df-599b-a5a4-1d21cd863b11
+                      uri: 'internal:/projects/elm-street-streetscape'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-elm-street-08de5c'
+                  pb_content_title:
+                    -
+                      value: 'Elm Street streetscape (Sample)'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-projects-cards-projects-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6ba674db-b726-5778-82ba-6584825b8381
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Planned</strong></p><p>A new road surface and fresh lane markings.</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 88189fba-7c76-519d-be58-3dcf16ff7c93
+                      uri: 'internal:/projects/12th-street-resurfacing'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-12th-street-671ebe'
+                  pb_content_title:
+                    -
+                      value: '12th Street resurfacing (Sample)'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-projects-cards-projects-i3
+          pb_content_title:
+            -
+              value: 'What we are building'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fe7a9871-aa13-5d0d-8250-073f622dd832
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a0a85a39-838a-5dc5-9c18-75b6571edc42
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8ad99ddb-a5bc-5f5b-b39b-913e7729acf0
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 03b0ea47-9665-5ddb-8870-a4971e8966f7
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_government:government-town-c044eb'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-projects-tabs-near-i1-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 67e83596-4c6e-5c3b-872d-f1813d24aa99
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Crews are laying a new water main between 6th and 11th until November 19, 2027.</p><ul><li><a href="/projects/court-street-water-main">Follow the Court Street work</a></li><li><a href="/service-status-and-outages">See street closures today</a></li></ul>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'Court Street is one lane each way'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-projects-tabs-near-i1-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-projects-tabs-near-i1-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: Downtown
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f2939875-9dd8-535e-9c4f-03573a690e8d
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 04ae2a42-efe9-5783-aeb1-7c4a3ea71147
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 751eb537-bfe8-5ac2-84e2-984dc965cc8c
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_government:government-rezoning-268bf2'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-projects-tabs-near-i2-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 07f2d6c9-a65e-5f45-af43-7f1d40f921fe
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Planning and Development is drawing new sidewalks, crossings and rows of trees.</p><ul><li><a href="/projects/elm-street-streetscape">See the Elm Street plan</a></li><li><a href="/meetings/planning-commission-9-september-2027">Planning Commission, September 9</a></li></ul>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'The sidewalks are being redrawn'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-projects-tabs-near-i2-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-projects-tabs-near-i2-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Elm Street'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2e187915-99ae-5d69-8758-8062ebbc2083
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4c97e6df-80ec-5085-8f2c-68d87cc105b1
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 9ad7f5e3-2cf3-5aed-8531-19cc460e0d35
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_government:government-311-pothole-316b87'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-projects-tabs-near-i3-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: c1d13a22-3c1b-53e6-913e-34a63cecf5b4
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Until the crews arrive, 311 still takes reports of potholes and broken curbs here.</p><ul><li><a href="/projects/12th-street-resurfacing">See the 12th Street work</a></li><li><a href="/report-a-problem-311">Report a pothole</a></li></ul>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'A new surface is planned'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-projects-tabs-near-i3-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-projects-tabs-near-i3-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: '12th Street'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Work near you'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--image pb-sl-tabs--vertical hx-sc-tabs-image-side'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_right
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 37f05fec-140d-5641-a811-59baa9a30275
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Write to Public Works with the name of the street, or call 311.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5005e597-2112-53db-83a9-df747b2ad508
+              uri: 'internal:/contact-us'
+          pb_content_title:
+            -
+              value: 'Questions about a project?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

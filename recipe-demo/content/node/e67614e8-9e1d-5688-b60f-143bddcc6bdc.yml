@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e67614e8-9e1d-5688-b60f-143bddcc6bdc
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2757a368-f4cd-53da-bad8-f1372b7f9be9: node
+    15e722cc-05a1-571a-903a-1cf623c910e1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Utility Payment Center'
+  created:
+    -
+      value: 1796090400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-utility-payment-center
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '88 River Road'
+  fw_row_label:
+    -
+      value: 'Pay a water bill in person'
+  fw_row_link:
+    -
+      title: 'See the office'
+      options: {  }
+      target_uuid: 2757a368-f4cd-53da-bad8-f1372b7f9be9
+      uri: 'internal:/locations/utility-payment-center'
+  fw_row_list:
+    -
+      entity: 15e722cc-05a1-571a-903a-1cf623c910e1
+  fw_row_text:
+    -
+      value: '<p>Open 8am to 5pm, Monday to Friday. Cash, check, card or money order, with no fee.</p>'
+      format: fw_basic

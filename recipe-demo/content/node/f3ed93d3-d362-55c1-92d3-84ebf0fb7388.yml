@@ -1,0 +1,588 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f3ed93d3-d362-55c1-92d3-84ebf0fb7388
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    f242dcce-9b97-589b-8480-f28a679454a9: taxonomy_term
+    11e2c660-888f-5eaa-b83c-151fecc23d13: file
+    35dfff5a-be49-514b-bb8f-4d59a42418e7: node
+    fc55bb69-65b9-5d1d-9b22-0b50a82dc170: node
+    31bde549-3103-5715-bfd2-24c6f5a43ef1: node
+    094a7c42-5e23-5a79-b3b7-9da0d298f89f: node
+    f160b00f-3c48-5fdd-abf7-27d0f103c876: node
+    eab103af-29b0-59fe-8b46-cc0e92188b37: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Leaf collection starts October 4'
+  created:
+    -
+      value: 1796148000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-leaf-october
+  path:
+    -
+      alias: /news/leaf-collection-starts-4-october
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>Check your zone map for the week your street is collected. Rake leaves to the curb, and keep them out of the drains.</p><h2>Rake to the curb, then look up your zone</h2><p>From Monday, October 4, Public Works crews collect leaves street by street. Crews collect leaves street by street, by zone.</p><p>Find your street on the bin collection zone map. It shows your zone and has the leaf collection weeks on the back.</p><p>Rake your leaves to the curb. Keep them out of the drains. If a crew missed your street, do not wait for the next round. Tell 311 the address and the day.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: f242dcce-9b97-589b-8480-f28a679454a9
+  apex_featured_image:
+    -
+      alt: 'A crew sweeping up autumn leaves on a street'
+      title: ''
+      width: 1600
+      height: 800
+      entity: 11e2c660-888f-5eaa-b83c-151fecc23d13
+  apex_published_date:
+    -
+      value: '2027-08-05T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 38775b89-da1a-5de8-a6e9-0fbc912d796a
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Check your zone map for the week your street is collected. Rake leaves to the curb, and keep them out of the drains.</p><p>Public Works</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'August 5, 2027'
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-leaves-9dfcf1'
+          pb_content_title:
+            -
+              value: 'Leaf collection starts October 4'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1a39ae47-4854-50d5-9953-755095b6a448
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>From Monday, October 4, Public Works crews collect leaves street by street. Crews collect leaves street by street, by zone.</p><p>Find your street on the bin collection zone map. It shows your zone and has the leaf collection weeks on the back.</p><p>Rake your leaves to the curb. Keep them out of the drains. If a crew missed your street, do not wait for the next round. Tell 311 the address and the day.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Open the zone map'
+              options: {  }
+              target_uuid: 35dfff5a-be49-514b-bb8f-4d59a42418e7
+              uri: 'internal:/documents/bin-collection-zone-map'
+          pb_content_title:
+            -
+              value: 'Rake to the curb, then look up your zone'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 69bb6c88-d244-5d47-a68d-6c84870066d3
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Where</dt><dd>Every street on a collection route</dd><dt>When</dt><dd>From Monday, October 4, 2027, by zone</dd><dt>Who is affected</dt><dd>Every home on a collection route</dd><dt>Contact</dt><dd>Public Works, through the contact page, or call 311</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Key facts'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c0fd0ee2-c4d8-586d-b0bc-1b3d20b03611
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 777163e6-82b8-5a0d-8273-85755225df79
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 35dfff5a-be49-514b-bb8f-4d59a42418e7
+                      uri: 'internal:/documents/bin-collection-zone-map'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_government:government-bins-44a723'
+                  pb_content_title:
+                    -
+                      value: 'The zone map and the leaf weeks'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 22f07cec-3106-5996-be45-fcd938c83e98
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: fc55bb69-65b9-5d1d-9b22-0b50a82dc170
+                      uri: 'internal:/faq/paint-and-batteries'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_government:government-paint-batteries-f7510e'
+                  pb_content_title:
+                    -
+                      value: 'What to do with paint and batteries'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_title:
+            -
+              value: 'Plan around the work'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5b4130cc-dfcf-5b37-b493-d1d88d75ad1e
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e9561cdb-2bd4-5d9a-a6aa-c8f07570d193
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Water and Sewer</p><p>August 3, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 31bde549-3103-5715-bfd2-24c6f5a43ef1
+                      uri: 'internal:/news/court-street-work-begins'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-courtstreet-7d3bea'
+                  pb_content_title:
+                    -
+                      value: 'Water main replacement on Court Street begins August 16'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-leaf-october-rows-news-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6e78ed38-3eac-533b-9b18-c9824e8969d6
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Planning</p><p>July 30, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 094a7c42-5e23-5a79-b3b7-9da0d298f89f
+                      uri: 'internal:/news/neighborhood-grant-2028-open'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-grants-12eb87'
+                  pb_content_title:
+                    -
+                      value: '2028 Neighborhood Grant Program opens'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-leaf-october-rows-news-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 39714388-d9c2-5c00-a4cf-5e7a3256808f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Planning</p><p>July 22, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: f160b00f-3c48-5fdd-abf7-27d0f103c876
+                      uri: 'internal:/news/how-a-rezoning-works'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-rezoning-268bf2'
+                  pb_content_title:
+                    -
+                      value: 'How a rezoning works'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-leaf-october-rows-news-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 409e4be1-2a0f-5f89-9466-7a12b6ad1276
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Finance</p><p>July 15, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: eab103af-29b0-59fe-8b46-cc0e92188b37
+                      uri: 'internal:/news/reading-your-property-tax-bill'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-taxbill-365825'
+                  pb_content_title:
+                    -
+                      value: 'Reading your property tax bill'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-leaf-october-rows-news-i4
+          pb_content_title:
+            -
+              value: 'More news'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 2
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--image hx-sc-gallery-carousel-image-row'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 24
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+  apex_summary:
+    -
+      value: 'Check your zone map for the week your street is collected. Rake leaves to the curb, and keep them out of the drains.'
+  field_meta_tags:
+    -
+      value: '{"description":"Leaf collection starts October 4. Check your zone map for the week your street is collected, and keep leaves out of the drains."}'

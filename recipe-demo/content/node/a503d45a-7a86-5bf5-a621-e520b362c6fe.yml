@@ -1,0 +1,999 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    5005e597-2112-53db-83a9-df747b2ad508: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Forms and documents'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-documents
+  path:
+    -
+      alias: /forms-and-documents-library
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Find city forms, maps, reports and plain-language guides in one place, with the file type and size of each one."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 19d8da09-f94a-551e-8595-91be848691c2
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every form, map, report and guide the city publishes, sorted by kind. Need a paper copy? Ask at City Hall, 200 Civic Center Plaza.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:#documents-by-kind'
+              title: 'Browse by kind'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-forms-b84490'
+          pb_content_title:
+            -
+              value: 'Forms and documents'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a484f8b9-8fff-50b8-8995-f5d135cdc15c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Search this website</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 22088d76-133d-57bf-b7cc-ab86f69b2f66
+          bundle: wg_search_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--search hx-sc-facts-widget-search'
+          wg_content_search_action:
+            -
+              uri: 'internal:/search'
+              title: null
+              options: {  }
+          wg_content_search_button:
+            -
+              value: Search
+          wg_content_search_keyword_label:
+            -
+              value: 'Search this website'
+          wg_content_search_keyword_param:
+            -
+              value: keys
+          wg_content_search_placeholder:
+            -
+              value: 'Try license, zone map or tax'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 57f009e4-d748-5398-9336-1ecb7dc84e8f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card over to see what is inside.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Most asked for'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 406f6f4c-88cc-50b5-a334-5e83b310841e
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1c7b46df-f4dc-5c46-abb9-cb20b6a86a2d
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1b5d4bc3-0a90-51f4-aa36-11352f079f38
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Find your street and the letter of its zone. The map also has the leaf collection weeks.</p><p><a href="/documents/bin-collection-zone-map">Open the zone map</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Which zone are you in?'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-cards-documents-2-i1-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a2662bf0-19b4-5363-b0fd-4328f44fdc73
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-doc-map-6bf48d'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-cards-documents-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 76eb5781-66be-5119-889d-ffd08e77eeb9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>PDF, 1.8 MB</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Bin collection zone map'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-cards-documents-2-i1-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-listing-documents-cards-documents-2-i1 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7a34e655-9e1a-51d8-a7e1-2ea144fad073
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d42a6689-949a-5271-b213-011a28a719d8
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Ask for a new license or tell us about a move. Bring it to City Hall or send it online.</p><p><a href="/documents/business-license-application">Open the form</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Two pages to fill in'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-cards-documents-2-i2-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 27c64ba6-9ab3-548a-a4a2-9a5fb3db7b9f
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-doc-license-f62d60'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-cards-documents-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 95dc528c-60e5-5592-9687-c6bf39e52b82
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>PDF, 240 KB</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Business license application'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-cards-documents-2-i2-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-listing-documents-cards-documents-2-i2 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 63fc80c8-043a-5a5f-9021-bb3e9e433949
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9b847ab3-20aa-5743-bce9-44e1814c5c1d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>What came in, what was spent and what got built, with a chart for each department.</p><p><a href="/documents/annual-report-in-brief">Open the report</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'The year in eight pages'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-cards-documents-2-i3-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a7df77b9-c577-52c2-b101-0c4c2a2b74ff
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-doc-report-00aa07'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-cards-documents-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 52d2dacf-a575-5724-be7b-1f795d3ed03e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>PDF, 900 KB</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Annual report in brief (Sample)'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-cards-documents-2-i3-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-listing-documents-cards-documents-2-i3 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-grid
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 56b0dfa9-d429-56a0-937e-1c2911743c1d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2 id="documents-by-kind">Documents by kind</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6d42c09b-fe28-5474-8507-eb256894d694
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 78c16b0b-0129-52e5-85c7-6b7211a4a604
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 046c9195-e9f0-5d3a-8173-a1c922578b71
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Start online where you can. Each page has the paper form too.</p><ul><li><a href="/documents/business-license-application">Business license application form</a> PDF, 240 KB</li><li><a href="/services/building-permit">Building permit application</a> Web page</li><li><a href="/services/residential-parking-permit">Residential parking permit application</a> Web page</li><li><a href="/services/homestead-exemption">Homestead exemption application</a> Web page</li></ul>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Forms to fill in'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-tabs-documents-i1-i1
+                  pb_content_tab_name:
+                    -
+                      value: Forms
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7622978-b93b-5f25-9c06-d9db9452f2b7
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 35e79f2c-ee72-5dd7-8307-74761d35e743
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Find your zone, your nearest counter and the streets that are closed.</p><ul><li><a href="/documents/bin-collection-zone-map">Bin collection zone map</a> PDF, 1.8 MB</li><li><a href="/locations-and-office-finder">Offices and counters</a> Web page</li><li><a href="/service-status-and-outages">Street closures and outages</a> Web page</li><li><a href="/projects-and-initiatives">Projects near you</a> Web page</li></ul>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Maps of the city'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-tabs-documents-i2-i1
+                  pb_content_tab_name:
+                    -
+                      value: Maps
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b6b2f117-dca4-5512-873e-732b3ab767d6
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4901877f-cc47-5c6d-b5c4-737b456097df
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>See where the money goes and what the council decided.</p><ul><li><a href="/documents/annual-report-in-brief">Annual report in brief (Sample)</a> PDF, 900 KB</li><li><a href="/budget-spending-and-open-data">Budget and open data</a> Web page</li><li><a href="/public-meetings-and-events">Meeting agendas and minutes</a> Web page</li><li><a href="/bids-contracts-and-procurement">Bids and contracts</a> Web page</li></ul>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Reports and records'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-tabs-documents-i3-i1
+                  pb_content_tab_name:
+                    -
+                      value: Reports
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2d4f5df6-9653-5257-84f6-1a33d4bfef90
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a8dfd752-9f65-58b3-aa59-cd353a8edf5a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Short explainers for the questions we hear most.</p><ul><li><a href="/news/how-a-rezoning-works">How a rezoning works</a> Web page</li><li><a href="/news/reading-your-property-tax-bill">Reading your property tax bill</a> Web page</li><li><a href="/topic-life-event-hub">Starting a business</a> Web page</li><li><a href="/public-records-foia-requests">Asking for a public record</a> Web page</li></ul>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Guides in plain words'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-documents-tabs-documents-i4-i1
+                  pb_content_tab_name:
+                    -
+                      value: Guides
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--index hx-sc-tabs-index'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d424f8e8-7ce3-5363-baaa-fec3d3411adf
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us what you are trying to do and we can point you to the right form.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5005e597-2112-53db-83a9-df747b2ad508
+              uri: 'internal:/contact-us'
+          pb_content_title:
+            -
+              value: 'Cannot find a form?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

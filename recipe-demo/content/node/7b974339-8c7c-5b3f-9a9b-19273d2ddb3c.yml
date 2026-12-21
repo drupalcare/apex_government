@@ -1,0 +1,380 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7b974339-8c7c-5b3f-9a9b-19273d2ddb3c
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    28183ec3-364e-5712-9ef4-10d447382320: node
+    e69c3b87-8906-515d-9d5a-cb836ad1641f: node
+    c080cad8-1212-51da-a8c6-df15b3566cd1: node
+    fc55bb69-65b9-5d1d-9b22-0b50a82dc170: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'What if something was built without a permit?'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-built-without-permit
+  path:
+    -
+      alias: /faq/built-without-a-permit
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Bring what you know about the work to the Permit Center, 415 Water Street. See what to gather and what to ask when you get there."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0122fb39-d549-5c93-87c6-e7d19b490698
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e0fe6890-5a55-56a5-9331-3bf404d30a0a
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-building-site-c8a4ac'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-built-without-permit-hero-question-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2821d0cc-94a2-523e-98fd-028cb428d136
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Bring what you know about the work to the Permit Center, 415 Water Street. Staff will tell you what to do next.</p><p>Planning to build something new? Read how to get a <a href="/services/building-permit">building permit</a> first.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'What if something was built without a permit?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-built-without-permit-hero-question-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 52e28b15-5ce7-5017-848e-1733893c3e02
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>What to do</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8dd28909-31cc-5646-8ceb-d7531dbe2c72
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>Gather what you know<p>Write down what was built, where, and when you think it was done.</p></li><li>Visit the Permit Center<p>Take your notes, the property address and a photo ID to 415 Water Street.</p></li><li>Ask what is next<p>Staff will tell you what to bring and what to do. Keep a copy of anything you sign.</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f620846f-b7d6-575f-b62b-4edb329d2394
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Related questions'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b43980a2-7f6f-58c0-91d3-9e1af069a5fd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How do I appeal a parking ticket?'
+                      options: {  }
+                      target_uuid: 28183ec3-364e-5712-9ef4-10d447382320
+                      uri: 'internal:/faq/appeal-parking-ticket'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-built-without-permit-links-questions-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 62edcb4d-142f-5fd8-90b3-832e203e9bff
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Can I pay in installments?'
+                      options: {  }
+                      target_uuid: e69c3b87-8906-515d-9d5a-cb836ad1641f
+                      uri: 'internal:/faq/pay-in-installments'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-built-without-permit-links-questions-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4a0dd404-d5f7-5de8-8701-90bafcac328c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Why is my water bill higher than usual?'
+                      options: {  }
+                      target_uuid: c080cad8-1212-51da-a8c6-df15b3566cd1
+                      uri: 'internal:/faq/water-bill-higher'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-built-without-permit-links-questions-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 97c318f4-e6de-5010-9204-8863228d43cd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What do I do with paint and batteries?'
+                      options: {  }
+                      target_uuid: fc55bb69-65b9-5d1d-9b22-0b50a82dc170
+                      uri: 'internal:/faq/paint-and-batteries'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-built-without-permit-links-questions-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

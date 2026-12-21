@@ -1,0 +1,1242 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fc8b243c-10c3-511a-bd66-7dbb97c3733d
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Public meetings and events'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-meetings
+  path:
+    -
+      alias: /public-meetings-and-events
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"The next five public meetings, what each city board decides, and how to attend, speak or watch from home."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 72fc0bd9-55fc-5a66-93a7-5bd3faabe72c
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Find the next meeting and read the agenda. Then come and listen, or sign up and speak.</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-chamber-c685f3'
+          pb_content_title:
+            -
+              value: 'Public meetings and events'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-aperture hx-sc-hero-aperture'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9342b9c3-f49b-5c3b-ae91-1f97668af9fe
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>The next five dates</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: abbdcf76-822b-5299-b1db-a373ddd2eb46
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>Wednesday, September 1<p><a href="/meetings/parks-advisory-1-september-2027">Parks and Recreation</a></p><p>Next meeting</p></li><li>Thursday, September 2<p><a href="/meetings/police-civilian-review-2-september-2027">Police Civilian Review</a></p><p>In person</p></li><li>Thursday, September 9<p><a href="/meetings/planning-commission-9-september-2027">Planning Commission</a></p><p>In person</p></li><li>Tuesday, September 14<p><a href="/meetings/city-council-14-september-2027">City Council</a></p><p>Online too</p></li><li>Thursday, September 16<p><a href="/meetings/historic-preservation-16-september-2027">Historic Preservation</a></p><p>In person</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9cb95d60-fec1-5ce8-816f-50d54b821246
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e4c56bb6-7533-5a42-a27d-e6f29ccaaab8
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2c62d9c9-b494-5bf6-a9a9-cb542dc48de1
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 02f1738d-012f-53cc-97be-0f7f2d76f90d
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_government:government-chamber-dc2d8e'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-meetings-tabs-boards-i1-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 1048d038-7aa5-51f4-9f3b-1cab7a5dc06a
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Sets the budget, passes local laws and votes on rezoning.</p><ul><li><strong>Next meeting</strong> Tuesday, September 14, 2027</li><li><strong>How to attend</strong> In person, streamed online and carried on cable channel 12.</li><li><a href="/meetings/city-council-14-september-2027">Agenda, packet and room</a></li></ul>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'City Council'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-meetings-tabs-boards-i1-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-meetings-tabs-boards-i1-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'City Council'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7fa1bef8-7ca1-5db6-9035-74f6d8ea7768
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8076a445-dcf8-5ca0-9212-9195df9d2bdc
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: d53d36a8-528d-5637-9a5d-2f53a9f84bfe
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_government:government-rezoning-268bf2'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-meetings-tabs-boards-i2-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: b4fbaafc-1e38-5605-8403-1cebe49a7f60
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Reviews what gets built and where, then advises the council.</p><ul><li><strong>Next meeting</strong> Thursday, September 9, 2027</li><li><strong>How to attend</strong> The agenda lists each case, and the packet has the staff report.</li><li><a href="/meetings/planning-commission-9-september-2027">Agenda, packet and room</a></li></ul>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'Planning Commission'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-meetings-tabs-boards-i2-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-meetings-tabs-boards-i2-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Planning Commission'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 355029dc-26d6-5b96-80bc-5c357eb67b88
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 03f0dd13-66b2-5267-b0ba-61980d838c1e
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: e7a964e7-3532-5af3-87c5-1bfd45bbb586
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_government:government-grants-12eb87'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-meetings-tabs-boards-i3-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 2cd8e52a-d0e5-54dc-8666-ecfda15774a8
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>The advisory board for parks, playing fields, pools and trails.</p><ul><li><strong>Next meeting</strong> Wednesday, September 1, 2027</li><li><strong>How to attend</strong> In person only. The agenda and the packet are on the meeting page.</li><li><a href="/meetings/parks-advisory-1-september-2027">Agenda, packet and room</a></li></ul>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'Parks and Recreation Advisory Board'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-meetings-tabs-boards-i3-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-meetings-tabs-boards-i3-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Parks and Recreation'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a332d822-b7c0-506e-b302-2fcb438ed6ad
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6a3e9a94-d126-5a2c-ab9e-eac4c2b405b2
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 567ac292-138b-518b-91d5-a34a8c536cd7
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_government:government-meetings-8db4da'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-meetings-tabs-boards-i4-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: b1f3c0f6-063c-5826-809d-4e799e662fd2
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Residents who look at complaints and police policy.</p><ul><li><strong>Next meeting</strong> Thursday, September 2, 2027</li><li><strong>How to attend</strong> Open to the public, in person only. Read the packet before you come.</li><li><a href="/meetings/police-civilian-review-2-september-2027">Agenda, packet and room</a></li></ul>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'Police Civilian Review Board'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-meetings-tabs-boards-i4-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-meetings-tabs-boards-i4-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Police Civilian Review'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1aca5bb3-6ba6-5461-8d26-ecf4719b1e36
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 29930a55-0bb3-59a2-a377-56c430042ae9
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: fb60fc4c-2358-50cf-9c3a-6aeb92177371
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_government:government-cityhall-a1ba9b'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-meetings-tabs-boards-i5-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: b5939a3f-b308-57dd-815c-e4694c86c556
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Looks after old buildings, street fronts and landmarks.</p><ul><li><strong>Next meeting</strong> Thursday, September 16, 2027</li><li><strong>How to attend</strong> In person only. The meeting page has the time and the room.</li><li><a href="/meetings/historic-preservation-16-september-2027">Agenda, packet and room</a></li></ul>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'Historic Preservation Board'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-meetings-tabs-boards-i5-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-meetings-tabs-boards-i5-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Historic Preservation'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'All meetings by board'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--tabs-folder hx-sc-band-tabs-folder'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_opacity
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a99e437d-6dc3-5433-8a9f-a56edf5c3911
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5ae8b424-1702-51aa-b15b-fd15f35354e2
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f881bc88-8331-5dab-946d-517e2e324ca1
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Come to the room named on the meeting page. Take a seat in the public rows.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-meetings-faq-meetings-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'How do I attend?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 86692d6b-816a-570a-8c81-6846cce91741
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 05029c5d-ecdb-5cf3-9827-930347f8674a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Fill in a speaker card at the door before the item you care about comes up. Give your name and the item number.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-meetings-faq-meetings-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'How do I speak?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 931f14c2-f251-5618-a8fb-3a12f1e9fc58
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 86e120ea-90b1-51b0-8bfa-fd16d7796718
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>City Council is streamed online and carried on cable channel 12. The other boards meet in person only.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-meetings-faq-meetings-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Where can I watch from home?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 00f7c657-d1b0-5106-a303-9d526345133a
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d9585090-6b93-54b4-8787-99a4d91bd7c7
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Call <a href="tel:555-0177">555-0177</a> about disability access and sign language, or <a href="tel:555-0188">555-0188</a> about interpreters. Name the meeting and the date.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-meetings-faq-meetings-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Who do I ask about access?'
+          pb_content_title:
+            -
+              value: 'How to take part'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: true
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-accordion pb-sl-accordion--faq hx-sc-faq-accordion-faq'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

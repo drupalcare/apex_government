@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 611c8d19-13a3-5e5d-ab1c-870f2b6ce1ab
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    24751355-64d3-5578-8e7a-b1557bbf8abf: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Pay, apply and renew'
+  menu_name:
+    -
+      value: footer
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M180-120q-24 0-42-18t-18-42v-660h60v660h660v60H180Zm75-135v-334h119v334H255Zm198 0v-540h119v540H453Zm194 0v-170h119v170H647Z"/></svg>'
+          position: before
+      target_uuid: 24751355-64d3-5578-8e7a-b1557bbf8abf
+      uri: 'internal:/pay-apply-and-renew'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 2
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

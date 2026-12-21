@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: fd4a80c5-b03c-54d6-a38a-16bd7a468097
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-ask-water-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-ask-water-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15962
+  status:
+    -
+      value: true

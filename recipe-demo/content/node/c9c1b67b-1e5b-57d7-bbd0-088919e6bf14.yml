@@ -1,0 +1,1424 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c9c1b67b-1e5b-57d7-bbd0-088919e6bf14
+  bundle: apex_landing_page
+  default_langcode: en
+  depends:
+    5005e597-2112-53db-83a9-df747b2ad508: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Report a problem (311)'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-report-311
+  path:
+    -
+      alias: /report-a-problem-311
+      langcode: en
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9bb397df-e5ca-5b8f-9f03-332dca6510c4
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<p>See something broken on a street, a sidewalk or a park? Tell us what it is and where, and we will send a crew.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:#report'
+              title: 'Report now'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-311-street-4e6670'
+          pb_content_title:
+            -
+              value: 'Report a problem (311)'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-masthead hx-sc-hero-masthead'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: be81bd32-600f-55c0-8fe5-09c4707bd92b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<p>Turn a card over to see what to tell us.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What you can report'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a7b0c803-4494-578a-850a-3e2a60dc8c6d
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 63075cbe-0057-5c29-bb1a-cf31726768bf
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e4666a63-850e-5695-a873-e907467d9443
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Give the nearest house number and the lane it is in.</p><p><a href="#report">Report it now</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What to tell us'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i1-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fba54aa8-d4a8-5e80-86ed-1168d553a25a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-311-pothole-316b87'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4e75de6b-230d-5a3d-81ba-8cb8e1743e5e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>A hole or a crack in the road</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: Pothole
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i1-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-report-311-cards-kinds-2-i1 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 047039bd-a4d3-5193-8ab3-9866c7a7b262
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: eb90dcd0-137c-56ef-b80c-b48215d95b3f
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Give the number on the pole, and say if the light is out or flickering.</p><p><a href="#report">Report it now</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What to tell us'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i2-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: a482e153-5511-5afa-bd66-15f0e66aa441
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-311-streetlight-cf5ffc'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d1c4e85a-9550-56a8-b46f-0908b290832b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Out, flickering or on all day</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: Streetlight
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i2-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-report-311-cards-kinds-2-i2 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6e0906f7-2f95-5540-93c0-ad348fe93a41
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2dab6392-87e7-5aef-a9ce-a1aff7c622a3
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Tell us if it is on public or private property, and how big it is.</p><p><a href="#report">Report it now</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What to tell us'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i3-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 14d8f998-dd62-5fea-9a1b-ff86a7289eb4
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-311-graffiti-29e4e9'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f92c711c-9c7a-5cb3-8bb2-3bc4d0a27d29
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>On a wall, a sign or a bridge</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: Graffiti
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i3-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-report-311-cards-kinds-2-i3 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c0fa4f11-67fe-584b-98f2-981247e262c8
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1476a3d3-8aa3-5252-9a62-c89c3f3f1c14
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Leave the cart at the curb and tell us your street address.</p><p><a href="#report">Report it now</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What to tell us'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i4-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9ed7a947-dc1e-5523-8f72-1a5485ef0d5c
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-311-missed-1414f7'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i4-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8ea5ef64-fa19-5fcb-a219-867da5b27dbb
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Trash, recycling or yard waste</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Missed collection'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i4-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-report-311-cards-kinds-2-i4 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e0f54459-ec2a-56d1-9e8c-20c4d43e756a
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3e18d3ab-3cd0-5e9c-bce2-af01821d313d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Tell us what was left and where. Do not move it yourself.</p><p><a href="#report">Report it now</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What to tell us'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i5-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3ca44984-6d41-5552-9ba3-65d7c64aaefd
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-311-dumping-19f30f'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i5-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 400d615d-b4b1-566e-9be2-5d9d4e566ef3
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Furniture, tires or bags</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Unlawful dumping'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i5-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-report-311-cards-kinds-2-i5 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ebeebc13-c03c-5e45-a31c-1856d35dcb7f
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cef3875b-c72f-57b0-b2ca-db8d499c52b1
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Name the two streets at the corner, and say which sign it is.</p><p><a href="#report">Report it now</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'What to tell us'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i6-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2d096f33-8890-57b0-bad9-a65f67e90608
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-311-sign-076622'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i6-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 51fb3c11-67e3-52b6-ac0d-6ca8573e074b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Bent, missing or hard to read</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Damaged sign'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-cards-kinds-2-i6-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-report-311-cards-kinds-2-i6 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-grid
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4f81e13f-2fe2-571b-846e-cfdcfde0ae7b
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5d9c27a0-6a65-514f-a654-500d72f58a1c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-311-map-d38e89'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-report-311-form-report-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1bcdc7e9-22f3-54b9-b778-877682c8832d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<h2 id="report">What happens next</h2><ol><li><strong>Sent.</strong> You get a report number.</li><li><strong>Checked.</strong> A crew goes to look at the problem.</li><li><strong>Fixed.</strong> We close the report and email you, if you left an address.</li></ol><p>For an emergency, call <a href="tel:911">911</a>.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-report-311-form-report-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7acd7946-3b6e-51e8-821a-a79e8602e7d6
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_title:
+                    -
+                      value: 'Send us a report'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_content_webform:
+                    -
+                      target_id: fw_report
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-report-311-form-report-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 35927191-980d-5f0b-b93f-c0b78c1685bb
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_body:
+                    -
+                      value: '<p>This is a demo form. It sends and keeps nothing.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-report-311-form-report-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c3e49e06-9f6b-51d6-b4bc-6893e74ee334
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<h2>What people report most</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 97c13332-cdf2-5955-8f1e-4af04abc09f5
+          bundle: wg_bars_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--bars hx-sc-facts-widget-bars'
+          wg_content_bars_caption:
+            -
+              value: 'Reports received in July 2027, by kind (Sample)'
+          wg_content_bars_head_label:
+            -
+              value: 'Kind of problem'
+          wg_content_bars_head_value:
+            -
+              value: Reports
+          wg_content_bars_items:
+            -
+              value: '140'
+              prefix: ''
+              unit: ''
+              unit_is_word: false
+              label: Pothole
+              source_url: ''
+              source_date: ''
+            -
+              value: '112'
+              prefix: ''
+              unit: ''
+              unit_is_word: false
+              label: 'Missed collection'
+              source_url: ''
+              source_date: ''
+            -
+              value: '84'
+              prefix: ''
+              unit: ''
+              unit_is_word: false
+              label: Streetlight
+              source_url: ''
+              source_date: ''
+            -
+              value: '56'
+              prefix: ''
+              unit: ''
+              unit_is_word: false
+              label: Graffiti
+              source_url: ''
+              source_date: ''
+          wg_content_bars_layout:
+            -
+              value: table
+          wg_content_bars_source:
+            -
+              value: '<p>Potholes and missed collections come first. The full list is with the <a href="/budget-spending-and-open-data#data">city data you can download</a>.</p>'
+              format: fw_basic
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e589c85e-4ee5-510a-b70c-7a9f12387d69
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 086b245d-ded4-5773-b5ef-81ab3df3f422
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f66d509a-9b9f-5632-9718-e945714454e2
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>No. You can send a report without your name or your email address. We only use the address to tell you when the problem is fixed.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-faq-report-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Do I have to give my name?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 94241e8b-18ae-5ab3-ab8b-0133715eb439
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2438e65c-2987-57bc-b234-a1c0267e78b9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Yes. Call <a href="tel:311">311</a>, or <a href="tel:555-0111">555-0111</a> from outside the county. Interpreters are on 555-0188.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-faq-report-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Can I report a problem by phone?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 43ae8353-ffc7-516b-a30d-1400d3e5baed
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5c0fb56c-b0d7-5c17-96a8-1e2febecf30a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Tell us anyway. We pass it to the right team, and they speak to the owner.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-faq-report-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'What if it is on private property?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3bc854f1-8893-5b81-b119-e12df99ce61c
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1da61525-0e83-5c59-b860-2af0f5bbb6af
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          pb_content_body:
+                            -
+                              value: '<p>Send a new report and put the old report number in the description, so the crew can see what was done before.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-report-311-faq-report-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'What if the problem comes back?'
+          pb_content_title:
+            -
+              value: 'Questions about reports'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: true
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-accordion pb-sl-accordion--qa hx-sc-faq-accordion-qa'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8ad22396-5512-500a-903d-04ef94330ed5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          pb_content_body:
+            -
+              value: '<p>For a bill, a permit or a record, our switchboard can find the right office for you.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5005e597-2112-53db-83a9-df747b2ad508
+              uri: 'internal:/contact-us'
+          pb_content_title:
+            -
+              value: 'Not a problem for 311?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  field_meta_tags:
+    -
+      value: '{"description":"Tell APEX Government about a pothole, a dark streetlight, graffiti, a missed collection, unlawful dumping or a damaged sign, and see what happens next."}'

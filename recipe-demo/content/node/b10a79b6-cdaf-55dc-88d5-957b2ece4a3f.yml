@@ -1,0 +1,1039 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b10a79b6-cdaf-55dc-88d5-957b2ece4a3f
+  bundle: apex_service
+  default_langcode: en
+  depends:
+    18777b86-3b3b-5251-a60d-63df2e54a5f9: file
+    a503d45a-7a86-5bf5-a621-e520b362c6fe: node
+    eab103af-29b0-59fe-8b46-cc0e92188b37: node
+    ea47e456-8994-5482-bac6-49615dd98fd7: node
+    5005e597-2112-53db-83a9-df747b2ad508: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Homestead exemption'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-service-exemption
+  path:
+    -
+      alias: /services/homestead-exemption
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A house and its property tax bill'
+      title: ''
+      width: 1600
+      height: 2133
+      entity: 18777b86-3b3b-5251-a60d-63df2e54a5f9
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fd1feba7-5443-583e-b4f3-f0aab45d4a5e
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Apply with a form for a homestead exemption on the home you live in. Start from forms and documents.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Get the application'
+              options: {  }
+              target_uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+              uri: 'internal:/forms-and-documents-library'
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-taxes-320744'
+          pb_content_title:
+            -
+              value: 'Homestead exemption'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 87559a29-6e2d-5ecd-a58d-3d6e0881cabf
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Fee</dt><dd>Ask at City Hall, or look on the application</dd><dt>When to apply</dt><dd>Look on the application for its dates</dd><dt>Where</dt><dd>With a form, at City Hall, 200 Civic Center Plaza</dd><dt>Open</dt><dd>8am to 5pm, Monday to Friday</dd><dt>What to bring</dt><dd>Your property address, your tax bill and a photo ID</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'At a glance'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d51dba6c-7bc5-51f7-b4c4-f8afda0d1fc6
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>From form to answer</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 093a5810-0d0b-5904-8b37-4f0d9b1a3131
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>Find<p>Open the homestead exemption application in forms and documents.</p></li><li>Fill in<p>Add your property address and the account number from your tax bill.</p></li><li>Hand in<p>Bring the form to City Hall, or ask the clerk where to send it.</p></li><li>Keep<p>Keep a copy of the form and the date you handed it in.</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 179915a3-9d65-5b6f-976b-d7eeb0b59e42
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d4bae9d5-a3c3-503a-8fb5-63f3d08ed512
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 021ab880-775a-53b1-a876-bd2d370ee174
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>In forms and documents, under Forms to fill in.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-faq-service-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Where is the form?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 11b97a7c-ff14-50b8-b9c8-0b4ae106e36f
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f6cc7432-1595-57ef-aab5-532cd3819f4b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The form, your tax bill and a photo ID.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-faq-service-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'What do I bring to City Hall?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 740aac76-87f8-5174-bb02-fc7a4b7e7b62
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0d2fd207-2740-5248-8fe8-6a3b9405c47a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The application explains who can. Ask at City Hall if you are not sure.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-faq-service-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Who can apply?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 17d3f0c1-5537-5ebe-a77e-2acaaafb3f66
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: adf69209-24d1-502e-bbc1-26fe1334f034
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>That is a separate appeal. You have 30 days from the date on your notice.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-faq-service-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'What if I disagree with my assessment?'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c103a1df-593f-5444-9acc-c11f7494b3ad
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1573a377-55dc-53a0-8c01-3d8e903f59af
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Read the explainer, which goes through each line of the bill.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-faq-service-i5-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'How do I read my tax bill?'
+          pb_content_title:
+            -
+              value: 'What to bring and common questions'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: true
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-accordion pb-sl-accordion--faq hx-sc-faq-accordion-faq'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ee8645f2-19f6-500d-86eb-ccad66b34b8f
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card over to see what each one is for.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Related services'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ae668e5e-4527-57a7-85a4-367b5600bce1
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 12e1b36a-2429-59fe-85e0-d18e570a4f17
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 61ffd0e5-4c81-5dd2-8b14-2c17535b9392
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>See where the exemption would show on your bill.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read the explainer'
+                              options: {  }
+                              target_uuid: eab103af-29b0-59fe-8b46-cc0e92188b37
+                              uri: 'internal:/news/reading-your-property-tax-bill'
+                          pb_content_title:
+                            -
+                              value: 'Before you apply'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-cards-related-2-i1-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6b7c643e-a442-5e87-a4c1-682b726981d4
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-taxbill-365825'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-cards-related-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4cf68d14-567f-5147-9bf9-55801c221bf2
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>What each line means</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Reading your property tax bill'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-cards-related-2-i1-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-service-exemption-cards-related-2-i1 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d7e2e8fd-294f-572f-bb95-ff855b008385
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 5ea58a19-fbf8-5a4e-bd86-d54bcb57956d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>8am to 5pm, Monday to Friday.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See the office'
+                              options: {  }
+                              target_uuid: ea47e456-8994-5482-bac6-49615dd98fd7
+                              uri: 'internal:/locations/city-hall'
+                          pb_content_title:
+                            -
+                              value: 'Plan your visit'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-cards-related-2-i2-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ad088db6-bf89-5f90-81a3-cba06716aaef
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-cityhall-83fbb5'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-cards-related-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f4ac62cc-605d-58b9-9b1e-080204f08583
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>200 Civic Center Plaza</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'City Hall'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-cards-related-2-i2-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-service-exemption-cards-related-2-i2 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 21e5699c-00f5-5bf6-b3d7-c651cefd159c
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1d3d1bd7-ca40-56d1-8af3-668710116d73
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Appeal forms, exemption forms and the zoning request are all here.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Open the library'
+                              options: {  }
+                              target_uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+                              uri: 'internal:/forms-and-documents-library'
+                          pb_content_title:
+                            -
+                              value: 'Find the form'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-cards-related-2-i3-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7fdb4202-ac5b-5660-9590-54438bfe6d1c
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-forms-b84490'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-cards-related-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1b4c988e-e8ba-500f-abb6-624587ad94bd
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Every form in one place</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Forms and documents'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-service-exemption-cards-related-2-i3-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-service-exemption-cards-related-2-i3 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-grid
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3dbeec81-c8b7-512e-a169-8c0e5a46d4ec
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Ask at City Hall, 200 Civic Center Plaza, or write to us with your property address.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5005e597-2112-53db-83a9-df747b2ad508
+              uri: 'internal:/contact-us'
+          pb_content_title:
+            -
+              value: 'Still need help with this?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_service_starting_price:
+    -
+      value: 'Ask at City Hall, or look on the application'
+  apex_service_type:
+    -
+      value: other
+  apex_summary:
+    -
+      value: 'Apply with a form for a homestead exemption on the home you live in. Start from forms and documents.'
+  field_meta_tags:
+    -
+      value: '{"description":"Apply for a homestead exemption on your property tax. See what to bring, the four steps and where to hand in the form."}'

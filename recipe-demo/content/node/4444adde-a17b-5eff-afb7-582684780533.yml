@@ -1,0 +1,317 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4444adde-a17b-5eff-afb7-582684780533
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    8ca08660-b273-554b-925f-5667e18a590f: file
+    46f56c73-e12e-5159-92e1-271828316027: node
+    5005e597-2112-53db-83a9-df747b2ad508: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The City Manager (Sample)'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-city-manager
+  path:
+    -
+      alias: /leadership/city-manager
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Portrait drawing of the city manager in a navy suit and a red tie'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 8ca08660-b273-554b-925f-5667e18a590f
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9b8c1c46-6cb5-5b0d-85fd-cab413ef535c
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cfd7e937-b2c0-5ed8-9d33-67fc0219a956
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-leader-manager-2b01ab'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-city-manager-hero-person-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 058ecfa8-2319-5a3d-9a84-e62b717773bd
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Hired by the council</p><p>The city manager runs the departments day to day and reports to the council. This is a sample page for the demo.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The City Manager (Sample)'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-city-manager-hero-person-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3b66ec6a-095a-5c49-9cd9-a87031dcfc01
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: "<p>The council hires the city manager to run the city's departments. Each department head reports to the manager, and the manager reports to the council.</p><p>The manager writes the first draft of the budget each year. The mayor leads the council, and the council votes on it.</p><p>Between meetings, the manager answers the questions the council raises, and makes sure each department can say what it did and what it plans.</p>"
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See the council meeting'
+              options: {  }
+              target_uuid: 46f56c73-e12e-5159-92e1-271828316027
+              uri: 'internal:/meetings/city-council-14-september-2027'
+          pb_content_title:
+            -
+              value: 'A job done mostly through the departments'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d06213e8-68db-5871-a710-6c68760f50cd
+          bundle: wg_links_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--links hx-sc-facts-widget-links'
+          wg_content_links_items:
+            -
+              label: 'Visit the office'
+              uri: /locations/city-hall
+              note: 'City Hall, 200 Civic Center Plaza. Open 8am to 5pm, Monday to Friday.'
+              tone: ''
+            -
+              label: 'Write to the manager'
+              uri: /contact-us
+              note: 'Use the contact form and say it is for the city manager.'
+              tone: ''
+            -
+              label: 'See the schedule'
+              uri: /public-meetings-and-events
+              note: 'Hear the manager report at a council meeting.'
+              tone: ''
+          wg_content_links_layout:
+            -
+              value: rows
+          wg_content_links_title:
+            -
+              value: 'Reach the city manager'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2b04a172-c986-547f-a995-0a71c1cff5c8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Call 311, or tell us what you need and we will find the right office.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5005e597-2112-53db-83a9-df747b2ad508
+              uri: 'internal:/contact-us'
+          pb_content_title:
+            -
+              value: 'Questions?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'The city manager runs the departments day to day and reports to the council. This is a sample page for the demo.'
+  field_meta_tags:
+    -
+      value: '{"description":"The City Manager runs the city\u0027s departments and writes the first draft of the budget. See what the job involves and how to reach the office."}'

@@ -1,0 +1,448 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7289c86c-b841-5ba2-a3a2-3dcaa9c80a5a
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    e503f6f8-e449-5215-9027-584a1b071cec: file
+    ce202664-505d-59f2-84be-b1f8d1b5665b: node
+    35dfff5a-be49-514b-bb8f-4d59a42418e7: node
+    fd85770e-7838-5937-bff0-b150f945193f: node
+    a503d45a-7a86-5bf5-a621-e520b362c6fe: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Business license application form'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-business-application
+  path:
+    -
+      alias: /documents/business-license-application
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A license form beside a corner shop'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: e503f6f8-e449-5215-9027-584a1b071cec
+  apex_resource_type:
+    -
+      value: other
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2511b5a4-a2d9-5179-8e6d-4eecfbd6adbf
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 72e86fbf-ef20-5155-9ce1-0f8b1346f280
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-doc-license-f62d60'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-business-application-hero-document-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 719e1948-9a07-520a-98c3-7ef3e11ba6f9
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Two pages to fill in. Ask for a new license, or tell us about a move.</p><p>Rather have it on paper? Ask at <a href="/locations/city-hall">City Hall</a>, 200 Civic Center Plaza.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Download (PDF, 240 KB)'
+                      options: {  }
+                      target_uuid: 7289c86c-b841-5ba2-a3a2-3dcaa9c80a5a
+                      uri: 'internal:/documents/business-license-application'
+                  pb_content_title:
+                    -
+                      value: 'Business license application form'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-business-application-hero-document-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 867708a6-f82e-5885-8d47-a172c8fa63f3
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Kind</dt><dd>Form</dd><dt>Date</dt><dd>May 2027</dd><dt>Pages</dt><dd>2</dd><dt>Language</dt><dd>English</dd><dt>Department</dt><dd>Planning and Development</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'About this document'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 69e9149e-3412-5be2-84a9-9c309122d18a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Use this form to ask for a new business license, or to tell us about a move.</p><p>Fill in your business address and who we can contact. Bring it to the Permit Center, or send it online.</p><p>Not sure if your shop needs a building permit as well? Read the business license page first, or ask the Permit Center.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Business license'
+              options: {  }
+              target_uuid: ce202664-505d-59f2-84be-b1f8d1b5665b
+              uri: 'internal:/services/business-license'
+          pb_content_title:
+            -
+              value: 'What the form is for'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c64f33d8-5366-5ffe-96cd-e78210ae207b
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bbe36008-11bc-51cd-95ee-efb0b0000485
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Find your street and the letter of its zone.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open the map'
+                      options: {  }
+                      target_uuid: 35dfff5a-be49-514b-bb8f-4d59a42418e7
+                      uri: 'internal:/documents/bin-collection-zone-map'
+                  pb_content_title:
+                    -
+                      value: 'Bin collection zone map'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-business-application-cards-documents-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ed8616ad-2758-52dd-8df2-5fbdbb517acb
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The year in eight pages, with a chart for each department.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open the report'
+                      options: {  }
+                      target_uuid: fd85770e-7838-5937-bff0-b150f945193f
+                      uri: 'internal:/documents/annual-report-in-brief'
+                  pb_content_title:
+                    -
+                      value: 'Annual report in brief (Sample)'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-business-application-cards-documents-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9fe1923c-7e2d-551e-aea4-c8f81e3c5476
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Every form, map, report and guide, sorted by kind.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Browse the library'
+                      options: {  }
+                      target_uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+                      uri: 'internal:/forms-and-documents-library'
+                  pb_content_title:
+                    -
+                      value: 'All forms and documents'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-business-application-cards-documents-i3
+          pb_content_title:
+            -
+              value: 'Related documents'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--text-cards hx-sc-features-grid-text-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+  apex_summary:
+    -
+      value: 'Two pages to fill in. Ask for a new license, or tell us about a move.'
+  field_meta_tags:
+    -
+      value: '{"description":"Two pages to fill in for a new business license or a move. Download the form, bring it to the Permit Center or send it online."}'

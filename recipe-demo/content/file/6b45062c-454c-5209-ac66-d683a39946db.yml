@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6b45062c-454c-5209-ac66-d683a39946db
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-zone-map-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-zone-map-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14332
+  status:
+    -
+      value: true

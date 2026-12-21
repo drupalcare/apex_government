@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:28b38332-89b1-5395-92ff-9a3843d0f3b9'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_government
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-callout
+id: apex_government_highlight
+theme: apex_government
+region: highlight
+weight: 0
+provider: null
+plugin: 'block_content:28b38332-89b1-5395-92ff-9a3843d0f3b9'
+settings:
+  id: 'block_content:28b38332-89b1-5395-92ff-9a3843d0f3b9'
+  label: Highlight
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

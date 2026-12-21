@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 1904630e-e304-5ff8-a4c5-539dcb2c58cb
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-elm-street-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-elm-street-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14826
+  status:
+    -
+      value: true

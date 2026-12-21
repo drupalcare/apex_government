@@ -1,0 +1,313 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4274df10-4f1d-5b9e-a330-ddb20c14a6ec
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    d85a446b-6ea6-5c80-b859-6803989730bd: file
+    5005e597-2112-53db-83a9-df747b2ad508: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The Mayor (Sample)'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-person
+  path:
+    -
+      alias: /leadership/mayor
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Portrait drawing of the mayor, with long dark hair and a chain of office'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: d85a446b-6ea6-5c80-b859-6803989730bd
+  apex_person_role:
+    -
+      value: 'Elected by the whole city'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 98eca52c-ee0a-5eff-8385-934bce2a9f80
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cf8b2c89-1d95-554a-ae2b-561b9f45152d
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-leader-mayor-c2b6a4'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-hero-person-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2eef577f-1b84-586c-807e-c549dfa1c4fd
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Elected by the whole city</strong></p><p>The mayor leads the council, runs its meetings and speaks for the city.</p><p>She grew up four streets from City Hall and drove a city bus before she ran for council. She still takes the number 6 to work, and people still tell her when it is late.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The Mayor (Sample)'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-person-hero-person-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: eb92d92e-6a47-50e4-9a3e-27604a46809a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Two Tuesdays a month the mayor opens the council meeting, calls each item and invites people to speak. She has one vote, the same as every other member.</p><p>Between meetings she is out: at a school, on a torn-up street, in a shop that opened last week. What she hears comes back to the council as questions for the city manager, who runs the departments.</p><p>The budget takes up most of the spring. The city manager writes the first draft, and the mayor leads the hearings on it. Read <a href="/budget-spending-and-open-data">how the budget is set</a>.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'A job done mostly by listening'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4c6f5d6c-2e97-5faa-b684-b0e9ca151df4
+          bundle: wg_links_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--links hx-sc-facts-widget-links'
+          wg_content_links_items:
+            -
+              label: 'Visit the office'
+              uri: /locations/city-hall
+              note: 'City Hall, 200 Civic Center Plaza. Open 8am to 5pm, Monday to Friday.'
+              tone: ''
+            -
+              label: 'Write to the mayor'
+              uri: /contact-us
+              note: 'Use the contact form and say it is for the mayor.'
+              tone: ''
+            -
+              label: 'See the schedule'
+              uri: /public-meetings-and-events
+              note: 'Hear the mayor, or speak, at a council meeting.'
+              tone: ''
+          wg_content_links_layout:
+            -
+              value: rows
+          wg_content_links_title:
+            -
+              value: 'Reach the mayor'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b94ad949-f5a7-5664-a5fb-ca7672396c42
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Call 311, or tell us what you need and we will find the right office.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5005e597-2112-53db-83a9-df747b2ad508
+              uri: 'internal:/contact-us'
+          pb_content_title:
+            -
+              value: 'Questions?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'The mayor leads the council, runs its meetings and speaks for the city.'
+  field_meta_tags:
+    -
+      value: '{"description":"The mayor leads the council, runs its meetings and speaks for the city. See what the job involves and how to reach the office."}'

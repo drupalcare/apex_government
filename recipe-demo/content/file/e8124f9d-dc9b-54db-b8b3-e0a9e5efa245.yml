@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: e8124f9d-dc9b-54db-b8b3-e0a9e5efa245
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-rezoning-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-rezoning-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 13146
+  status:
+    -
+      value: true

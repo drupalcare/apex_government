@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c862b94c-dfe0-51be-8bc4-bb5e54317447
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e9e4907d-5999-5aff-a86e-36d5fe0018de: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Parks and Recreation Advisory Board'
+  created:
+    -
+      value: 1796130000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-parks-and-recreation-advisory-board
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '1'
+  fw_row_kicker:
+    -
+      value: Wednesday
+  fw_row_label:
+    -
+      value: Sep
+  fw_row_list:
+    -
+      entity: e9e4907d-5999-5aff-a86e-36d5fe0018de
+  fw_row_text:
+    -
+      value: '<p>Wednesday, September 1, 2027</p><p>In person only. The agenda and the packet are on the meeting page.</p><p><a href="/meetings/parks-advisory-1-september-2027">Meeting page</a></p>'
+      format: fw_basic

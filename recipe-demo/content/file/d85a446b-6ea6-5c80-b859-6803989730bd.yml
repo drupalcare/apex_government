@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: d85a446b-6ea6-5c80-b859-6803989730bd
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-leader-mayor-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-leader-mayor-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15704
+  status:
+    -
+      value: true

@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 684f301e-839e-58c2-94b9-a8e2a8bed1be
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    50972981-8131-5635-8776-c54885169e52: menu_link_content
+    df671e31-ab45-5e25-a7d9-b771fe88420f: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Starting a business'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: df671e31-ab45-5e25-a7d9-b771fe88420f
+      uri: 'internal:/topic-life-event-hub'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 4
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:50972981-8131-5635-8776-c54885169e52'
+  revision_translation_affected:
+    -
+      value: true

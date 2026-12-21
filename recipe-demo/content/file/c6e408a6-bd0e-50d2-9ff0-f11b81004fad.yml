@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c6e408a6-bd0e-50d2-9ff0-f11b81004fad
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-bulky-pickup-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-bulky-pickup-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 33437
+  status:
+    -
+      value: true

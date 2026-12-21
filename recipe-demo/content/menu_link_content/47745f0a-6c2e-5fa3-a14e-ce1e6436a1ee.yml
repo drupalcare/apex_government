@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 47745f0a-6c2e-5fa3-a14e-ce1e6436a1ee
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    3579b903-806b-5a06-a8a3-0c735d64604e: menu_link_content
+    9b3c46aa-a498-5488-bf61-bba8fe1894ff: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Projects and initiatives'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 9b3c46aa-a498-5488-bf61-bba8fe1894ff
+      uri: 'internal:/projects-and-initiatives'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 17
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:3579b903-806b-5a06-a8a3-0c735d64604e'
+  revision_translation_affected:
+    -
+      value: true

@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: bd226fb5-5720-5493-9e2b-fc94225c80a0
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    50972981-8131-5635-8776-c54885169e52: menu_link_content
+    c9c1b67b-1e5b-57d7-bbd0-088919e6bf14: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Report a problem (311)'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: c9c1b67b-1e5b-57d7-bbd0-088919e6bf14
+      uri: 'internal:/report-a-problem-311'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 3
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:50972981-8131-5635-8776-c54885169e52'
+  revision_translation_affected:
+    -
+      value: true

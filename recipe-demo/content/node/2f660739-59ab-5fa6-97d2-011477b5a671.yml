@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2f660739-59ab-5fa6-97d2-011477b5a671
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    fbdd1282-7701-58ba-8698-9cfd8b344ae8: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'S to W'
+  created:
+    -
+      value: 1796094000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-s-to-w
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '5 services'
+  fw_row_list:
+    -
+      entity: fbdd1282-7701-58ba-8698-9cfd8b344ae8
+  fw_row_tab:
+    -
+      value: 'S to W'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="/locations/utility-payment-center">Set up autopay</a></li><li><a href="/locations/utility-payment-center">Start or stop water service</a></li><li><a href="/topic-life-event-hub">Starting a business, step by step</a></li><li><a href="/faq/built-without-a-permit">What happens if work was done without a permit</a></li><li><a href="/faq/water-bill-higher">Why a bill came in higher than usual</a></li></ul>'
+      format: fw_basic

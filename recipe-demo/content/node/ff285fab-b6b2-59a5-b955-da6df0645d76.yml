@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ff285fab-b6b2-59a5-b955-da6df0645d76
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e9e4907d-5999-5aff-a86e-36d5fe0018de: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'City Council'
+  created:
+    -
+      value: 1796119200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-city-council
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '14'
+  fw_row_kicker:
+    -
+      value: Tuesday
+  fw_row_label:
+    -
+      value: Sep
+  fw_row_list:
+    -
+      entity: e9e4907d-5999-5aff-a86e-36d5fe0018de
+  fw_row_text:
+    -
+      value: '<p>Tuesday, September 14, 2027</p><p>In person, streamed online and carried on cable channel 12.</p><p><a href="/meetings/city-council-14-september-2027">Meeting page</a></p>'
+      format: fw_basic

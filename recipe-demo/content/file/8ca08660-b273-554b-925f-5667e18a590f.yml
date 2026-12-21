@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 8ca08660-b273-554b-925f-5667e18a590f
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-leader-manager-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-leader-manager-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 33004
+  status:
+    -
+      value: true

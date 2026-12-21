@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 754eeb3f-6b4c-5f5c-95a0-d5419b3126ea
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-parking-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-parking-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 27682
+  status:
+    -
+      value: true

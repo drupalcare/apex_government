@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e1eedfdf-fb39-51a1-8104-ddeca623b7f5
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e9e4907d-5999-5aff-a86e-36d5fe0018de: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Historic Preservation Board'
+  created:
+    -
+      value: 1796115600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-historic-preservation-board
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '16'
+  fw_row_kicker:
+    -
+      value: Thursday
+  fw_row_label:
+    -
+      value: Sep
+  fw_row_list:
+    -
+      entity: e9e4907d-5999-5aff-a86e-36d5fe0018de
+  fw_row_text:
+    -
+      value: '<p>Thursday, September 16, 2027</p><p>In person only. The meeting page has the time and the room.</p><p><a href="/meetings/historic-preservation-16-september-2027">Meeting page</a></p>'
+      format: fw_basic

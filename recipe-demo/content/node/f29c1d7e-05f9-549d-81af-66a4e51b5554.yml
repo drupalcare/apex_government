@@ -1,0 +1,790 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f29c1d7e-05f9-549d-81af-66a4e51b5554
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    ea47e456-8994-5482-bac6-49615dd98fd7: node
+    7bd178a5-2599-52eb-b645-edb6c03b4e9a: file
+    7e8c80a4-28df-599b-a5a4-1d21cd863b11: node
+    a503d45a-7a86-5bf5-a621-e520b362c6fe: node
+    9699feb9-d8df-5f2e-beec-ca5bc9331153: node
+    8e176594-7800-5eec-834d-f16e319fd885: node
+    46f56c73-e12e-5159-92e1-271828316027: node
+    29a8c56e-a2f4-5e9e-87f8-ad01c3293c30: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Parks and Recreation Advisory Board, September 1, 2027'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-parks-advisory-1-2027
+  path:
+    -
+      alias: /meetings/parks-advisory-1-september-2027
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_location:
+    -
+      entity: ea47e456-8994-5482-bac6-49615dd98fd7
+  apex_event_start:
+    -
+      value: '2027-09-01T23:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: meeting
+  apex_featured_image:
+    -
+      alt: 'Neighbors planting a shared garden'
+      title: ''
+      width: 1600
+      height: 800
+      entity: 7bd178a5-2599-52eb-b645-edb6c03b4e9a
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5519f72a-1701-5fe2-ad11-fae158f7916a
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The board talks about parks, playing fields, pools and trails, and hears from residents first.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Read the agenda'
+              options: {  }
+              target_uuid: f29c1d7e-05f9-549d-81af-66a4e51b5554
+              uri: 'internal:/meetings/parks-advisory-1-september-2027'
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-grants-12eb87'
+          pb_content_title:
+            -
+              value: 'Parks and Recreation Advisory Board, September 1, 2027'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fd817e7d-d77f-5f2c-9ce8-620eaedac057
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>When</dt><dd>Wednesday, September 1, 2027, 6pm</dd><dt>Where</dt><dd>Meeting Room B, first floor, City Hall, 200 Civic Center Plaza</dd><dt>From home</dt><dd>In person only. The agenda is on this page</dd><dt>To speak</dt><dd>Fill in a speaker card at the door, with your name and the item number</dd><dt>Access</dt><dd>Call 555-0177 about disability access and sign language, or 555-0188 about interpreters</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Date and place'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b8ed8d68-0f81-5be3-8995-c6070e774974
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4704ee80-7f61-52e3-a60a-c1393b5dd95e
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: df57e46f-bff9-5371-8ea0-0d47d3c7a26c
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The clerk calls the roll, and the board approves the minutes of its last meeting.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parks-advisory-1-2027-agenda-meeting-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Roll call and minutes'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d2493cf6-bc33-592b-9717-18ab3a03e4ba
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0958d983-0019-5f10-839f-9d5043bf5106
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Residents speak on anything that is not on the agenda. The chair calls the speaker cards in order.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parks-advisory-1-2027-agenda-meeting-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Public comment'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 56573b20-341a-59af-a1ac-d151f0372fbf
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e4ee7ba3-aaaa-5753-b3c3-6094a4812d9e
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Staff report on the fields and parks, and the board takes questions.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parks-advisory-1-2027-agenda-meeting-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Parks and playing fields'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 131edea1-7b0c-55ff-8701-348f813c701f
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e4e9d2ed-f337-517f-ab36-c77030fc0ffd
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The board hears a short report on pools and trails.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parks-advisory-1-2027-agenda-meeting-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Pools and trails'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: accd399a-973f-56dc-8437-3c423ff73376
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 457d6df8-ae19-5cce-9b02-cf47bb275edc
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Planning and Development shows where street trees are planned on Elm Street.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read about the project'
+                              options: {  }
+                              target_uuid: 7e8c80a4-28df-599b-a5a4-1d21cd863b11
+                              uri: 'internal:/projects/elm-street-streetscape'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parks-advisory-1-2027-agenda-meeting-i5-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Elm Street trees'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 73d5973a-e74f-5ea1-a7e8-a7cbffa2020a
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2599e361-02b9-5b03-aab7-380e353611fe
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The chair sets the date of the next meeting.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parks-advisory-1-2027-agenda-meeting-i6-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Reports and next dates'
+          pb_content_title:
+            -
+              value: 'The agenda'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: false
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--accordion-agenda hx-sc-band-accordion-agenda'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e66b1bf6-304d-5a97-a2b0-cfe8e404149d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Forms, maps, reports and guides are kept in one place.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Documents library'
+              options: {  }
+              target_uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+              uri: 'internal:/forms-and-documents-library'
+          pb_content_title:
+            -
+              value: 'Looking for a city paper?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8a9eefa0-2ddc-5707-b8f4-b19ad871ee94
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 68b5ebe8-f3e3-520b-a6c5-1e34119a9e1e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Thursday, September 2</p><p>Complaints and police policy.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Review Board meeting'
+                      options: {  }
+                      target_uuid: 9699feb9-d8df-5f2e-beec-ca5bc9331153
+                      uri: 'internal:/meetings/police-civilian-review-2-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'Police Civilian Review Board'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-parks-advisory-1-2027-cards-meetings-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0f833e60-565b-5716-ae0c-338763f9a138
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Thursday, September 9</p><p>What gets built in the city, and where.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Planning meeting'
+                      options: {  }
+                      target_uuid: 8e176594-7800-5eec-834d-f16e319fd885
+                      uri: 'internal:/meetings/planning-commission-9-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'Planning Commission'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-parks-advisory-1-2027-cards-meetings-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b9df38bf-6baf-5bf5-b6ca-f2812bd87bbe
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Tuesday, September 14</p><p>Votes on city plans and programs.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Council meeting'
+                      options: {  }
+                      target_uuid: 46f56c73-e12e-5159-92e1-271828316027
+                      uri: 'internal:/meetings/city-council-14-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'City Council'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-parks-advisory-1-2027-cards-meetings-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dd93b95c-6207-5780-ac3c-b63733e6be36
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Thursday, September 16</p><p>Old buildings and what happens to them.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Preservation meeting'
+                      options: {  }
+                      target_uuid: 29a8c56e-a2f4-5e9e-87f8-ad01c3293c30
+                      uri: 'internal:/meetings/historic-preservation-16-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'Historic Preservation Board'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-parks-advisory-1-2027-cards-meetings-i4
+          pb_content_title:
+            -
+              value: 'Other meetings'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 2
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--text hx-sc-gallery-carousel-text-row'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: arrows
+          pb_display_slide_gap:
+            -
+              value: 24
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+  apex_summary:
+    -
+      value: 'The board talks about parks, playing fields, pools and trails, and hears from residents first.'
+  field_meta_tags:
+    -
+      value: '{"description":"The Parks and Recreation Advisory Board meets Wednesday, September 1, 2027, at 6pm. See the agenda, how to speak and how to reach the room.","title":"Parks and Recreation Advisory Board, September 1, 2027"}'

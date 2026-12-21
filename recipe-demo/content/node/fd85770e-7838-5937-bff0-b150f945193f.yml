@@ -1,0 +1,448 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fd85770e-7838-5937-bff0-b150f945193f
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    690a13e1-3d3a-5259-af66-e7a998e3f292: file
+    fa94763d-d8c4-5d12-962a-8ed607ab5b7a: node
+    35dfff5a-be49-514b-bb8f-4d59a42418e7: node
+    7289c86c-b841-5ba2-a3a2-3dcaa9c80a5a: node
+    a503d45a-7a86-5bf5-a621-e520b362c6fe: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Annual report in brief (Sample)'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-annual-report-brief
+  path:
+    -
+      alias: /documents/annual-report-in-brief
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'An open report with a pie chart and bars'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 690a13e1-3d3a-5259-af66-e7a998e3f292
+  apex_resource_type:
+    -
+      value: other
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5bb80b21-5624-5203-966f-a38e75ac76f6
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a1b001b3-abff-55f8-a5d5-ba1a2af58bac
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-doc-report-00aa07'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-annual-report-brief-hero-document-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c5278c85-11ef-5b5f-9186-6b158d0f2323
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>What came in, what was spent and what got built, in eight pages with a chart for each department.</p><p>Rather have it on paper? Ask at <a href="/locations/city-hall">City Hall</a>, 200 Civic Center Plaza.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Download (PDF, 900 KB)'
+                      options: {  }
+                      target_uuid: fd85770e-7838-5937-bff0-b150f945193f
+                      uri: 'internal:/documents/annual-report-in-brief'
+                  pb_content_title:
+                    -
+                      value: 'Annual report in brief (Sample)'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-annual-report-brief-hero-document-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7e9b1207-cc2c-54eb-9c7c-157ab670c453
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Kind</dt><dd>Report</dd><dt>Date</dt><dd>August 2027</dd><dt>Pages</dt><dd>8</dd><dt>Language</dt><dd>English</dd><dt>Department</dt><dd>Finance</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'About this document'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 09a54f3a-e93a-5b0b-a3d6-603c718a8d1d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The report is a short version of the year. It shows what money came in, what was spent and what was built, with one chart for each department.</p><p>Read it alongside the budget pages if you want the detail behind a chart. Every figure in this sample is made up for the demo.</p><p>If a line looks wrong, or you want the long version, write to the Finance department through the contact page.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Budget, spending and open data'
+              options: {  }
+              target_uuid: fa94763d-d8c4-5d12-962a-8ed607ab5b7a
+              uri: 'internal:/budget-spending-and-open-data'
+          pb_content_title:
+            -
+              value: 'What the report covers'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c173e47a-1e91-5fe7-b957-0c608f18fe44
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 30307bc7-13b6-5c3f-931a-845300a166eb
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Find your street and the letter of its zone.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open the map'
+                      options: {  }
+                      target_uuid: 35dfff5a-be49-514b-bb8f-4d59a42418e7
+                      uri: 'internal:/documents/bin-collection-zone-map'
+                  pb_content_title:
+                    -
+                      value: 'Bin collection zone map'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-annual-report-brief-cards-documents-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 58024ed1-c936-5986-98bf-ccb0ab397991
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Two pages to fill in for a new license or a move.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open the form'
+                      options: {  }
+                      target_uuid: 7289c86c-b841-5ba2-a3a2-3dcaa9c80a5a
+                      uri: 'internal:/documents/business-license-application'
+                  pb_content_title:
+                    -
+                      value: 'Business license application form'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-annual-report-brief-cards-documents-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5e06c8f4-9d68-51bf-9cf4-08b6a8001291
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Every form, map, report and guide, sorted by kind.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Browse the library'
+                      options: {  }
+                      target_uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+                      uri: 'internal:/forms-and-documents-library'
+                  pb_content_title:
+                    -
+                      value: 'All forms and documents'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-annual-report-brief-cards-documents-i3
+          pb_content_title:
+            -
+              value: 'Related documents'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--text-cards hx-sc-features-grid-text-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+  apex_summary:
+    -
+      value: 'What came in, what was spent and what got built, in eight pages with a chart for each department.'
+  field_meta_tags:
+    -
+      value: '{"description":"The year in eight pages: what came in, what was spent and what got built, with a chart for each department. A sample document."}'

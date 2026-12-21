@@ -1,0 +1,735 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3ef85f02-64d8-5b6d-ab5a-29107019bd3c
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    5005e597-2112-53db-83a9-df747b2ad508: node
+    a503d45a-7a86-5bf5-a621-e520b362c6fe: node
+    d2cad7c0-5767-5c69-9eea-524d92809715: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Bids, contracts and procurement'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-bids-procurement
+  path:
+    -
+      alias: /bids-contracts-and-procurement
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"See what the city is buying, when each bid closes and how to ask a question. Open bids and awarded contracts, newest first."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f347d404-5ac6-55d0-92eb-6262b56669dd
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>See what the city is buying and when each bid closes. Read the notice, then follow its steps to respond.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See all bids'
+              options: {  }
+              target_uuid: 3ef85f02-64d8-5b6d-ab5a-29107019bd3c
+              uri: 'internal:/bids-contracts-and-procurement'
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-ledger-2723ab'
+          pb_content_title:
+            -
+              value: 'Bids, contracts and procurement'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ac37b1f5-0a12-5116-800c-79ef37b1bf71
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Search this website</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 19259f3b-ac84-5d4a-8639-073abf8493eb
+          bundle: wg_search_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--search hx-sc-facts-widget-search'
+          wg_content_search_action:
+            -
+              uri: 'internal:/search'
+              title: null
+              options: {  }
+          wg_content_search_button:
+            -
+              value: Search
+          wg_content_search_keyword_label:
+            -
+              value: 'Search this website'
+          wg_content_search_keyword_param:
+            -
+              value: keys
+          wg_content_search_placeholder:
+            -
+              value: 'Search this website'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a02267d6-5be1-56eb-a734-11a5b368d27d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>All bids and contracts, newest first</h2><table><thead><tr><th scope="col">Title</th><th scope="col">Kind</th><th scope="col">Posted</th><th scope="col">Deadline or last day</th></tr></thead><tbody><tr><td>Street signs for Court Street, supply and delivery</td><td>Bid</td><td>August 9, 2027</td><td>September 10, 2027</td></tr><tr><td>Replacement carts for the 2028 collection round</td><td>Bid</td><td>August 4, 2027</td><td>September 3, 2027</td></tr><tr><td>Water main pipe and fittings, Court Street phase 3</td><td>Bid</td><td>July 27, 2027</td><td>September 1, 2027</td></tr><tr><td>Elm Street streetscape design services</td><td>Contract</td><td>July 12, 2027</td><td>Open until filled</td></tr><tr><td>Court Street water main phase 2, award notice</td><td>Award</td><td>June 28, 2027</td><td>Not applicable</td></tr><tr><td>Paper and print services, annual contract</td><td>Contract</td><td>June 14, 2027</td><td>Open until filled</td></tr></tbody></table>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--table hx-sc-intro-simple-table'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fde61586-e9c8-575f-a937-b1c9aed0c591
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card over to see what to do.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Three steps to take part'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c97c0846-66a9-51f4-b808-dbcd41433482
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a160ce75-0f25-5901-bc12-127fe2ca6b05
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 35ccc211-6b0c-5c56-b6de-dba75120aa9b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Each notice says what the city needs, when it closes and who to ask.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read the list'
+                              options: {  }
+                              target_uuid: 3ef85f02-64d8-5b6d-ab5a-29107019bd3c
+                              uri: 'internal:/bids-contracts-and-procurement'
+                          pb_content_title:
+                            -
+                              value: 'Read the notice'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-bids-procurement-cards-hearings-2-i1-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7e9976f6-84e8-5302-a082-5ced12faa076
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-notice-board-23d9eb'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-bids-procurement-cards-hearings-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 48e669c1-01c8-5685-b4ea-998b1e62d6b6
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Start here</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Find a bid'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-bids-procurement-cards-hearings-2-i1-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-bids-procurement-cards-hearings-2-i1 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d1deac90-58e4-5b85-9cc3-07cb963444c2
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1f5bfc1f-e295-5670-bd51-f82f8bf630f5
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Use the contact page and give the title of the bid. We reply to the person who asked.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Contact us'
+                              options: {  }
+                              target_uuid: 5005e597-2112-53db-83a9-df747b2ad508
+                              uri: 'internal:/contact-us'
+                          pb_content_title:
+                            -
+                              value: 'Write to us'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-bids-procurement-cards-hearings-2-i2-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9b803d90-d268-560a-b440-6c79f2611be2
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-help-desk-91ba33'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-bids-procurement-cards-hearings-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: df8368a7-0322-5c30-9a3c-0e027a093d98
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Before the deadline</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Ask a question'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-bids-procurement-cards-hearings-2-i2-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-bids-procurement-cards-hearings-2-i2 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9958f563-c8fe-5aea-b169-2698b1180984
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0877afb9-3d9e-5435-ba19-12cc8ef89778
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The notice names where to send your response. Check the date and time.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Forms and documents'
+                              options: {  }
+                              target_uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+                              uri: 'internal:/forms-and-documents-library'
+                          pb_content_title:
+                            -
+                              value: 'Follow the steps'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-bids-procurement-cards-hearings-2-i3-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 36174a6e-821a-54cb-a6d2-7c6bb077105f
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-envelope-caf5c2'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-bids-procurement-cards-hearings-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 21f7b681-a445-5286-9786-7d5d1f3ec453
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>By the deadline</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Send your response'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-bids-procurement-cards-hearings-2-i3-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-bids-procurement-cards-hearings-2-i3 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-grid
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d4fc9a86-b52b-589b-bc6c-9d328fae5780
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Sign up once, and hear about bids and notices as they are posted.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Sign up for alerts'
+              options: {  }
+              target_uuid: d2cad7c0-5767-5c69-9eea-524d92809715
+              uri: 'internal:/service-status-and-outages'
+          pb_content_title:
+            -
+              value: 'Get notices by email'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

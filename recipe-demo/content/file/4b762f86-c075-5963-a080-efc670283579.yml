@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4b762f86-c075-5963-a080-efc670283579
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-bins-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-bins-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23517
+  status:
+    -
+      value: true

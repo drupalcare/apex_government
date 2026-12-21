@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 3976ac16-2acb-5d96-87c3-bafd5c8c062f
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    5a7a0d6d-40ba-5589-b404-24a8d912451d: menu_link_content
+    5d84871f-cf3c-5687-adc3-ba6ac2cbaf12: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Common questions'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: 5d84871f-cf3c-5687-adc3-ba6ac2cbaf12
+      uri: 'internal:/help-faq'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 21
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:5a7a0d6d-40ba-5589-b404-24a8d912451d'
+  revision_translation_affected:
+    -
+      value: true

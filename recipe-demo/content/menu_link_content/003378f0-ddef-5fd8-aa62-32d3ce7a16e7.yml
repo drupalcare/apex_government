@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 003378f0-ddef-5fd8-aa62-32d3ce7a16e7
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    2757a368-f4cd-53da-bad8-f1372b7f9be9: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Utility Payment Center'
+  menu_name:
+    -
+      value: fw-offices
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M180-120q-24 0-42-18t-18-42v-660h60v660h660v60H180Zm75-135v-334h119v334H255Zm198 0v-540h119v540H453Zm194 0v-170h119v170H647Z"/></svg>'
+          position: before
+      target_uuid: 2757a368-f4cd-53da-bad8-f1372b7f9be9
+      uri: 'internal:/locations/utility-payment-center'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 2
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

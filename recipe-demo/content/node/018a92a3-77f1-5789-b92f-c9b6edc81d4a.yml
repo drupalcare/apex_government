@@ -1,0 +1,691 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 018a92a3-77f1-5789-b92f-c9b6edc81d4a
+  bundle: apex_location
+  default_langcode: en
+  depends:
+    c7da3c0b-cc64-58ac-bb38-bbe60388e598: file
+    8e590366-5aaa-58d2-9f47-1a01b2fce9ef: node
+    940ce152-9576-53d1-b2d0-e6622e90b28d: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Records Annex'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-records-annex
+  path:
+    -
+      alias: /locations/records-annex
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A clerk at a desk between shelves of record boxes'
+      title: ''
+      width: 1600
+      height: 693
+      entity: c7da3c0b-cc64-58ac-bb38-bbe60388e598
+  apex_location_accessibility:
+    -
+      value: 'Ask about ramps, elevators or sign language on 555-0177'
+  apex_location_address_street:
+    -
+      value: '212 Civic Center Plaza, APEX'
+  apex_location_hours:
+    -
+      value: '<p>9am to 4pm, Monday to Friday</p>'
+      format: fw_basic
+  apex_location_phone:
+    -
+      value: 555-0100
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6dab11ee-df82-550a-bc42-9560a30d5d76
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Open 9am to 4pm, Monday to Friday, at 212 Civic Center Plaza, beside City Hall.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:#map'
+              title: 'See the map'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-records-c285e3'
+          pb_content_title:
+            -
+              value: 'Records Annex'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e0231793-d697-5bdf-b6ba-8198760ed79e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Address</dt><dd>212 Civic Center Plaza, APEX</dd><dt>Open</dt><dd>9am to 4pm, Monday to Friday</dd><dt>Phone</dt><dd>555-0100, main switchboard</dd><dt>By bus</dt><dd>Get off at Civic Center and walk across the plaza</dd><dt>Access</dt><dd>Ask about ramps, elevators or sign language on 555-0177</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Plan your visit'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9190da76-fe45-5edf-bf5d-71b24830d284
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card over to see what to bring.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What you can do here'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 24cbe276-3263-5242-9a03-38501c7eb249
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 97fb913c-8f49-567b-8963-00bd42895a14
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 981058d7-6af5-5527-9c34-eb90b55ce84a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Bring a photo ID and the date of the event you need the record for.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Birth or death certificate'
+                              options: {  }
+                              target_uuid: 8e590366-5aaa-58d2-9f47-1a01b2fce9ef
+                              uri: 'internal:/services/birth-or-death-certificate'
+                          pb_content_title:
+                            -
+                              value: 'What to bring'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-records-annex-cards-office-2-i1-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8cbebfd5-1ee4-5c77-90eb-2c25a8c3d863
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-certificates-c29618'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-records-annex-cards-office-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 03952065-f2f1-58a7-b22d-0518441cfd18
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Certificates</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Order a certificate'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-records-annex-cards-office-2-i1-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-records-annex-cards-office-2-i1 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 44cc1347-58a0-54c5-b400-f81a24b36ab7
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9a54ef34-a24a-5ec2-b769-0546978ab2c6
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A certified copy of a record costs $12 at the Records Annex.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Ask about a record'
+                              options: {  }
+                              target_uuid: 940ce152-9576-53d1-b2d0-e6622e90b28d
+                              uri: 'internal:/public-records-foia-requests'
+                          pb_content_title:
+                            -
+                              value: 'What it costs'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-records-annex-cards-office-2-i2-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bccc1d26-aa75-53d9-8163-df779f15021e
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-records-room-a37f74'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-records-annex-cards-office-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d76bd4fe-b93e-5c20-96dd-bfba437643fb
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Certified copies</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Get a certified copy'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-records-annex-cards-office-2-i2-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-records-annex-cards-office-2-i2 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5b777a3f-3e02-5c73-a347-f0940b5f24b5
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1ef38313-b030-50a4-867e-7ed8befb101b
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Use the request form, and say what you want and the dates it covers.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Make a request'
+                              options: {  }
+                              target_uuid: 940ce152-9576-53d1-b2d0-e6622e90b28d
+                              uri: 'internal:/public-records-foia-requests'
+                          pb_content_title:
+                            -
+                              value: 'How to ask'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-records-annex-cards-office-2-i3-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 335554bd-531e-5cc4-b9bb-1df13d206823
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-envelope-caf5c2'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-records-annex-cards-office-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 3a76f892-8233-58a8-8fa9-c5be8d860e26
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p id="map">Reports, contracts and letters</p>'
+                              format: fw_full
+                          pb_content_title:
+                            -
+                              value: 'Ask for public records'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-records-annex-cards-office-2-i3-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-records-annex-cards-office-2-i3 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-grid
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 484e10ca-2300-590f-94df-c46bc683fc3b
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Annex is beside City Hall. The red line is the walk from the bus stop.</p>'
+              format: fw_basic
+          pb_content_svg_image:
+            -
+              value: 'apex_government:government-map-records-annex-867dd3'
+          pb_content_title:
+            -
+              value: 'Where to find us'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_position:
+            -
+              value: below
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--image-caption-line hx-sc-band-image-caption-line'
+  apex_summary:
+    -
+      value: 'Open 9am to 4pm, Monday to Friday, at 212 Civic Center Plaza, beside City Hall.'
+  field_meta_tags:
+    -
+      value: '{"description":"The Records Annex is at 212 Civic Center Plaza, open 9am to 4pm, Monday to Friday. Order certificates and ask for records."}'

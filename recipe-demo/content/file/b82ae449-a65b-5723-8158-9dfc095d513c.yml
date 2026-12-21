@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b82ae449-a65b-5723-8158-9dfc095d513c
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-leader-communications-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-leader-communications-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20970
+  status:
+    -
+      value: true

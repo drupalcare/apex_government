@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: e503f6f8-e449-5215-9027-584a1b071cec
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-doc-license-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-doc-license-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14735
+  status:
+    -
+      value: true

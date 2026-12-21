@@ -1,0 +1,380 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 28183ec3-364e-5712-9ef4-10d447382320
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    e69c3b87-8906-515d-9d5a-cb836ad1641f: node
+    c080cad8-1212-51da-a8c6-df15b3566cd1: node
+    7b974339-8c7c-5b3f-9a9b-19273d2ddb3c: node
+    fc55bb69-65b9-5d1d-9b22-0b50a82dc170: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'How do I appeal a parking ticket?'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-question
+  path:
+    -
+      alias: /faq/appeal-parking-ticket
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Write to us within 21 days and say why the ticket is wrong. Appealing is free, and you do not have to pay the ticket first."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 58641ddc-ec0c-510b-94c7-b2a878af3621
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 62faae11-1ca1-5a48-9168-41efb99e6e2f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-ask-ticket-a1a5d9'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-question-hero-question-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7a9f4ac8-3efd-5789-8d00-5631ba40d041
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Write to us within <strong>21 days</strong> and say why the ticket is wrong. Count from the date on the ticket.</p><p>It is free to appeal, and you do not have to pay the ticket first.</p><p>If you decide not to appeal, you can <a href="/pay-apply-and-renew">pay the ticket online</a>.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'How do I appeal a parking ticket?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-question-hero-question-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 209fd8e8-8179-5f59-84e7-beb09371e2ab
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>What to do</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7a1c2c36-413f-5261-9a60-fd4168909f3c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>Find the number<p>Look at the top of the ticket. Write down its number, the date and the street.</p></li><li>Say what happened<p>Tell us in a few lines why the ticket is wrong. Add a photo of the sign, the meter or your permit if you have one.</p></li><li>Send it in<p>Bring it to City Hall, 200 Civic Center Plaza, or send it through the <a href="/contact-us">contact page</a>. Keep a copy.</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fcf3e916-b2ce-555c-8a21-dbd1bdb0b2c5
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Related questions'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ab27ad06-da75-5d7c-8e70-d92124f18b66
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Can I pay in installments?'
+                      options: {  }
+                      target_uuid: e69c3b87-8906-515d-9d5a-cb836ad1641f
+                      uri: 'internal:/faq/pay-in-installments'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-question-links-questions-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a5754339-7a76-5076-bc30-4e58e027a2a9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Why is my water bill higher than usual?'
+                      options: {  }
+                      target_uuid: c080cad8-1212-51da-a8c6-df15b3566cd1
+                      uri: 'internal:/faq/water-bill-higher'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-question-links-questions-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 51ebf9da-cddd-5922-b6a7-31cb79f5d2d0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What if something was built without a permit?'
+                      options: {  }
+                      target_uuid: 7b974339-8c7c-5b3f-9a9b-19273d2ddb3c
+                      uri: 'internal:/faq/built-without-a-permit'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-question-links-questions-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4c003a9c-1466-5fb1-a870-c76826bebde5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What do I do with paint and batteries?'
+                      options: {  }
+                      target_uuid: fc55bb69-65b9-5d1d-9b22-0b50a82dc170
+                      uri: 'internal:/faq/paint-and-batteries'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-question-links-questions-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

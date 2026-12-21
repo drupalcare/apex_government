@@ -1,0 +1,228 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: dfb7d4f3-a46e-539c-82f1-c2044102efed
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    c3f3cb79-eb72-5a96-980b-068a20362d63: node
+    c9c1b67b-1e5b-57d7-bbd0-088919e6bf14: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Page not found'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-error-page
+  path:
+    -
+      alias: /not-found
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"This page of APEX Government cannot be found. Go on to one of the main pages, or use the search to find what you came for."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2741d464-e49a-53cd-81cb-2403c2f49495
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The address may have changed, or the page may have moved. Check the spelling in the address bar, or go on from one of these pages.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Page not found'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3b6ff9e0-de16-5005-ba11-ab21ce0e4a68
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 16b4a075-4522-5fcc-b8bb-8fbb2c758460
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'APEX Government online: report a problem, pay a bill, renew a license, find your trash day, see public meetings and follow work on your street.'
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df29106e-8012-5937-b420-72726ba63d47
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Find any APEX Government service by topic, by the first letter of what you want to do, or by who you are. Search all 32 services in one place.'
+                  pb_content_link_section_url:
+                    -
+                      title: 'All services and topics, A to Z'
+                      options: {  }
+                      target_uuid: c3f3cb79-eb72-5a96-980b-068a20362d63
+                      uri: 'internal:/all-services-and-topics-a'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6f494b65-d893-51fe-997c-fda1fb1b47a2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Tell APEX Government about a pothole, a dark streetlight, graffiti, a missed collection, unlawful dumping or a damaged sign, and see what happens next.'
+                  pb_content_link_section_url:
+                    -
+                      title: 'Report a problem (311)'
+                      options: {  }
+                      target_uuid: c9c1b67b-1e5b-57d7-bbd0-088919e6bf14
+                      uri: 'internal:/report-a-problem-311'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5c3ff044-e41b-5390-9745-ef4c77662784
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_title:
+                    -
+                      value: 'Type a word or two and see every page of the site that matches.'
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/search'
+                      title: Search
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-error-page-links-ways-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

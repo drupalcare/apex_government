@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4c7ecf65-4465-516a-8715-bf40944a6417
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-chamber-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-chamber-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 24244
+  status:
+    -
+      value: true

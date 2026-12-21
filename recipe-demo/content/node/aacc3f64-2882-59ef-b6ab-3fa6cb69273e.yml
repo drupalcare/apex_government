@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: aacc3f64-2882-59ef-b6ab-3fa6cb69273e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e9e4907d-5999-5aff-a86e-36d5fe0018de: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Planning Commission'
+  created:
+    -
+      value: 1796122800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-planning-commission
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '9'
+  fw_row_kicker:
+    -
+      value: Thursday
+  fw_row_label:
+    -
+      value: Sep
+  fw_row_list:
+    -
+      entity: e9e4907d-5999-5aff-a86e-36d5fe0018de
+  fw_row_text:
+    -
+      value: '<p>Thursday, September 9, 2027</p><p>The agenda lists each case, and the packet has the staff report.</p><p><a href="/meetings/planning-commission-9-september-2027">Meeting page</a></p>'
+      format: fw_basic

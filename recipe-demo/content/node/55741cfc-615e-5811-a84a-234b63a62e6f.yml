@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 55741cfc-615e-5811-a84a-234b63a62e6f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    fbdd1282-7701-58ba-8698-9cfd8b344ae8: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'B to F'
+  created:
+    -
+      value: 1796108400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-b-to-f
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '5 services'
+  fw_row_list:
+    -
+      entity: fbdd1282-7701-58ba-8698-9cfd8b344ae8
+  fw_row_tab:
+    -
+      value: 'B to F'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="/services/bulky-waste-collection">Book a bulky item pickup</a></li><li><a href="/locations/permit-center">Book an inspection</a></li><li><a href="/services/residential-parking-permit">Buy a residential parking permit</a></li><li><a href="/faq/paint-and-batteries">Drop off household hazardous waste</a></li><li><a href="/documents/bin-collection-zone-map">Find your trash day</a></li></ul>'
+      format: fw_basic

@@ -1,0 +1,28 @@
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:pb_block:f9bdbdbe-6846-5090-a8b1-372e89579b1f'
+  module:
+    - apex_block
+    - block_content
+  theme:
+    - apex_government
+third_party_settings:
+  apex_block:
+    block__title_visibility: none
+    block__title_tag: h2
+    block__classes: hx-sc-footer-block
+id: apex_government_footer_first_1
+theme: apex_government
+region: footer_first
+weight: 0
+provider: null
+plugin: 'block_content:f9bdbdbe-6846-5090-a8b1-372e89579b1f'
+settings:
+  id: 'block_content:f9bdbdbe-6846-5090-a8b1-372e89579b1f'
+  label: 'Contact us'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

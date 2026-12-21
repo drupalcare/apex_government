@@ -1,0 +1,303 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3b236109-dfb7-593c-a350-d30f93c369a3
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    24751355-64d3-5578-8e7a-b1557bbf8abf: node
+    d2cad7c0-5767-5c69-9eea-524d92809715: node
+    58e65bf0-71df-5d9f-bd17-530d0504c63f: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'About this design'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about-design
+  path:
+    -
+      alias: /about-this-design
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"This site is a demo of the APEX Government theme for Drupal. The city is fictional; see what the theme shows and who made it."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9d1eb3e0-fa26-516c-9ad1-23b71033f832
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>You are looking at a demo of APEX Government, a theme for Drupal. The city, its people, prices and results are invented.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:/'
+              title: 'See the home page'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-design-desk-187103'
+          pb_content_title:
+            -
+              value: 'About this design'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: efb0cc58-01b6-510e-9127-905142ee5303
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0c7872d1-1c3a-5a30-87ce-c5db90b275e2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The site opens on what people come to do: pay, report, apply. News and offices come after.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See a task page'
+                      options: {  }
+                      target_uuid: 24751355-64d3-5578-8e7a-b1557bbf8abf
+                      uri: 'internal:/pay-apply-and-renew'
+                  pb_content_title:
+                    -
+                      value: 'Start with the task'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-cards-design-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8df4e767-1599-542b-8c21-d0b0ad1f8981
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Navy, teal and one alert red. The red is kept for what is urgent and for small touches in the drawings.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the status page'
+                      options: {  }
+                      target_uuid: d2cad7c0-5767-5c69-9eea-524d92809715
+                      uri: 'internal:/service-status-and-outages'
+                  pb_content_title:
+                    -
+                      value: 'Colors from the logo'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-cards-design-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b97c7d7a-99cb-5207-bc69-69a6a2088da6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Every picture is a small SVG drawn for this site, so it stays sharp on any screen.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the drawings at work'
+                      options: {  }
+                      target_uuid: 58e65bf0-71df-5d9f-bd17-530d0504c63f
+                      uri: 'internal:/about-the-agency'
+                  pb_content_title:
+                    -
+                      value: 'Drawings, not photos'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-design-cards-design-i3
+          pb_content_title:
+            -
+              value: 'What to look for'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--text-cards hx-sc-features-grid-text-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e5c51852-f8d0-5a32-aa5a-2322a9d5114a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><strong>Made by Flash Web Center</strong></p><p>APEX Government is <a href="https://www.drupal.org/project/apex_government">free on Drupal.org</a>. <a href="https://flashwebcenter.com/">Flash Web Center</a> builds Drupal sites like this one.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,692 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2757a368-f4cd-53da-bad8-f1372b7f9be9
+  bundle: apex_location
+  default_langcode: en
+  depends:
+    ef8aedaf-9bd2-553c-8818-0845cebd59ef: file
+    24751355-64d3-5578-8e7a-b1557bbf8abf: node
+    c3f3cb79-eb72-5a96-980b-068a20362d63: node
+    fef02393-4b04-57b8-b97f-fcb99b3d4788: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Utility Payment Center'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-utility-center
+  path:
+    -
+      alias: /locations/utility-payment-center
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Three payment windows with customers at the counter'
+      title: ''
+      width: 1600
+      height: 693
+      entity: ef8aedaf-9bd2-553c-8818-0845cebd59ef
+  apex_location_accessibility:
+    -
+      value: 'Ask about ramps, elevators or sign language on 555-0177'
+  apex_location_address_street:
+    -
+      value: '88 River Road, APEX'
+  apex_location_hours:
+    -
+      value: '<p>8am to 5pm, Monday to Friday</p>'
+      format: fw_basic
+  apex_location_phone:
+    -
+      value: 555-0100
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ceaedb61-035b-5789-8166-db09183a3163
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Open 8am to 5pm, Monday to Friday, at 88 River Road.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              uri: 'internal:#map'
+              title: 'See the map'
+              options: {  }
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-utility-cb04b1'
+          pb_content_title:
+            -
+              value: 'Utility Payment Center'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a2f9144a-30ce-5731-b637-3521feace4e5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Address</dt><dd>88 River Road, APEX</dd><dt>Open</dt><dd>8am to 5pm, Monday to Friday</dd><dt>Phone</dt><dd>555-0100, main switchboard</dd><dt>By bus</dt><dd>Get off at River Road and walk to the payment windows</dd><dt>Access</dt><dd>Ask about ramps, elevators or sign language on 555-0177</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Plan your visit'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 72ee4e5d-b37c-51f4-a87f-575c4f1a3f72
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card over to see what to bring.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What you can do here'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e342696e-9e26-5d3d-8d95-53aad0930c1c
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 77ee6eda-4605-56b7-b3ff-cc3e19b36836
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c288a1b3-73f3-5d01-9ec8-aab2ad6a6b62
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Bring your bill. Cash, check, card or money order, with no fee.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See ways to pay'
+                              options: {  }
+                              target_uuid: 24751355-64d3-5578-8e7a-b1557bbf8abf
+                              uri: 'internal:/pay-apply-and-renew'
+                          pb_content_title:
+                            -
+                              value: 'What to bring'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-utility-center-cards-office-2-i1-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 9350cdad-9f61-5176-9024-a8292db1e9a9
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-task-pay-2c1728'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-utility-center-cards-office-2-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: ec7dddae-b34a-522f-a11a-d9215421e03d
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Payment windows</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Pay a water bill'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-utility-center-cards-office-2-i1-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-utility-center-cards-office-2-i1 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5c0f7df7-9451-5d04-85d7-5a5a219f6e8e
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6a9706e6-88f8-55e5-a701-a46bf6a3f90a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Tell the desk the address and the day you want the change.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Water and sewer services'
+                              options: {  }
+                              target_uuid: c3f3cb79-eb72-5a96-980b-068a20362d63
+                              uri: 'internal:/all-services-and-topics-a'
+                          pb_content_title:
+                            -
+                              value: 'What to say'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-utility-center-cards-office-2-i2-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2c62380a-c3d3-571d-a4d5-c2977b008b5d
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-water-6e1231'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-utility-center-cards-office-2-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: c22906e5-46e4-5777-aa7d-9a8099b8ecd0
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Service desk</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Start or stop water service'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-utility-center-cards-office-2-i2-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-utility-center-cards-office-2-i2 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8cf976b7-adab-5529-9e57-be6776991bef
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 16825b70-04b6-5870-baae-2ccbf0700f2f
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>We can look into a bill that is higher than usual.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Water hardship plan'
+                              options: {  }
+                              target_uuid: fef02393-4b04-57b8-b97f-fcb99b3d4788
+                              uri: 'internal:/services/water-hardship-plan'
+                          pb_content_title:
+                            -
+                              value: 'Ask before you pay'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-utility-center-cards-office-2-i3-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 0bcd8c3b-b7c2-56c6-ba08-9e163a43006a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_government:government-ask-water-d46847'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-utility-center-cards-office-2-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2b9afdb5-e8cd-55a6-b7ae-13dd6701a80f
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p id="map">Help with a bill</p>'
+                              format: fw_full
+                          pb_content_title:
+                            -
+                              value: 'Ask about a high bill'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-utility-center-cards-office-2-i3-i2
+                  pb_display_3d_height:
+                    -
+                      value: 380
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-utility-center-cards-office-2-i3 pb-pattern pb-pattern--3d-flip-box-hinge'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-grid
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9d981315-ffb5-5b4d-875a-fd460a4379d7
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Utility Payment Center is on River Road. The red line is the walk from the bus stop.</p>'
+              format: fw_basic
+          pb_content_svg_image:
+            -
+              value: 'apex_government:government-map-utility-payment-center-f9e27e'
+          pb_content_title:
+            -
+              value: 'Where to find us'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_position:
+            -
+              value: below
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--image-caption-line hx-sc-band-image-caption-line'
+  apex_summary:
+    -
+      value: 'Open 8am to 5pm, Monday to Friday, at 88 River Road.'
+  field_meta_tags:
+    -
+      value: '{"description":"The Utility Payment Center is at 88 River Road, open 8am to 5pm, Monday to Friday. Pay a water bill, or start or stop service."}'

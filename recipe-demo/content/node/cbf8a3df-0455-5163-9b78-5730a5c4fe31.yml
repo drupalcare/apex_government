@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cbf8a3df-0455-5163-9b78-5730a5c4fe31
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    fbdd1282-7701-58ba-8698-9cfd8b344ae8: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: R
+  created:
+    -
+      value: 1796097600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-r
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '4 services'
+  fw_row_list:
+    -
+      entity: fbdd1282-7701-58ba-8698-9cfd8b344ae8
+  fw_row_tab:
+    -
+      value: R
+  fw_row_text:
+    -
+      value: '<ul><li><a href="/bids-contracts-and-procurement">Register as a vendor</a></li><li><a href="/report-a-problem-311">Report a leak</a></li><li><a href="/report-a-problem-311">Report a missed collection</a></li><li><a href="/public-records-foia-requests">Request public records</a></li></ul>'
+      format: fw_basic

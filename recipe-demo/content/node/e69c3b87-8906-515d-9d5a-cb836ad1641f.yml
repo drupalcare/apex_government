@@ -1,0 +1,380 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e69c3b87-8906-515d-9d5a-cb836ad1641f
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    28183ec3-364e-5712-9ef4-10d447382320: node
+    c080cad8-1212-51da-a8c6-df15b3566cd1: node
+    7b974339-8c7c-5b3f-9a9b-19273d2ddb3c: node
+    fc55bb69-65b9-5d1d-9b22-0b50a82dc170: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Can I pay in installments?'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-pay-in-installments
+  path:
+    -
+      alias: /faq/pay-in-installments
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"You can ask. If you cannot pay a bill in full, ask us before it is due. See what to do and where to go."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d9f454ae-8f34-59f0-809f-76014ad385e8
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6043f4ba-1983-5a3a-9c01-97256d1d812e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-ask-plan-4c2f60'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-pay-in-installments-hero-question-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 51b78f63-87a3-5972-a727-7475df9ca856
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>You can ask. If you cannot pay a bill in full, ask us before it is due.</p><p>Paying all at once? See the <a href="/pay-apply-and-renew">ways to pay</a> and what each costs.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Can I pay in installments?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-pay-in-installments-hero-question-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 39885c3c-df2e-5615-8e04-2ccd8406ab78
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>What to do</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8f4f29b8-b155-519b-bb47-11e3fc833f69
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>Check the due date<p>Look at the top of your bill for the date it is due, and the account number.</p></li><li>Ask us first<p>Call 311, or go to the Utility Payment Center, 88 River Road, before that date.</p></li><li>Say what you can pay<p>Tell us what you can pay now, and we will tell you what is possible.</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8d40d6e0-5b45-55ee-8add-eb98c6d2bf3d
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Related questions'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 88e5526e-5818-521e-baf4-c7911dad739c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How do I appeal a parking ticket?'
+                      options: {  }
+                      target_uuid: 28183ec3-364e-5712-9ef4-10d447382320
+                      uri: 'internal:/faq/appeal-parking-ticket'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-pay-in-installments-links-questions-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f494acd9-fc36-5a71-a402-a57e4791b58a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Why is my water bill higher than usual?'
+                      options: {  }
+                      target_uuid: c080cad8-1212-51da-a8c6-df15b3566cd1
+                      uri: 'internal:/faq/water-bill-higher'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-pay-in-installments-links-questions-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 23633ac6-203a-5888-ac67-8694f0a448c9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What if something was built without a permit?'
+                      options: {  }
+                      target_uuid: 7b974339-8c7c-5b3f-9a9b-19273d2ddb3c
+                      uri: 'internal:/faq/built-without-a-permit'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-pay-in-installments-links-questions-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 48e0bde1-db6f-5ec1-b644-dbfe1b1b7f0f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What do I do with paint and batteries?'
+                      options: {  }
+                      target_uuid: fc55bb69-65b9-5d1d-9b22-0b50a82dc170
+                      uri: 'internal:/faq/paint-and-batteries'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-pay-in-installments-links-questions-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

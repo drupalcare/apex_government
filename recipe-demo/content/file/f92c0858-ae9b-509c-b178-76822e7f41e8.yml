@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f92c0858-ae9b-509c-b178-76822e7f41e8
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-building-site-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-building-site-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15986
+  status:
+    -
+      value: true

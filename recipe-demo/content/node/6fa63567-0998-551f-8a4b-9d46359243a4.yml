@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6fa63567-0998-551f-8a4b-9d46359243a4
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    fbdd1282-7701-58ba-8698-9cfd8b344ae8: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'G to L'
+  created:
+    -
+      value: 1796104800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-g-to-l
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '5 services'
+  fw_row_list:
+    -
+      entity: fbdd1282-7701-58ba-8698-9cfd8b344ae8
+  fw_row_tab:
+    -
+      value: 'G to L'
+  fw_row_text:
+    -
+      value: '<ul><li><a href="/locations/records-annex">Get a certified copy of a record</a></li><li><a href="/locations/permit-center">Get a food service permit</a></li><li><a href="/services/dumpster-permit">Get a dumpster permit</a></li><li><a href="/news/reading-your-property-tax-bill">How to read your tax bill</a></li><li><a href="/forms-and-documents-library">Look up the zoning for an address</a></li></ul>'
+      format: fw_basic

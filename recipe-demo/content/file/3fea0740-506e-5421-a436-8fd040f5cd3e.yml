@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 3fea0740-506e-5421-a436-8fd040f5cd3e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-courtstreet-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-courtstreet-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14656
+  status:
+    -
+      value: true

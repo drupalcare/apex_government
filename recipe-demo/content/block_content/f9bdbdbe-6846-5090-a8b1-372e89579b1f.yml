@@ -1,0 +1,378 @@
+_meta:
+  version: '1.0'
+  entity_type: block_content
+  uuid: f9bdbdbe-6846-5090-a8b1-372e89579b1f
+  bundle: pb_block
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  info:
+    -
+      value: 'Contact us'
+  reusable:
+    -
+      value: true
+  revision_translation_affected:
+    -
+      value: true
+  pb_content_paragraph_in_block:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1b9855c0-2f4d-5003-b11d-4f1218f51797
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Contact us</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f3da6e98-e2fe-5ec1-9e50-2654464ca88c
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/locations/city-hall">City Hall, 200 Civic Center Plaza, APEX</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 1
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_government:material/location_on-f21aa579'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-icon pb-icon--line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: aaa43a3c-6940-5129-8856-e15d91c7355a
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/contact-us">Monday to Friday, 8am to 5pm</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 1
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_government:material/schedule-3115956c'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-icon pb-icon--line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 926d10ac-eb18-5d79-aa7c-4d1cc4027df9
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="tel:555-0100">Main switchboard 555-0100</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 1
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_government:material/call-e50c468c'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-icon pb-icon--line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4197a771-9ab5-55be-8b32-e2deda9391f9
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="tel:555-0188">Interpreters 555-0188</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 1
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_government:material/support_agent-aba444fe'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-icon pb-icon--line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 09206833-23de-584a-9eaa-3998034f16fd
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: "<p><a href=\"tel:555-0177\">Disability access and sign language\_555-0177</a></p>"
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 1
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_government:material/accessibility_new-37b9aff8'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-icon pb-icon--line'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9b35ab92-c7fb-5cdc-a2f3-64f32cb58b30
+          bundle: icon_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="mailto:info@apexgov.example">info@apexgov.example</a></p>'
+              format: fw_basic
+          pb_content_gms_fill:
+            -
+              value: false
+          pb_content_gms_grade:
+            -
+              value: 0
+          pb_content_gms_icon_color:
+            -
+              value: '#212121'
+          pb_content_gms_icon_font_size:
+            -
+              value: 1
+          pb_content_gms_icon_name:
+            -
+              value: star
+          pb_content_gms_optical_size:
+            -
+              value: 48
+          pb_content_gms_style:
+            -
+              value: outlined
+          pb_content_gms_weight:
+            -
+              value: 400
+          pb_content_svg_icon:
+            -
+              value: 'apex_government:material/mail-397d9f70'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'hx-sc-band-icon pb-icon--line'

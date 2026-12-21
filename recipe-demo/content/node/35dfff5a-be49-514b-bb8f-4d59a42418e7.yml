@@ -1,0 +1,435 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 35dfff5a-be49-514b-bb8f-4d59a42418e7
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    6b45062c-454c-5209-ac66-d683a39946db: file
+    7289c86c-b841-5ba2-a3a2-3dcaa9c80a5a: node
+    fd85770e-7838-5937-bff0-b150f945193f: node
+    a503d45a-7a86-5bf5-a621-e520b362c6fe: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Bin collection zone map'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-document
+  path:
+    -
+      alias: /documents/bin-collection-zone-map
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'A city map in four colored zones marked A, B, C and D'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 6b45062c-454c-5209-ac66-d683a39946db
+  apex_resource_type:
+    -
+      value: other
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4acfde14-3e82-5ae3-9704-ff5a34040042
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a20353af-af67-5f16-9196-5534e60a7980
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-zone-map-416927'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-document-hero-document-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a2d950bf-0199-5919-9e90-f82afb2c5c82
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Find your street, then the letter of its zone. One page for the fridge door, with the leaf collection weeks on the back.</p><p><a href="/documents/bin-collection-zone-map">Download (PDF, 1.8 MB)</a></p><p>Rather have it on paper? Ask at <a href="/locations/city-hall">City Hall</a>, 200 Civic Center Plaza.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Bin collection zone map'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-document-hero-document-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cb6f360a-4707-5b93-8c40-9506bb7bcaf3
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Kind</dt><dd>Map</dd><dt>Date</dt><dd>June 2027</dd><dt>Pages</dt><dd>2</dd><dt>Language</dt><dd>English</dd><dt>Department</dt><dd><a href="/departments/public-works">Public Works</a></dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'About this document'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 01e0da86-58eb-50d8-a44f-0b815fa74217
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The map splits the city into four zones, A to D. Each one has its own color, and the street index down the side tells you which is yours.</p><p>Turn it over for the leaf collection weeks. Crews work through the zones in the same order each fall, starting with A.</p><p>If a crew missed your street, do not wait for the next round. <a href="/report-a-problem-311">Tell 311</a> the address and the day.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What the map covers'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 949405bf-28b9-5085-9f63-4ddd5ec84987
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 890fdf01-3e29-564d-9ff9-8113991876b9
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Two pages to fill in for a new license or a move.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open the form'
+                      options: {  }
+                      target_uuid: 7289c86c-b841-5ba2-a3a2-3dcaa9c80a5a
+                      uri: 'internal:/documents/business-license-application'
+                  pb_content_title:
+                    -
+                      value: 'Business license application form'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-document-cards-documents-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1c8ef1f5-c44c-5cc2-93fd-45b991ca75e6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The year in eight pages, with a chart for each department.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open the report'
+                      options: {  }
+                      target_uuid: fd85770e-7838-5937-bff0-b150f945193f
+                      uri: 'internal:/documents/annual-report-in-brief'
+                  pb_content_title:
+                    -
+                      value: 'Annual report in brief (Sample)'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-document-cards-documents-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f05137fc-e833-5c87-93e7-59001fc00626
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Every form, map, report and guide, sorted by kind.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Browse the library'
+                      options: {  }
+                      target_uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+                      uri: 'internal:/forms-and-documents-library'
+                  pb_content_title:
+                    -
+                      value: 'All forms and documents'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-document-cards-documents-i3
+          pb_content_title:
+            -
+              value: 'Related documents'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--text-cards hx-sc-features-grid-text-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+  apex_summary:
+    -
+      value: 'Find your street, then the letter of its zone. One page for the fridge door, with the leaf collection weeks on the back.'
+  field_meta_tags:
+    -
+      value: '{"description":"Find your street on the map, then the letter of its zone. One page for the fridge door, with the leaf collection weeks on the back."}'

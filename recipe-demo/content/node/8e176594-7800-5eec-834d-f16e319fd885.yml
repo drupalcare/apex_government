@@ -1,0 +1,797 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 8e176594-7800-5eec-834d-f16e319fd885
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    ea47e456-8994-5482-bac6-49615dd98fd7: node
+    e8124f9d-dc9b-54db-b8b3-e0a9e5efa245: file
+    f160b00f-3c48-5fdd-abf7-27d0f103c876: node
+    7e8c80a4-28df-599b-a5a4-1d21cd863b11: node
+    a503d45a-7a86-5bf5-a621-e520b362c6fe: node
+    f29c1d7e-05f9-549d-81af-66a4e51b5554: node
+    9699feb9-d8df-5f2e-beec-ca5bc9331153: node
+    46f56c73-e12e-5159-92e1-271828316027: node
+    29a8c56e-a2f4-5e9e-87f8-ad01c3293c30: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Planning Commission, September 9, 2027'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-planning-2027
+  path:
+    -
+      alias: /meetings/planning-commission-9-september-2027
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_location:
+    -
+      entity: ea47e456-8994-5482-bac6-49615dd98fd7
+  apex_event_start:
+    -
+      value: '2027-09-09T23:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: meeting
+  apex_featured_image:
+    -
+      alt: 'A city map with one block marked in red'
+      title: ''
+      width: 1600
+      height: 1120
+      entity: e8124f9d-dc9b-54db-b8b3-e0a9e5efa245
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3073ec08-15e4-538f-8be9-88a1a90b1ec7
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The commission hears the Elm Street rezoning case and gives its advice to the council. Neighbors have their say.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Read the agenda'
+              options: {  }
+              target_uuid: 8e176594-7800-5eec-834d-f16e319fd885
+              uri: 'internal:/meetings/planning-commission-9-september-2027'
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-rezoning-268bf2'
+          pb_content_title:
+            -
+              value: 'Planning Commission, September 9, 2027'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d260a59d-c45c-512c-978f-d10010bf9694
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>When</dt><dd>Thursday, September 9, 2027, 6pm</dd><dt>Where</dt><dd>Council Chamber, second floor, City Hall, 200 Civic Center Plaza</dd><dt>From home</dt><dd>In person only. The agenda lists each case, and the packet has the staff report</dd><dt>To speak</dt><dd>Fill in a speaker card at the door, with your name and the item number</dd><dt>Access</dt><dd>Call 555-0177 about disability access and sign language, or 555-0188 about interpreters</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Date and place'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a84728b1-8386-56ba-a725-75e15d386e22
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ec7d719b-ed1c-5674-a911-ad1013404d67
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e7afeeed-ac28-5a1a-ba8b-dbdd038430dc
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The clerk calls the roll, and the commission approves the minutes of its last meeting.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-planning-2027-agenda-meeting-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Roll call and minutes'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bbf3e58a-728a-5eb3-a276-cc49439effa9
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 4b6df80d-cf27-54b2-9349-e0f2b278f3aa
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Residents speak on anything that is not on the agenda. The chair calls the speaker cards in order.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-planning-2027-agenda-meeting-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Public comment'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d294f3c5-7177-5528-b622-f813789a2654
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2cedb2b8-d4a7-5061-aa14-393f10fc5636
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Planning and Development presents a request to change what can be built on a corner lot at 8th and Elm.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'See how a rezoning works'
+                              options: {  }
+                              target_uuid: f160b00f-3c48-5fdd-abf7-27d0f103c876
+                              uri: 'internal:/news/how-a-rezoning-works'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-planning-2027-agenda-meeting-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Elm Street rezoning'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d409865f-edcf-556d-9366-711ad8fc384a
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 17641a6f-37ce-5e5e-a2ad-b162f15222cf
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Staff show the plan for wider sidewalks, street trees and safer crossings.</p>'
+                              format: fw_basic
+                          pb_content_link:
+                            -
+                              title: 'Read about the project'
+                              options: {  }
+                              target_uuid: 7e8c80a4-28df-599b-a5a4-1d21cd863b11
+                              uri: 'internal:/projects/elm-street-streetscape'
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-planning-2027-agenda-meeting-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Elm Street streetscape'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e057b9a4-e936-5623-89eb-5525326c71e1
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 12434d38-ee3e-518a-b5cf-948562cd6d46
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Neighbors have their say, one speaker card at a time.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-planning-2027-agenda-meeting-i5-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Questions from neighbors'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a315f710-d1f9-5bc4-aeae-b2354909c6de
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d5100b7a-4dea-5c63-b069-f2fff57a1386
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The chair sets the date of the next meeting.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-planning-2027-agenda-meeting-i6-i1
+                  pb_content_accordion_title:
+                    -
+                      value: 'Reports and next dates'
+          pb_content_title:
+            -
+              value: 'The agenda'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: false
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--accordion-agenda hx-sc-band-accordion-agenda'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 56b2d4ef-7355-59bd-830b-9e6ec9d95362
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Forms, maps, reports and guides are kept in one place.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Documents library'
+              options: {  }
+              target_uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+              uri: 'internal:/forms-and-documents-library'
+          pb_content_title:
+            -
+              value: 'Looking for a city paper?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a627ba81-86c9-5ea7-ac81-2665f82e84e6
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 03b27f10-4bdb-5d64-a3b7-114512a57cff
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Wednesday, September 1</p><p>Parks, playing fields, pools and trails.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Parks meeting'
+                      options: {  }
+                      target_uuid: f29c1d7e-05f9-549d-81af-66a4e51b5554
+                      uri: 'internal:/meetings/parks-advisory-1-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'Parks and Recreation Advisory Board'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-planning-2027-cards-meetings-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f7facc40-8357-5446-ba56-de97d75b5a70
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Thursday, September 2</p><p>Complaints and police policy.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Review Board meeting'
+                      options: {  }
+                      target_uuid: 9699feb9-d8df-5f2e-beec-ca5bc9331153
+                      uri: 'internal:/meetings/police-civilian-review-2-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'Police Civilian Review Board'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-planning-2027-cards-meetings-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: da48b627-6efa-566f-8583-2bf40e818051
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Tuesday, September 14</p><p>Votes on city plans and programs.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Council meeting'
+                      options: {  }
+                      target_uuid: 46f56c73-e12e-5159-92e1-271828316027
+                      uri: 'internal:/meetings/city-council-14-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'City Council'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-planning-2027-cards-meetings-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f8cca722-d734-56bf-861d-fe26148b989d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Thursday, September 16</p><p>Old buildings and what happens to them.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the Preservation meeting'
+                      options: {  }
+                      target_uuid: 29a8c56e-a2f4-5e9e-87f8-ad01c3293c30
+                      uri: 'internal:/meetings/historic-preservation-16-september-2027'
+                  pb_content_title:
+                    -
+                      value: 'Historic Preservation Board'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-planning-2027-cards-meetings-i4
+          pb_content_title:
+            -
+              value: 'Other meetings'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 2
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--text hx-sc-gallery-carousel-text-row'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: arrows
+          pb_display_slide_gap:
+            -
+              value: 24
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+  apex_summary:
+    -
+      value: 'The commission hears the Elm Street rezoning case and gives its advice to the council. Neighbors have their say.'
+  field_meta_tags:
+    -
+      value: '{"description":"The Planning Commission meets Thursday, September 9, 2027, at 6pm to hear the Elm Street rezoning. See the agenda and how to speak."}'

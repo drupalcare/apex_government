@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 84eecff9-e696-506c-a0be-8183d1f800a2
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    50972981-8131-5635-8776-c54885169e52: menu_link_content
+    a503d45a-7a86-5bf5-a621-e520b362c6fe: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Forms and documents'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: a503d45a-7a86-5bf5-a621-e520b362c6fe
+      uri: 'internal:/forms-and-documents-library'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 5
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:50972981-8131-5635-8776-c54885169e52'
+  revision_translation_affected:
+    -
+      value: true

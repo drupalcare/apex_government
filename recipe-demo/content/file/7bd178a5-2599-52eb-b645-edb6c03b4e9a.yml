@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7bd178a5-2599-52eb-b645-edb6c03b4e9a
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-grants-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-grants-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 9610
+  status:
+    -
+      value: true

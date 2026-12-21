@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 7fed4459-44dc-40da-a2ff-4e9c5020e872
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_home/submissions
+  alias:
+    -
+      value: /form/fw-home/submissions
+  status:
+    -
+      value: true

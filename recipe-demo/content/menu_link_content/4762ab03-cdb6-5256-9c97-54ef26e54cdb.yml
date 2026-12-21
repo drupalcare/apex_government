@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 4762ab03-cdb6-5256-9c97-54ef26e54cdb
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    20feea5f-db90-512c-b83f-50443abf2e28: menu_link_content
+    c8c20780-7c8c-513d-98b6-a4d75ef1c5ae: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Public Works'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: c8c20780-7c8c-513d-98b6-a4d75ef1c5ae
+      uri: 'internal:/departments/public-works'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 11
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:20feea5f-db90-512c-b83f-50443abf2e28'
+  revision_translation_affected:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 18777b86-3b3b-5251-a60d-63df2e54a5f9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-taxes-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-taxes-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 28735
+  status:
+    -
+      value: true

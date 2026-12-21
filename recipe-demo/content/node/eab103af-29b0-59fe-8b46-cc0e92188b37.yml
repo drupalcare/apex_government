@@ -1,0 +1,586 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: eab103af-29b0-59fe-8b46-cc0e92188b37
+  bundle: apex_article
+  default_langcode: en
+  depends:
+    fce99e15-aef2-58d7-b656-e9b7c0a98ef0: taxonomy_term
+    d989a54b-89aa-54ca-be7a-f2331cfb3ddd: file
+    24751355-64d3-5578-8e7a-b1557bbf8abf: node
+    b10a79b6-cdaf-55dc-88d5-957b2ece4a3f: node
+    e69c3b87-8906-515d-9d5a-cb836ad1641f: node
+    f3ed93d3-d362-55c1-92d3-84ebf0fb7388: node
+    31bde549-3103-5715-bfd2-24c6f5a43ef1: node
+    094a7c42-5e23-5a79-b3b7-9da0d298f89f: node
+    f160b00f-3c48-5fdd-abf7-27d0f103c876: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Reading your property tax bill'
+  created:
+    -
+      value: 1796133600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-reading-your-bill
+  path:
+    -
+      alias: /news/reading-your-property-tax-bill
+      langcode: en
+  apex_article_reading_time:
+    -
+      value: 1
+  apex_body:
+    -
+      value: '<p>What each line means, and who to call if one looks wrong.</p><h2>Start at the top of the page</h2><p>Your account number is at the top of the bill. Keep it handy: it is how we find your account when you call or visit.</p><p>The lines below it show your property, its assessed value and what is due. If a line does not match what you expect, call 311 before the due date and say which line it is.</p><p>If you think the assessment itself is wrong, you can appeal it. You have 30 days from the date on your notice.</p><p>To pay, use the pay page. It shows the ways to pay and what each costs. You can also pay at City Hall.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: fce99e15-aef2-58d7-b656-e9b7c0a98ef0
+  apex_featured_image:
+    -
+      alt: 'A property tax bill under a magnifying glass, beside a house'
+      title: ''
+      width: 1600
+      height: 1120
+      entity: d989a54b-89aa-54ca-be7a-f2331cfb3ddd
+  apex_published_date:
+    -
+      value: '2027-07-15T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: dc0a1d8a-a1f3-5c4e-8ee6-3e40d9d85600
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>What each line means, and who to call if one looks wrong.</p><p>Finance, explainer</p>'
+              format: fw_basic
+          pb_content_kicker:
+            -
+              value: 'July 15, 2027'
+          pb_content_svg_hero:
+            -
+              value: 'apex_government:government-taxbill-365825'
+          pb_content_title:
+            -
+              value: 'Reading your property tax bill'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--hero-keyline hx-sc-hero-keyline'
+          pb_display_hero:
+            -
+              value: pb__ds_middle
+          pb_display_hero_lheight:
+            -
+              value: '600'
+          pb_display_hero_sheight:
+            -
+              value: '400'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7ca3c2ed-27d4-5bf4-8937-57eb54f41d64
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Your account number is at the top of the bill. Keep it handy: it is how we find your account when you call or visit.</p><p>The lines below it show your property, its assessed value and what is due. If a line does not match what you expect, call 311 before the due date and say which line it is.</p><p>If you think the assessment itself is wrong, you can appeal it. You have 30 days from the date on your notice.</p><p>To pay, use the pay page. It shows the ways to pay and what each costs. You can also pay at City Hall.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'See ways to pay'
+              options: {  }
+              target_uuid: 24751355-64d3-5578-8e7a-b1557bbf8abf
+              uri: 'internal:/pay-apply-and-renew'
+          pb_content_title:
+            -
+              value: 'Start at the top of the page'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7204ee30-ec5e-58aa-90d5-70c4ad30d8cd
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Where</dt><dd>Your bill, then City Hall, 200 Civic Center Plaza, for questions</dd><dt>When</dt><dd>Appeals within 30 days of the date on your notice</dd><dt>Who is affected</dt><dd>Every owner of property in the city</dd><dt>Contact</dt><dd>Finance, through the contact page, or call 311</dd></dl>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Key facts'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c5435df3-1dd5-571e-93ad-8736c94e31d7
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b396e4bd-718a-502e-bde7-d9c776aef187
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: b10a79b6-cdaf-55dc-88d5-957b2ece4a3f
+                      uri: 'internal:/services/homestead-exemption'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_government:government-taxes-320744'
+                  pb_content_title:
+                    -
+                      value: 'Apply for a homestead exemption'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ca79469c-6e09-5d1e-a645-a960a50701e4
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: e69c3b87-8906-515d-9d5a-cb836ad1641f
+                      uri: 'internal:/faq/pay-in-installments'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_government:government-ask-plan-4c2f60'
+                  pb_content_title:
+                    -
+                      value: 'Pay in installments, if you cannot pay it all'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_title:
+            -
+              value: 'Plan around the work'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 80233dd9-6145-590a-b06f-f0eae387b810
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aabc368d-433e-5bca-9081-7096e9c7ecb9
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Public Works</p><p>August 5, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: f3ed93d3-d362-55c1-92d3-84ebf0fb7388
+                      uri: 'internal:/news/leaf-collection-starts-4-october'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-leaves-9dfcf1'
+                  pb_content_title:
+                    -
+                      value: 'Leaf collection starts October 4'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-your-bill-rows-news-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2839a6a3-1177-5113-ba82-aaa642e898c7
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Water and Sewer</p><p>August 3, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 31bde549-3103-5715-bfd2-24c6f5a43ef1
+                      uri: 'internal:/news/court-street-work-begins'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-courtstreet-7d3bea'
+                  pb_content_title:
+                    -
+                      value: 'Water main replacement on Court Street begins August 16'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-your-bill-rows-news-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c992da02-986e-56ff-af7d-f99c52825c5a
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Planning</p><p>July 30, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 094a7c42-5e23-5a79-b3b7-9da0d298f89f
+                      uri: 'internal:/news/neighborhood-grant-2028-open'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-grants-12eb87'
+                  pb_content_title:
+                    -
+                      value: '2028 Neighborhood Grant Program opens'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-your-bill-rows-news-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7c69dbe1-6d11-539e-9e1d-7f8046b7eea7
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Planning</p><p>July 22, 2027</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: f160b00f-3c48-5fdd-abf7-27d0f103c876
+                      uri: 'internal:/news/how-a-rezoning-works'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-rezoning-268bf2'
+                  pb_content_title:
+                    -
+                      value: 'How a rezoning works'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-reading-your-bill-rows-news-i4
+          pb_content_title:
+            -
+              value: 'More news'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_activate_looping:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 2
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--image hx-sc-gallery-carousel-image-row'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 24
+          pb_display_small_screen:
+            -
+              value: 1
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+  apex_summary:
+    -
+      value: 'What each line means, and who to call if one looks wrong.'
+  field_meta_tags:
+    -
+      value: '{"description":"What each line of your property tax bill means, how to pay it and who to call if a line looks wrong."}'

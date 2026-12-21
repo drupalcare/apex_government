@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 31d0a99c-8fbd-5f62-aaf2-e65912678800
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    e9e4907d-5999-5aff-a86e-36d5fe0018de: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Police Civilian Review Board'
+  created:
+    -
+      value: 1796126400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-police-civilian-review-board
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '2'
+  fw_row_kicker:
+    -
+      value: Thursday
+  fw_row_label:
+    -
+      value: Sep
+  fw_row_list:
+    -
+      entity: e9e4907d-5999-5aff-a86e-36d5fe0018de
+  fw_row_text:
+    -
+      value: '<p>Thursday, September 2, 2027</p><p>Open to the public, in person only. Read the packet before you come.</p><p><a href="/meetings/police-civilian-review-2-september-2027">Meeting page</a></p>'
+      format: fw_basic

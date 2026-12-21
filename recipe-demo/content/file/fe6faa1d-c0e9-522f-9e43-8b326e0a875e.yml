@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: fe6faa1d-c0e9-522f-9e43-8b326e0a875e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-permit-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-permit-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15202
+  status:
+    -
+      value: true

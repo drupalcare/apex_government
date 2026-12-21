@@ -1,0 +1,95 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_block
+    - system
+  theme:
+    - apex_government
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-page-title
+id: apex_government_page_title
+theme: apex_government
+region: title
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: |-
+      <front>
+      /about-the-agency
+      /about-this-design
+      /all-services-and-topics-a
+      /bids-contracts-and-procurement
+      /budget-spending-and-open-data
+      /careers
+      /contact-us
+      /departments-and-agencies
+      /departments/finance
+      /departments/parks-and-recreation
+      /departments/planning-and-development
+      /departments/public-works
+      /documents/annual-report-in-brief
+      /documents/bin-collection-zone-map
+      /documents/business-license-application
+      /faq/appeal-parking-ticket
+      /faq/built-without-a-permit
+      /faq/paint-and-batteries
+      /faq/pay-in-installments
+      /faq/water-bill-higher
+      /forms-and-documents-library
+      /help-faq
+      /leadership-and-elected-officials
+      /leadership/city-manager
+      /leadership/communications-director
+      /leadership/mayor
+      /locations-and-office-finder
+      /locations/city-hall
+      /locations/northside-service-center
+      /locations/permit-center
+      /locations/records-annex
+      /locations/utility-payment-center
+      /meetings/city-council-14-september-2027
+      /meetings/historic-preservation-16-september-2027
+      /meetings/parks-advisory-1-september-2027
+      /meetings/planning-commission-9-september-2027
+      /meetings/police-civilian-review-2-september-2027
+      /news-and-press-releases
+      /news/court-street-work-begins
+      /news/how-a-rezoning-works
+      /news/leaf-collection-starts-4-october
+      /news/neighborhood-grant-2028-open
+      /news/reading-your-property-tax-bill
+      /not-found
+      /pay-apply-and-renew
+      /projects-and-initiatives
+      /projects/12th-street-resurfacing
+      /projects/court-street-water-main
+      /projects/elm-street-streetscape
+      /public-meetings-and-events
+      /public-notices
+      /public-records-foia-requests
+      /report-a-problem-311
+      /search
+      /service-status-and-outages
+      /services/birth-or-death-certificate
+      /services/building-permit
+      /services/bulky-waste-collection
+      /services/business-license
+      /services/dumpster-permit
+      /services/homestead-exemption
+      /services/order-or-replace-a-bin
+      /services/residential-parking-permit
+      /services/water-hardship-plan
+      /sitemap
+      /topic-life-event-hub
+      /user/login

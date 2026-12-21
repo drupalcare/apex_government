@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ac62d048-0a44-5512-bba2-f19175917bf9
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-cityhall-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-cityhall-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16971
+  status:
+    -
+      value: true

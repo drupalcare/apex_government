@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 89dba348-641b-5090-af52-ea2de1d21293
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    5d84871f-cf3c-5687-adc3-ba6ac2cbaf12: node
+    15e722cc-05a1-571a-903a-1cf623c910e1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Common questions'
+  created:
+    -
+      value: 1796076000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-common-questions
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: Help
+  fw_row_label:
+    -
+      value: 'Short answers to what people ask'
+  fw_row_link:
+    -
+      title: 'See common questions'
+      options: {  }
+      target_uuid: 5d84871f-cf3c-5687-adc3-ba6ac2cbaf12
+      uri: 'internal:/help-faq'
+  fw_row_list:
+    -
+      entity: 15e722cc-05a1-571a-903a-1cf623c910e1
+  fw_row_text:
+    -
+      value: '<p>Short answers to what people ask. If yours is not there, call 311.</p>'
+      format: fw_basic

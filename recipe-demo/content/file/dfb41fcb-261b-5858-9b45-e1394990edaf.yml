@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: dfb41fcb-261b-5858-9b45-e1394990edaf
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-business-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-business-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 43342
+  status:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c7da3c0b-cc64-58ac-bb38-bbe60388e598
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-records-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-records-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 9109
+  status:
+    -
+      value: true

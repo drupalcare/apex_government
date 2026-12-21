@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7d73941a-9ab2-5820-a972-71afc40e5c8d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-meetings-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-meetings-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23200
+  status:
+    -
+      value: true

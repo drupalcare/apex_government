@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ef8aedaf-9bd2-553c-8818-0845cebd59ef
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-utility-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-utility-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17343
+  status:
+    -
+      value: true

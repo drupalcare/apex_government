@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 804e52ba-b6d0-54cb-924c-4a4f69296a94
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-certificates-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-certificates-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23029
+  status:
+    -
+      value: true

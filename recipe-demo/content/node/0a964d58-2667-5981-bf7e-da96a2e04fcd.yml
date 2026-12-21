@@ -1,0 +1,317 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0a964d58-2667-5981-bf7e-da96a2e04fcd
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    b82ae449-a65b-5723-8158-9dfc095d513c: file
+    b0f2b818-637c-57a4-bb2a-81eae1c70558: node
+    5005e597-2112-53db-83a9-df747b2ad508: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Communications Director (Sample)'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-director
+  path:
+    -
+      alias: /leadership/communications-director
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Portrait drawing of the communications director'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: b82ae449-a65b-5723-8158-9dfc095d513c
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8104e700-44e8-528d-9883-5f7831f3ffae
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a8325dc2-3725-551d-afa0-c8503923a0b0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-leader-communications-d94bfe'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-director-hero-person-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6e464db1-34ee-541f-9f49-980374a80739
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Reports to the City Manager</p><p>The communications director sends the alerts, writes the news and answers the press. This is a sample page for the demo.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Communications Director (Sample)'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-director-hero-person-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c7870185-edd5-5c6f-a91f-cca25ec208ee
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>When a street closes or a service stops, the communications director sends the alert. The same person writes the news and press releases you read on this site.</p><p>Reporters ask questions here too. The director finds the right department, and makes sure the answer is clear before it goes out.</p><p>If you want city news without visiting the site, you can sign up for alerts or for the news by email.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Read the latest news'
+              options: {  }
+              target_uuid: b0f2b818-637c-57a4-bb2a-81eae1c70558
+              uri: 'internal:/news-and-press-releases'
+          pb_content_title:
+            -
+              value: 'A job done mostly in plain words'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5503bf9e-7dee-5fb3-91b2-e491f2e87b47
+          bundle: wg_links_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--links hx-sc-facts-widget-links'
+          wg_content_links_items:
+            -
+              label: 'Visit the office'
+              uri: /locations/city-hall
+              note: 'City Hall, 200 Civic Center Plaza. Open 8am to 5pm, Monday to Friday.'
+              tone: ''
+            -
+              label: 'Write to the director'
+              uri: /contact-us
+              note: 'Use the contact form and say it is for communications.'
+              tone: ''
+            -
+              label: 'Get the alerts'
+              uri: /service-status-and-outages
+              note: 'See service status, and sign up to hear when something changes.'
+              tone: ''
+          wg_content_links_layout:
+            -
+              value: rows
+          wg_content_links_title:
+            -
+              value: 'Reach the communications director'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 24746ec0-4aff-55d1-8215-d2b26d4cbb4a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Call 311, or tell us what you need and we will find the right office.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 5005e597-2112-53db-83a9-df747b2ad508
+              uri: 'internal:/contact-us'
+          pb_content_title:
+            -
+              value: 'Questions?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'The communications director sends the alerts, writes the news and answers the press. This is a sample page for the demo.'
+  field_meta_tags:
+    -
+      value: '{"description":"The Communications Director sends the alerts, writes the news and answers the press. See what the job involves and how to reach the office."}'

@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 407a9c05-a352-5599-983a-5847bb745523
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c9c1b67b-1e5b-57d7-bbd0-088919e6bf14: node
+    15e722cc-05a1-571a-903a-1cf623c910e1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Report a problem (311)'
+  created:
+    -
+      value: 1796079600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-report-a-problem-311
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Call 311'
+  fw_row_label:
+    -
+      value: 'Potholes, leaks and missed bins'
+  fw_row_link:
+    -
+      title: 'Report a problem'
+      options: {  }
+      target_uuid: c9c1b67b-1e5b-57d7-bbd0-088919e6bf14
+      uri: 'internal:/report-a-problem-311'
+  fw_row_list:
+    -
+      entity: 15e722cc-05a1-571a-903a-1cf623c910e1
+  fw_row_text:
+    -
+      value: '<p>7am to 7pm Monday to Friday, and 8am to noon Saturday.</p>'
+      format: fw_basic

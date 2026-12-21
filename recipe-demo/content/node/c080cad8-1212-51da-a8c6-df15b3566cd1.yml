@@ -1,0 +1,380 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c080cad8-1212-51da-a8c6-df15b3566cd1
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    28183ec3-364e-5712-9ef4-10d447382320: node
+    e69c3b87-8906-515d-9d5a-cb836ad1641f: node
+    7b974339-8c7c-5b3f-9a9b-19273d2ddb3c: node
+    fc55bb69-65b9-5d1d-9b22-0b50a82dc170: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Why is my water bill higher than usual?'
+  created:
+    -
+      value: 1797225880
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-water-bill-higher
+  path:
+    -
+      alias: /faq/water-bill-higher
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"A leak is one reason a water bill rises. We can look into a bill that seems too high, so ask before you pay it."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 80eb96ab-3cfe-5208-95a4-dee6892da406
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f9edd026-0eb3-5526-b682-8b5f0a111910
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_government:government-ask-water-d46847'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-water-bill-higher-hero-question-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7e8cf4e3-811b-560e-a22f-1715b27a0f89
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A leak is one reason. We can look into a bill that seems too high, so ask before you pay it.</p><p>If the bill itself is the problem, read about the <a href="/services/water-hardship-plan">water hardship plan</a>.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Why is my water bill higher than usual?'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-water-bill-higher-hero-question-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 172f0b4a-c689-5ca5-b181-9eb3011fdecd
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>What to do</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ce60536d-cc49-5f15-bebc-451eb8c894f2
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>Look for a leak<p>Check taps, toilets and outdoor pipes. If you find one, tell 311.</p></li><li>Ask before you pay<p>Call 311 with your account number, from the top of the bill.</p></li><li>Keep the bill<p>Keep this bill and the one before it, so we can compare them.</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d93627dd-da82-52fb-af4f-be145a05e771
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Related questions'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 53f93cf8-d84b-5300-8ab8-99071a1c4734
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'How do I appeal a parking ticket?'
+                      options: {  }
+                      target_uuid: 28183ec3-364e-5712-9ef4-10d447382320
+                      uri: 'internal:/faq/appeal-parking-ticket'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-water-bill-higher-links-questions-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f6113f0d-dcf3-5381-ab07-fe6464b624d5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Can I pay in installments?'
+                      options: {  }
+                      target_uuid: e69c3b87-8906-515d-9d5a-cb836ad1641f
+                      uri: 'internal:/faq/pay-in-installments'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-water-bill-higher-links-questions-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1393fb34-af64-5dae-add1-d8f97e261aba
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What if something was built without a permit?'
+                      options: {  }
+                      target_uuid: 7b974339-8c7c-5b3f-9a9b-19273d2ddb3c
+                      uri: 'internal:/faq/built-without-a-permit'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-water-bill-higher-links-questions-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2097ca37-0ab8-5780-bd58-8cdcd94037b1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'What do I do with paint and batteries?'
+                      options: {  }
+                      target_uuid: fc55bb69-65b9-5d1d-9b22-0b50a82dc170
+                      uri: 'internal:/faq/paint-and-batteries'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-water-bill-higher-links-questions-i4
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

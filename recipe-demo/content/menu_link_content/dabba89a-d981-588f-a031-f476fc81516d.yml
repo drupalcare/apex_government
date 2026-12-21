@@ -1,0 +1,43 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: dabba89a-d981-588f-a031-f476fc81516d
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    20feea5f-db90-512c-b83f-50443abf2e28: menu_link_content
+    f5358e73-a470-51d1-898a-ee96fd6beaa9: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Leadership and elected officials'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options: {  }
+      target_uuid: f5358e73-a470-51d1-898a-ee96fd6beaa9
+      uri: 'internal:/leadership-and-elected-officials'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 12
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:20feea5f-db90-512c-b83f-50443abf2e28'
+  revision_translation_affected:
+    -
+      value: true

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 82824822-ba37-5a19-90ca-db64b5661d9b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    fbdd1282-7701-58ba-8698-9cfd8b344ae8: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: A
+  created:
+    -
+      value: 1796112000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-a
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '8 services'
+  fw_row_list:
+    -
+      entity: fbdd1282-7701-58ba-8698-9cfd8b344ae8
+  fw_row_tab:
+    -
+      value: A
+  fw_row_text:
+    -
+      value: '<ul><li><a href="/faq/appeal-parking-ticket">Appeal a parking ticket</a></li><li><a href="/forms-and-documents-library">Appeal an assessment</a></li><li><a href="/services/building-permit">Apply for a building permit</a></li><li><a href="/services/homestead-exemption">Apply for a homestead exemption</a></li><li><a href="/locations/permit-center">Apply for a sign permit</a></li><li><a href="/services/business-license">Apply for or renew a business license</a></li><li><a href="/news/how-a-rezoning-works">Apply for rezoning</a></li><li><a href="/services/water-hardship-plan">Apply for the water hardship plan if a bill is the problem</a></li></ul>'
+      format: fw_basic

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 57540af2-237e-5019-9047-16d198fad040
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-311-street-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-311-street-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 20443
+  status:
+    -
+      value: true

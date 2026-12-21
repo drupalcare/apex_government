@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ce4ad9ec-f144-58c1-9032-ee65618ba14f
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: government-12th-street-art.png
+  uri:
+    -
+      value: 'public://hatchout/government-12th-street-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14438
+  status:
+    -
+      value: true

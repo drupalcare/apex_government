@@ -1,0 +1,57 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6a7771a0-fd79-5280-b735-3ad077880480
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    62f99610-0a98-5c19-95fe-4486e9587b06: node
+    15e722cc-05a1-571a-903a-1cf623c910e1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Permit Center'
+  created:
+    -
+      value: 1796086800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-permit-center
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: '415 Water Street'
+  fw_row_label:
+    -
+      value: 'Apply for a permit in person'
+  fw_row_link:
+    -
+      title: 'See the office'
+      options: {  }
+      target_uuid: 62f99610-0a98-5c19-95fe-4486e9587b06
+      uri: 'internal:/locations/permit-center'
+  fw_row_list:
+    -
+      entity: 15e722cc-05a1-571a-903a-1cf623c910e1
+  fw_row_text:
+    -
+      value: '<p>Open 7:30am to 4:30pm, Monday to Friday. Bring what you have and ask.</p>'
+      format: fw_basic
