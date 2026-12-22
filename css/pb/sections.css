@@ -1115,14 +1115,14 @@
 .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing,
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
 .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-.apex-page .hx-pg-page-document .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
-.apex-page .hx-pg-page-document .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards,
-.apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
-.apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+.apex-page :is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application) .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards,
+.apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-gallery-carousel-shelf.hx-sc-gallery-carousel-shelf.hx-sc-gallery-carousel-shelf,
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet,
 .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
 .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
 .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup {
@@ -1130,22 +1130,22 @@
 }
 
 .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-facts-widget-links.hx-sc-facts-widget-links.hx-sc-facts-widget-links,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-facts-widget-links.hx-sc-facts-widget-links.hx-sc-facts-widget-links,
 .apex-page .hx-pg-service-pay .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse {
   padding-block-end: 0.5rem;
 }
 
 .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-records .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
 .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
 .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
 .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-.apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
   padding-block-end: 1rem;
 }
 
@@ -1155,7 +1155,7 @@
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
@@ -1163,7 +1163,7 @@
 .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
 .apex-page .hx-pg-error-page .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
-.apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
+.apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text,
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(12),
 .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
@@ -1184,11 +1184,11 @@
   padding-block-end: 2rem;
 }
 
-.apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
   padding-block-end: 2.5rem;
 }
 
-.apex-page .hx-pg-article-court-street .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-landing-transparency .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats,
 .apex-page .hx-pg-landing-transparency .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side {
   padding-block-end: 3.5rem;
@@ -1206,14 +1206,14 @@
   padding-block-end: 4.5rem;
 }
 
-.apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
+.apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
 .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
 .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq {
   padding-block-end: 5rem;
 }
 
 .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row,
-.apex-page .hx-pg-article-court-street .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row {
+.apex-page :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row {
   padding-block-end: 5.5rem;
 }
 
@@ -1225,15 +1225,15 @@
 .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing,
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
 .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-.apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-features-grid-rows.hx-sc-features-grid-rows.hx-sc-features-grid-rows,
+.apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-features-grid-rows.hx-sc-features-grid-rows.hx-sc-features-grid-rows,
 .apex-page .hx-pg-listing-departments .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
-.apex-page .hx-pg-page-document .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
-.apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
-.apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+.apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
 .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
 .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
 .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top,
 .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
 .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars,
@@ -1242,18 +1242,18 @@
   padding-block-start: 0;
 }
 
-.apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-records .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-.apex-page .hx-pg-article-court-street .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+.apex-page :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-.apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
   padding-block-start: 1rem;
 }
 
@@ -1261,7 +1261,7 @@
 .apex-page .hx-pg-listing-departments .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-.apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
 .apex-page .hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
@@ -1272,9 +1272,9 @@
 .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
 .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
 .apex-page .hx-pg-listing-leaders .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
-.apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
+.apex-page :is(.hx-pg-page-location, .hx-pg-page-northside-center, .hx-pg-page-permit-center, .hx-pg-page-records-annex, .hx-pg-page-utility-center) .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
 .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
-.apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
   padding-block-start: 2rem;
 }
 
@@ -1284,11 +1284,11 @@
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
 .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
-.apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+.apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
 .apex-page .hx-pg-listing-departments .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
 .apex-page .hx-pg-listing-departments .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
 .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-.apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+.apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-gallery-carousel-shelf.hx-sc-gallery-carousel-shelf.hx-sc-gallery-carousel-shelf,
 .apex-page .hx-pg-listing-leaders .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
@@ -1298,13 +1298,13 @@
 .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
 .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
-.apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+.apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
 .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
 .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
 .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
-.apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
-.apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
 .apex-page .hx-pg-service-pay .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
 .apex-page .hx-pg-service-pay .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
 .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row,
@@ -1317,7 +1317,7 @@
 
 .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
 .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
-.apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
+.apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
   padding-block-start: 3rem;
 }
 
@@ -1331,9 +1331,9 @@
   padding-block-start: 4rem;
 }
 
-.apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
+.apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
 .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row,
-.apex-page .hx-pg-article-court-street .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
+.apex-page :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
 .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette,
 .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
 .apex-page .hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
@@ -1346,23 +1346,23 @@
 }
 
 @media (min-width: 62rem) {
-  .apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+  .apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-about-design .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards,
   .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing,
   .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
   .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
   .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
-  .apex-page .hx-pg-page-document .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
-  .apex-page .hx-pg-page-document .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards,
-  .apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
-  .apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page :is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page :is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application) .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards,
+  .apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
   .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse,
   .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
   .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
-  .apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
   .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top,
   .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
   .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
@@ -1372,32 +1372,32 @@
     padding-block-end: 0;
   }
 
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-facts-widget-links.hx-sc-facts-widget-links.hx-sc-facts-widget-links {
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-facts-widget-links.hx-sc-facts-widget-links.hx-sc-facts-widget-links {
     padding-block-end: 0.5rem;
   }
 
   .apex-page .hx-pg-about-design .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
-  .apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-listing-leaders .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
-  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page :is(.hx-pg-page-location, .hx-pg-page-northside-center, .hx-pg-page-permit-center, .hx-pg-page-records-annex, .hx-pg-page-utility-center) .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-listing-meetings .paragraphs-bundles.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder.hx-sc-band-tabs-folder,
   .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight.hx-sc-cards-card-spotlight,
-  .apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-  .apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
     padding-block-end: 1rem;
   }
 
   .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
-  .apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
+  .apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text,
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(12),
-  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
+  .apex-page :is(.hx-pg-page-location, .hx-pg-page-northside-center, .hx-pg-page-permit-center, .hx-pg-page-records-annex, .hx-pg-page-utility-center) .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(4),
   .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars {
@@ -1407,8 +1407,8 @@
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-facts-widget-search.hx-sc-facts-widget-search.hx-sc-facts-widget-search,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-  .apex-page .hx-pg-article-court-street .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
-  .apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
+  .apex-page :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing.hx-sc-callout-alert-standing {
     padding-block-end: 2rem;
@@ -1421,7 +1421,7 @@
   }
 
   .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-  .apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-departments .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
@@ -1429,13 +1429,13 @@
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-hero-caption.hx-sc-hero-caption.hx-sc-hero-caption,
-  .apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-landing-records .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-  .apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-landing-transparency .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
@@ -1444,7 +1444,7 @@
   }
 
   .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
-  .apex-page .hx-pg-article-court-street .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
+  .apex-page :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
   .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-service-pay .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
   .apex-page .hx-pg-landing-transparency .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats {
@@ -1456,7 +1456,7 @@
     padding-block-end: 5rem;
   }
 
-  .apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
+  .apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
   .apex-page .hx-pg-listing-leaders .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
   .apex-page .hx-pg-service-pay .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid {
@@ -1470,7 +1470,7 @@
   }
 
   .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-  .apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+  .apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-service-pay .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top {
     padding-block-end: 8rem;
   }
@@ -1481,7 +1481,7 @@
     padding-block-end: 8.5rem;
   }
 
-  .apex-page .hx-pg-page-document .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
+  .apex-page :is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application) .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay {
     padding-block-end: 9.5rem;
   }
 
@@ -1496,16 +1496,16 @@
   .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing.hx-sc-features-two-columns-facing,
   .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table,
   .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside,
-  .apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-features-grid-rows.hx-sc-features-grid-rows.hx-sc-features-grid-rows,
+  .apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-features-grid-rows.hx-sc-features-grid-rows.hx-sc-features-grid-rows,
   .apex-page .hx-pg-listing-departments .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards,
-  .apex-page .hx-pg-page-document .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
-  .apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
-  .apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
+  .apex-page :is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links,
   .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(10),
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text,
   .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top.hx-sc-tabs-image-top,
   .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
   .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars,
@@ -1517,22 +1517,22 @@
   .apex-page .hx-pg-about-design .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-landing-careers .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-contact .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
-  .apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-listing-leaders .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
-  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
-  .apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page :is(.hx-pg-page-location, .hx-pg-page-northside-center, .hx-pg-page-permit-center, .hx-pg-page-records-annex, .hx-pg-page-utility-center) .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-hero-masthead.hx-sc-hero-masthead.hx-sc-hero-masthead,
-  .apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
+  .apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline,
   .apex-page .hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline {
     padding-block-start: 1rem;
   }
 
   .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-  .apex-page .hx-pg-article-court-street .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+  .apex-page :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-  .apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+  .apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
     padding-block-start: 1.5rem;
   }
 
@@ -1549,26 +1549,26 @@
   .apex-page .hx-pg-listing-departments .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
-  .apex-page .hx-pg-article-question .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+  .apex-page :is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-gallery-carousel-shelf.hx-sc-gallery-carousel-shelf.hx-sc-gallery-carousel-shelf,
   .apex-page .hx-pg-listing-leaders .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-facts-widget-search.hx-sc-facts-widget-search.hx-sc-facts-widget-search,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
-  .apex-page .hx-pg-page-location .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
+  .apex-page :is(.hx-pg-page-location, .hx-pg-page-northside-center, .hx-pg-page-permit-center, .hx-pg-page-records-annex, .hx-pg-page-utility-center) .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-listing-locations .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
-  .apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
-  .apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
+  .apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
+  .apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
   .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
   .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2),
   .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(5),
-  .apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
-  .apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
-  .apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
+  .apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
+  .apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
+  .apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
   .apex-page .hx-pg-service-pay .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(3),
   .apex-page .hx-pg-page-status .paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row,
   .apex-page .hx-pg-landing-transparency .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats,
@@ -1577,25 +1577,25 @@
   }
 
   .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-  .apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-departments .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-documents .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-questions .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-services .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-  .apex-page .hx-pg-listing-notices .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-  .apex-page .hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-listing-projects .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-landing-records .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
-  .apex-page .hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
+  .apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-landing-transparency .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band,
   .apex-page .hx-pg-about-design .paragraphs-bundles.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset,
   .apex-page .hx-pg-about .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6),
-  .apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
+  .apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards,
   .apex-page .hx-pg-listing-departments .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
   .apex-page .hx-pg-landing-transparency .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table.hx-sc-intro-simple-table {
@@ -1617,9 +1617,9 @@
     padding-block-start: 4.5rem;
   }
 
-  .apex-page .hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
+  .apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
   .apex-page .hx-pg-page-meeting .paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row,
-  .apex-page .hx-pg-article-court-street .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
+  .apex-page :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
   .apex-page .hx-pg-listing-news .paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette,
   .apex-page .hx-pg-project-court-street .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq,
   .apex-page .hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
@@ -1731,7 +1731,7 @@
 
 .apex-page .hx-pg-landing-careers.hx-pg-landing-careers .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-ui-btn.pb-ui-bar > .pb-ui-btn__title,
 .apex-page .hx-pg-listing-meetings.hx-pg-listing-meetings .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-ui-btn.pb-ui-bar > .pb-ui-btn__title,
-.apex-page .hx-pg-service-building-permit.hx-pg-service-building-permit .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-ui-btn.pb-ui-bar > .pb-ui-btn__title,
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan):is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-ui-btn.pb-ui-bar > .pb-ui-btn__title,
 .apex-page .hx-pg-landing-records.hx-pg-landing-records .paragraphs-bundles.hx-sc-faq-accordion-qa.hx-sc-faq-accordion-qa .pb-ui-btn.pb-ui-bar > .pb-ui-btn__title,
 .apex-page .hx-pg-listing-departments.hx-pg-listing-departments .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards h3.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-listing-locations.hx-pg-listing-locations .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title.pb-content__title--below > .field--name-pb-content-title,
@@ -1748,7 +1748,7 @@
 .apex-page .hx-pg-project-court-street.hx-pg-project-court-street .paragraphs-bundles.hx-sc-faq-accordion-faq.hx-sc-faq-accordion-faq .pb-ui-btn.pb-ui-bar > .pb-ui-btn__title,
 .apex-page .hx-pg-landing-report-311.hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-faq-accordion-qa.hx-sc-faq-accordion-qa .pb-ui-btn.pb-ui-bar > .pb-ui-btn__title,
 .apex-page .hx-pg-landing-topic-hub.hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards h3.pb-content__title > .field--name-pb-content-title,
-.apex-page .hx-pg-landing-department-detail.hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title.pb-content__title--below > .field--name-pb-content-title,
+.apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation):is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h3.pb-content__title.pb-content__title--below > .field--name-pb-content-title,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-rows.hx-sc-features-grid-rows h3.pb-content__title > .field--name-pb-content-title {
   font-size: clamp(0.9788rem, 0.8781rem + 0.413vw, 1.25rem);
 }
@@ -1757,7 +1757,7 @@
 .apex-page .hx-pg-landing-report-311.hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-faq-accordion-qa.hx-sc-faq-accordion-qa .pb-content__full > .field--name-pb-content-body > p:first-child,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline .pb-content__full > .field--name-pb-content-body > p > a,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline .pb-content__full > .field--name-pb-content-body > p:first-child,
-.apex-page .hx-pg-landing-department-detail.hx-pg-landing-department-detail .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc > .field--name-pb-content-body > p:first-child,
+.apex-page :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation):is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc > .field--name-pb-content-body > p:first-child,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-rows.hx-sc-features-grid-rows .pb-content__full > .field--name-pb-content-body > p:first-child {
   font-size: clamp(0.9375rem, 0.9143rem + 0.0952vw, 1rem);
 }
@@ -1766,7 +1766,7 @@
 .apex-page .hx-pg-listing-projects.hx-pg-listing-projects .paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-text-cards.hx-sc-features-grid-text-cards h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout h2.pb-content__title > .field--name-pb-content-title,
-.apex-page .hx-pg-article-court-street.hx-pg-article-court-street .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row h2.pb-content__title > .field--name-pb-content-title,
+.apex-page :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill):is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-essay.hx-sc-intro-simple-essay h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .apex-main .paragraphs-bundles.hx-sc-intro-simple-table.hx-sc-intro-simple-table h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-listing-departments.hx-pg-listing-departments .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > h2,
@@ -1870,13 +1870,13 @@
 .apex-page .hx-pg-home.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-listing-services.hx-pg-listing-services .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-page-meeting.hx-pg-page-meeting .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
-.apex-page .hx-pg-listing-notices.hx-pg-listing-notices .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
-.apex-page .hx-pg-page-person.hx-pg-page-person .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
+.apex-page :is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement):is(.hx-pg-listing-notices, .hx-pg-landing-bids-procurement) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
+.apex-page :is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director):is(.hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-project-court-street.hx-pg-project-court-street .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-listing-projects.hx-pg-listing-projects .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-landing-report-311.hx-pg-landing-report-311 .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-landing-records.hx-pg-landing-records .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
-.apex-page .hx-pg-service-building-permit.hx-pg-service-building-permit .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan):is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-landing-topic-hub.hx-pg-landing-topic-hub .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title,
 .apex-page .hx-pg-landing-transparency.hx-pg-landing-transparency .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band h2.pb-content__title > .field--name-pb-content-title {
   font-size: clamp(1.3859rem, 1.1578rem + 0.936vw, 2rem);
@@ -2180,11 +2180,11 @@
 }
 
 /* The closing band is boxed, as the mockup draws it: the room moves from the section into the lighter box. */
-.apex-page :is(.hx-pg-page-meeting, .hx-pg-service-building-permit, .hx-pg-project-court-street, .hx-pg-page-person, .hx-pg-landing-department-detail, .hx-pg-listing-projects, .hx-pg-listing-documents) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+.apex-page :is(.hx-pg-page-meeting, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan, .hx-pg-project-court-street, .hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director, .hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation, .hx-pg-listing-projects, .hx-pg-listing-documents) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
   padding-block: 0;
 }
 
-.apex-page :is(.hx-pg-page-meeting, .hx-pg-service-building-permit, .hx-pg-project-court-street, .hx-pg-page-person, .hx-pg-landing-department-detail, .hx-pg-listing-projects, .hx-pg-listing-documents) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner {
+.apex-page :is(.hx-pg-page-meeting, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan, .hx-pg-project-court-street, .hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director, .hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation, .hx-pg-listing-projects, .hx-pg-listing-documents) .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner {
   padding-block: 48px;
 }
 
@@ -2302,8 +2302,8 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
   margin-block-start: 18px;
 }
 
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-project-court-street, .hx-pg-service-building-permit) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(h2):has(+ .hx-sc-prose-simple ol),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher, .hx-pg-project-court-street, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(h2):has(+ .hx-sc-prose-simple ol),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-documents .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-index),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-services .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-report-311 .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-facts-widget-bars),
@@ -2313,8 +2313,8 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
   padding-block: 40px 0;
 }
 
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-project-court-street, .hx-pg-service-building-permit) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher, .hx-pg-project-court-street, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-documents .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-services .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-report-311 .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars,
@@ -2326,7 +2326,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
 
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-contact, .hx-pg-listing-departments, .hx-pg-listing-locations, .hx-pg-listing-projects, .hx-pg-landing-topic-hub, .hx-pg-landing-transparency) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-article-court-street) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation, .hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-page-meeting .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-services .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette,
@@ -2467,7 +2467,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
 }
 
 /* Steps: numbered discs joined by a dashed line. */
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol {
   display: grid;
   gap: 24px 28px;
@@ -2478,14 +2478,14 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
   counter-reset: gov-step;
 }
 
-:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol, body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol) > li {
+:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol, body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol) > li {
   position: relative;
   margin: 0;
   counter-increment: gov-step;
   font-weight: 600;
 }
 
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li::before {
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li::before {
   display: grid;
   place-items: center;
   margin-block-end: 8px;
@@ -2501,7 +2501,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
   border-block-start: 2px solid var(--r-border);
 }
 
-:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol, body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol) > li > p {
+:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol, body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol) > li > p {
   margin-block: 4px 0;
   font-weight: 400;
 }
@@ -2511,14 +2511,14 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
 }
 
 @media (min-width: 62rem) {
-  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol,
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol,
   body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol {
     grid-template-columns: none;
     grid-auto-columns: minmax(0, 1fr);
     grid-auto-flow: column;
   }
 
-  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li:not(:last-child)::after {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li:not(:last-child)::after {
     position: absolute;
     content: "";
     border-block-start: 2px dashed var(--r-border);
@@ -2762,7 +2762,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
 /* Pictures take the shape the mockup gives them. */
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-topic-hub .hx-sc-tabs-image-side .pb-tabs__panel .pb-image__wrapper,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-contact .hx-sc-tabs-image-side .pb-tabs__panel .pb-image__wrapper,
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-article-court-street .hx-sc-cards-card-pair .pb-card__image .pb-svg,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .hx-sc-cards-card-pair .pb-card__image .pb-svg,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-hero-caption .pb-u-image-full > .pb-svg {
   position: relative;
   display: block;
@@ -2796,7 +2796,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box .pb-3d-flip-box__front .pb-image__wrapper svg,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-topic-hub .hx-sc-tabs-image-side .pb-tabs__panel .pb-image__wrapper svg,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-contact .hx-sc-tabs-image-side .pb-tabs__panel .pb-image__wrapper svg,
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-article-court-street .hx-sc-cards-card-pair .pb-card__image .pb-svg svg,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .hx-sc-cards-card-pair .pb-card__image .pb-svg svg,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-hero-caption .pb-u-image-full > .pb-svg svg,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .hx-sc-tabs-image-top .pb-tabs__panel .pb-image__wrapper svg,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-image__wrapper svg {
@@ -2813,7 +2813,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid .pb-3d-flip-box .pb-3d-flip-box__front .pb-image__wrapper svg:is([viewBox="0 0 800 600"], [viewBox="0 0 600 800"], [viewBox="0 0 1200 900"], [viewBox="0 0 1000 800"], [viewBox="0 0 1000 700"], [viewBox="0 0 1200 800"]),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-topic-hub .hx-sc-tabs-image-side .pb-tabs__panel .pb-image__wrapper svg:is([viewBox="0 0 800 600"], [viewBox="0 0 600 800"], [viewBox="0 0 1200 900"], [viewBox="0 0 1000 800"], [viewBox="0 0 1000 700"], [viewBox="0 0 1200 800"]),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-contact .hx-sc-tabs-image-side .pb-tabs__panel .pb-image__wrapper svg:is([viewBox="0 0 800 600"], [viewBox="0 0 600 800"], [viewBox="0 0 1200 900"], [viewBox="0 0 1000 800"], [viewBox="0 0 1000 700"], [viewBox="0 0 1200 800"]),
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-article-court-street .hx-sc-cards-card-pair .pb-card__image .pb-svg svg:is([viewBox="0 0 800 600"], [viewBox="0 0 600 800"], [viewBox="0 0 1200 900"], [viewBox="0 0 1000 800"], [viewBox="0 0 1000 700"], [viewBox="0 0 1200 800"]),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .hx-sc-cards-card-pair .pb-card__image .pb-svg svg:is([viewBox="0 0 800 600"], [viewBox="0 0 600 800"], [viewBox="0 0 1200 900"], [viewBox="0 0 1000 800"], [viewBox="0 0 1000 700"], [viewBox="0 0 1200 800"]),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .hx-sc-hero-caption .pb-u-image-full > .pb-svg svg:is([viewBox="0 0 800 600"], [viewBox="0 0 600 800"], [viewBox="0 0 1200 900"], [viewBox="0 0 1000 800"], [viewBox="0 0 1000 700"], [viewBox="0 0 1200 800"]),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-project-court-street .hx-sc-tabs-image-top .pb-tabs__panel .pb-image__wrapper svg:is([viewBox="0 0 800 600"], [viewBox="0 0 600 800"], [viewBox="0 0 1200 900"], [viewBox="0 0 1000 800"], [viewBox="0 0 1000 700"], [viewBox="0 0 1200 800"]),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-picture-text.hx-sc-features-two-columns-picture-text .pb-image__wrapper svg:is([viewBox="0 0 800 600"], [viewBox="0 0 600 800"], [viewBox="0 0 1200 900"], [viewBox="0 0 1000 800"], [viewBox="0 0 1000 700"], [viewBox="0 0 1200 800"]) {
@@ -2845,7 +2845,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
 
 /* Facts in one column of pairs on these pages. */
 @media (min-width: 62rem) {
-  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-article-court-street, .hx-pg-project-court-street, .hx-pg-service-building-permit) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > dl {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill, .hx-pg-project-court-street, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > dl {
     grid-template-columns: 1fr 2fr;
   }
 }
@@ -2963,7 +2963,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
   display: none;
 }
 
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-page-document .hx-sc-features-two-columns-picture-text p:nth-of-type(n + 3) > a {
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application) .hx-sc-features-two-columns-picture-text p:nth-of-type(n + 3) > a {
   display: inline;
   padding: 0;
   color: var(--r-link);
@@ -2984,7 +2984,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
   translate: -50% 0;
 }
 
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-article-court-street .hx-sc-cards-card-pair .pb-card__image .pb-svg svg[viewBox="0 0 1440 620"] {
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .hx-sc-cards-card-pair .pb-card__image .pb-svg svg[viewBox="0 0 1440 620"] {
   inset-inline-start: 0;
   translate: 0 -50%;
 }
@@ -4609,29 +4609,29 @@ body.hx-pg-about .apex-main .paragraphs-bundles.pb-sl-two-col--facing.pb-sl-two-
 
 /* Round 69, pages by their mockups */
 @media (min-width: 62rem) {
-  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-department-detail .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row {
     padding-block: 5.5rem;
   }
 
-  .apex-page .apex-main .hx-pg-landing-department-detail .hx-sc-features-two-columns-facing .field--name-pb-content-body ul {
+  .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .hx-sc-features-two-columns-facing .field--name-pb-content-body ul {
     row-gap: 0;
   }
 
-  .apex-page .apex-main .hx-pg-landing-department-detail .hx-sc-features-two-columns-facing .field--name-pb-content-body p {
+  .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .hx-sc-features-two-columns-facing .field--name-pb-content-body p {
     margin-block: 0;
   }
 
-  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-department-detail .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards {
     padding-block: 2rem;
   }
 
-  .apex-page .apex-main .hx-pg-landing-department-detail .hx-sc-features-grid-media-cards .pb-image__wrapper {
+  .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .hx-sc-features-grid-media-cards .pb-image__wrapper {
     position: relative;
     overflow: hidden;
     aspect-ratio: 8 / 5;
   }
 
-  .apex-page .apex-main .hx-pg-landing-department-detail .hx-sc-features-grid-media-cards .pb-image__wrapper svg {
+  .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .hx-sc-features-grid-media-cards .pb-image__wrapper svg {
     position: absolute;
     inset-block: 0;
     inset-inline-start: 50%;
@@ -4642,28 +4642,28 @@ body.hx-pg-about .apex-main .paragraphs-bundles.pb-sl-two-col--facing.pb-sl-two-
   }
 }
 
-.apex-page .apex-main .hx-pg-landing-department-detail .hx-sc-features-two-columns-facing .field--name-pb-content-link a {
+.apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .hx-sc-features-two-columns-facing .field--name-pb-content-link a {
   display: inline-flex;
   margin-block-start: 0.5rem;
   padding: 8px 20px;
 }
 
 @media (max-width: 61.99rem) {
-  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-department-detail .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards {
     padding-block: 2rem;
   }
 
-  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-department-detail .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row {
     padding-block: 4.9rem;
   }
 
-  .apex-page .apex-main .hx-pg-landing-department-detail .hx-sc-features-grid-media-cards .pb-image__wrapper {
+  .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .hx-sc-features-grid-media-cards .pb-image__wrapper {
     position: relative;
     overflow: hidden;
     aspect-ratio: 8 / 5;
   }
 
-  .apex-page .apex-main .hx-pg-landing-department-detail .hx-sc-features-grid-media-cards .pb-image__wrapper svg {
+  .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .hx-sc-features-grid-media-cards .pb-image__wrapper svg {
     position: absolute;
     inset-block: 0;
     inset-inline-start: 50%;

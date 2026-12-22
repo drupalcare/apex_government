@@ -251,7 +251,7 @@
   background: var(--r-button-background);
 }
 
-body.hx-pg-landing-department-detail .apex-main .pb-sl-two-col--facing:is(.hx-sc-features-two-columns-facing, .hx-sc-features-two-columns-facing *) li {
+body:is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .apex-main .pb-sl-two-col--facing:is(.hx-sc-features-two-columns-facing, .hx-sc-features-two-columns-facing *) li {
   border-bottom-color: var(--r-border);
   background: none;
 }
@@ -261,7 +261,7 @@ body:is(.hx-pg-landing-topic-hub, .hx-pg-listing-departments) .apex-main .pb-sl-
   fill: var(--r-link);
 }
 
-body.hx-pg-page-document .apex-main .pb-sl-two-col--picture-text:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) a {
+body:is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application) .apex-main .pb-sl-two-col--picture-text:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) a {
   color: var(--r-button-text);
   background: var(--r-button-background);
 }
@@ -278,7 +278,7 @@ body.hx-pg-listing-meetings .apex-main .pb-tabs__panel:is(.hx-sc-band-tabs-folde
   color: var(--r-link);
 }
 
-body.hx-pg-article-court-street .apex-main .pb-is-active:is(.hx-sc-gallery-carousel-image-row, .hx-sc-gallery-carousel-image-row *) {
+body:is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .apex-main .pb-is-active:is(.hx-sc-gallery-carousel-image-row, .hx-sc-gallery-carousel-image-row *) {
   background-color: var(--r-heading);
 }
 
@@ -427,7 +427,7 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
 }
 
 /* Inner pages: the closing band is a boxed band on the page ground (as on the home page); the lighter navy box carries the color. */
-.apex-page :is(.hx-pg-page-meeting, .hx-pg-service-building-permit, .hx-pg-project-court-street, .hx-pg-page-person, .hx-pg-landing-department-detail, .hx-pg-listing-projects, .hx-pg-listing-documents) .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+.apex-page :is(.hx-pg-page-meeting, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan, .hx-pg-project-court-street, .hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director, .hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation, .hx-pg-listing-projects, .hx-pg-listing-documents) .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
   background-color: transparent;
   box-shadow: none;
   clip-path: none;
@@ -518,15 +518,15 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
 }
 
 /* Inner pages, round 30: grounds. */
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-project-court-street, .hx-pg-service-building-permit) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(h2):has(+ .hx-sc-prose-simple ol),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher, .hx-pg-project-court-street, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(h2):has(+ .hx-sc-prose-simple ol),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-documents .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-index),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-services .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-side),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-report-311 .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-facts-widget-bars),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-image-top),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-page-meeting .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-accordion-agenda),
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-project-court-street, .hx-pg-service-building-permit) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol),
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-band-grid.hx-sc-band-grid.hx-sc-band-grid,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher, .hx-pg-project-court-street, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(ol),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-documents .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-tabs-index.hx-sc-tabs-index.hx-sc-tabs-index,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-services .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-landing-report-311 .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars.hx-sc-facts-widget-bars,
@@ -534,7 +534,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-page-meeting .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple + .paragraphs-bundles.hx-sc-band-accordion-agenda.hx-sc-band-accordion-agenda.hx-sc-band-accordion-agenda,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-contact, .hx-pg-listing-departments, .hx-pg-listing-locations, .hx-pg-listing-projects, .hx-pg-landing-topic-hub, .hx-pg-landing-transparency) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-image-side.hx-sc-tabs-image-side.hx-sc-tabs-image-side,
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-article-court-street) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation, .hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-page-meeting .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-services .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard,
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-news .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette.hx-sc-rows-views-gazette,
@@ -591,7 +591,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
   background-color: #fff;
 }
 
-body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li::before {
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol > li::before {
   color: #fff;
   background-color: var(--apex-scheme-primary);
 }
@@ -633,7 +633,7 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
   color: var(--apex-scheme-ink-light);
 }
 
-body .apex-page .hx-pg-article-court-street.hx-pg-article-court-street .hx-sc-gallery-carousel-image-row .pb-is-active.pb-is-active {
+body .apex-page :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill):is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .hx-sc-gallery-carousel-image-row .pb-is-active.pb-is-active {
   background-color: transparent;
 }
 
@@ -648,11 +648,11 @@ body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-m
   background-color: #fff;
 }
 
-:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol) > li {
+:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol) > li {
   color: var(--r-heading);
 }
 
-:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol) > li > p {
+:is(body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple .field--name-pb-content-body > ol) > li > p {
   color: var(--r-text);
 }
 
@@ -779,7 +779,7 @@ body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bund
 }
 
 /* Round 69, pages by their mockups */
-.apex-page .apex-main .hx-pg-landing-department-detail .hx-sc-features-two-columns-facing .field--name-pb-content-link a {
+.apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .hx-sc-features-two-columns-facing .field--name-pb-content-link a {
   color: #fff;
   background-color: #008082;
 }

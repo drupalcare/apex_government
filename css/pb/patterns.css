@@ -62,13 +62,13 @@
   padding: 0;
 }
 
-body:is(.hx-pg-about, .hx-pg-about-design, .hx-pg-article-court-street, .hx-pg-contact, .hx-pg-landing-careers, .hx-pg-landing-department-detail, .hx-pg-landing-records, .hx-pg-landing-topic-hub, .hx-pg-listing-departments, .hx-pg-listing-documents, .hx-pg-listing-leaders, .hx-pg-listing-locations, .hx-pg-listing-notices, .hx-pg-listing-questions, .hx-pg-page-location, .hx-pg-page-meeting, .hx-pg-page-status, .hx-pg-service-building-permit) .apex-main .pb-pattern--hero-keyline .hero-bundle-inner {
+body:is(.hx-pg-about, .hx-pg-about-design, .hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill, .hx-pg-contact, .hx-pg-landing-careers, .hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation, .hx-pg-landing-records, .hx-pg-landing-topic-hub, .hx-pg-listing-departments, .hx-pg-listing-documents, .hx-pg-listing-leaders, .hx-pg-listing-locations, .hx-pg-listing-notices, .hx-pg-landing-bids-procurement, .hx-pg-listing-questions, .hx-pg-page-location, .hx-pg-page-northside-center, .hx-pg-page-permit-center, .hx-pg-page-records-annex, .hx-pg-page-utility-center, .hx-pg-page-meeting, .hx-pg-page-status, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .apex-main .pb-pattern--hero-keyline .hero-bundle-inner {
   --pb-pattern-keyline-inset: 0px;
 
   padding: 0;
 }
 
-body:is(.hx-pg-about, .hx-pg-landing-department-detail) .apex-main .pb-sl-two-col--facing.pb-sl-two-col--facing.pb-sl-two-col--facing :is(p, a, dt, dd) {
+body:is(.hx-pg-about, .hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .apex-main .pb-sl-two-col--facing.pb-sl-two-col--facing.pb-sl-two-col--facing :is(p, a, dt, dd) {
   font-size: 1.0625rem;
   line-height: 1.6;
 }
@@ -102,58 +102,58 @@ body:is(.hx-pg-contact, .hx-pg-landing-topic-hub, .hx-pg-listing-departments, .h
   font-size: 1.0625rem;
 }
 
-body:is(.hx-pg-article-court-street, .hx-pg-landing-department-detail) .apex-main .pb-sl-carousel--image h3 {
+body:is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill, .hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .apex-main .pb-sl-carousel--image h3 {
   padding: 8px 12px 12px;
 }
 
 @media (min-width: 62rem) {
-  body.hx-pg-landing-department-detail .apex-main .pb-sl-carousel--image .pb-carousel__slide {
+  body:is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .apex-main .pb-sl-carousel--image .pb-carousel__slide {
     width: calc((100% - 48px) / 3);
     max-width: none;
   }
 }
 
-body.hx-pg-landing-department-detail .apex-main .pb-sl-two-col--facing :is(p, li, a, span, strong) {
+body:is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .apex-main .pb-sl-two-col--facing :is(p, li, a, span, strong) {
   font-size: 1.0625rem;
 }
 
-body.hx-pg-landing-department-detail .apex-main .pb-sl-two-col--facing .pb-simple__inner {
+body:is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .apex-main .pb-sl-two-col--facing .pb-simple__inner {
   justify-content: flex-start;
 }
 
-body.hx-pg-landing-department-detail .apex-main :is(.pb-sl-two-col--facing, .pb-sl-grid--rows):is(.hx-sc-features-grid-rows, .hx-sc-features-grid-rows *, .hx-sc-features-two-columns-facing, .hx-sc-features-two-columns-facing *) {
+body:is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .apex-main :is(.pb-sl-two-col--facing, .pb-sl-grid--rows):is(.hx-sc-features-grid-rows, .hx-sc-features-grid-rows *, .hx-sc-features-two-columns-facing, .hx-sc-features-two-columns-facing *) {
   padding: 0;
 }
 
 @media (min-width: 62rem) {
-  body:is(.hx-pg-landing-department-detail, .hx-pg-page-meeting) .apex-main .pb-carousel__options-bar {
+  body:is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation, .hx-pg-page-meeting) .apex-main .pb-carousel__options-bar {
     width: 100%;
     max-width: none;
   }
 }
 
-body:is(.hx-pg-landing-department-detail, .hx-pg-listing-documents) .apex-main h2.pb-content__title {
+body:is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation, .hx-pg-listing-documents) .apex-main h2.pb-content__title {
   letter-spacing: 0;
   font-size: clamp(1.625rem, 1.4rem + 0.8vw, 2rem);
   font-weight: 500;
 }
 
-body:is(.hx-pg-article-question, .hx-pg-page-document, .hx-pg-page-person) .apex-main .pb-sl-two-col--picture-text .pb-col-right .pb-simple__inner {
+body:is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher, .hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application, .hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .apex-main .pb-sl-two-col--picture-text .pb-col-right .pb-simple__inner {
   display: grid;
   align-content: center;
   padding: 24px clamp(24px, 4vw, 56px);
 }
 
-body:is(.hx-pg-article-question, .hx-pg-page-document, .hx-pg-page-person) .apex-main .pb-sl-two-col--picture-text :is(p, p a) {
+body:is(.hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher, .hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application, .hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .apex-main .pb-sl-two-col--picture-text :is(p, p a) {
   font-size: 1.25rem;
 }
 
 @media (min-width: 62rem) {
-  body:is(.hx-pg-article-court-street, .hx-pg-page-document, .hx-pg-page-person) .apex-main .pb-sl-text--essay .pb-content__full {
+  body:is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill, .hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application, .hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .apex-main .pb-sl-text--essay .pb-content__full {
     display: block;
   }
 
-  body:is(.hx-pg-article-court-street, .hx-pg-page-document, .hx-pg-page-person) .apex-main .pb-sl-text--essay .field--name-pb-content-body {
+  body:is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill, .hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application, .hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .apex-main .pb-sl-text--essay .field--name-pb-content-body {
     margin-top: 20px;
     columns: 2;
     column-gap: 56px;
@@ -161,13 +161,13 @@ body:is(.hx-pg-article-question, .hx-pg-page-document, .hx-pg-page-person) .apex
     inline-size: 100%;
   }
 
-  body:is(.hx-pg-page-document, .hx-pg-page-person) .apex-main .pb-sl-text--essay p {
+  body:is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application, .hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director) .apex-main .pb-sl-text--essay p {
     break-inside: avoid;
     max-inline-size: none;
   }
 }
 
-body.hx-pg-page-document .apex-main .pb-sl-two-col--picture-text:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) a {
+body:is(.hx-pg-page-document, .hx-pg-page-annual-report-brief, .hx-pg-page-business-application) .apex-main .pb-sl-two-col--picture-text:is(.hx-sc-features-two-columns-picture-text, .hx-sc-features-two-columns-picture-text *) a {
   padding: 8px 20px;
   text-decoration: none;
 }
@@ -251,31 +251,31 @@ body.hx-pg-page-meeting .apex-main :is(.pb-accordion p, .pb-carousel p, .pb-caro
   font-size: 1.0625rem;
 }
 
-body:is(.hx-pg-landing-records, .hx-pg-listing-meetings, .hx-pg-service-building-permit) .apex-main :is(.pb-accordion p, .pb-accordion p a) {
+body:is(.hx-pg-landing-records, .hx-pg-listing-meetings, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .apex-main :is(.pb-accordion p, .pb-accordion p a) {
   font-size: 1.0625rem;
 }
 
-body:is(.hx-pg-listing-meetings, .hx-pg-project-court-street, .hx-pg-service-building-permit) .apex-main .pb-sl-accordion--faq {
+body:is(.hx-pg-listing-meetings, .hx-pg-project-court-street, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .apex-main .pb-sl-accordion--faq {
   padding-inline: 0;
 }
 
-body.hx-pg-article-court-street .apex-main .pb-sl-carousel--image .pb-image__desc {
+body:is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .apex-main .pb-sl-carousel--image .pb-image__desc {
   padding: 0 12px 12px;
 }
 
 @media (min-width: 62rem) {
-  body.hx-pg-article-court-street .apex-main .pb-sl-carousel--image .pb-carousel__slide {
+  body:is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .apex-main .pb-sl-carousel--image .pb-carousel__slide {
     width: calc((100% - 32px) / 2);
     max-width: none;
   }
 
-  body.hx-pg-article-court-street .apex-main .pb-sl-text--essay p {
+  body:is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .apex-main .pb-sl-text--essay p {
     max-inline-size: none;
     break-inside: avoid;
   }
 }
 
-body:is(.hx-pg-article-court-street, .hx-pg-page-status) .apex-main .pb-carousel .pb-carousel__options-bar {
+body:is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill, .hx-pg-page-status) .apex-main .pb-carousel .pb-carousel__options-bar {
   inset-inline: auto 0;
   gap: 8px;
 }
