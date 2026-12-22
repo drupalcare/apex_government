@@ -3,15 +3,7 @@
  * @file
  * Theme override for the front of a meeting card: the day block and the name.
  *
- * The kicker field reads "Sep 1, Wednesday". The month and day fill the block
- * and the weekday stays above the name. A kicker in any other form is shown
- * as the view renders it.
- *
- * Available variables:
- * - view: The view that the field belongs to.
- * - output: The processed output of the field.
- *
- * @see template_preprocess_views_view_field()
+ * The kicker "Sep 1, Wednesday" fills the block with month and day; other forms show as rendered.
  */
 #}
 {% set parts = view.field.kicker.last_render|render|striptags|trim|split(', ') %}

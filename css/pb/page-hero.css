@@ -1,21 +1,13 @@
 /* cspell:ignore keyline phead */
 /**
  * @file
- * APEX Government: the keyline hero that opens every inner page (the page title), layout only.
- *
- * Source: the approved mockup, mockups/view/government/v001/about.html (every inner page repeats it): the block
- * "keyline hero: flush with the page, whole picture" and the .wrap side gutter.
- * Outside any cascade layer on purpose: Paragraphs Bundles' keyline pattern CSS (pb-pattern-hero-keyline.css) is
- * outside any layer, so a layered rule would lose. Each selector repeats its PB classes, as the mockup does with #main.
+ * APEX Government: the keyline hero that opens every inner page, layout only.
  */
 
-/* The hero sits inside the page's side gutter (16px, 24px from 48rem, 32px from 75rem: gutter.css), as the mockup's
-   .wrap does, so the title starts at the gutter and not at the screen edge. */
 .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline {
   margin-inline: var(--apex-region-padding-inline);
 }
 
-/* On section-built pages of other content types (meetings, news, contact) the content slot already gives the gutter and the 24px above (css/regions/region-padding.css). */
 body:not(.page-node-type-pb-content) .apex-main .node--view-mode-full .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline {
   margin-inline: 0;
 }
@@ -24,7 +16,6 @@ body:not(.page-node-type-pb-content) .apex-main .node--view-mode-full > .node__c
   margin-block-start: 0;
 }
 
-/* Flush: no inset or padding around the picture and the text, as in the mockup. */
 .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .hero-bundle-inner {
   --pb-pattern-keyline-inset: 0;
 
@@ -35,7 +26,6 @@ body:not(.page-node-type-pb-content) .apex-main .node--view-mode-full > .node__c
   padding-inline: 0;
 }
 
-/* 24px between the header and the hero, as the mockup's page wrapper gives (.gov-page padding-block-start). */
 .apex-main .node__content > .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline:first-child {
   margin-block-start: var(--apex-px24);
 }
@@ -50,31 +40,25 @@ body:not(.page-node-type-pb-content) .apex-main .node--view-mode-full > .node__c
   max-height: none;
 }
 
-/* From 62rem the text takes 5 parts and the picture 7, as in the mockup. */
+/* From 62rem the text takes 5 parts and the picture 7. */
 @media (min-width: 62rem) {
   .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .hero-bundle-inner {
     grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
   }
 }
 
-/* Page heads built as a two-column section (question answers, documents, the services list): 36px on a phone growing to
-   48px on a 1.15 line (mockup faq-answer.html `#main .pb-sl-two-col--picture-text h1` and listing-services.html
-   `.gov-phead h1`). apex_patterns css/pb-sl-two-col.css sets this title at 0,5,0 outside any layer. */
+/* The doubled class beats apex_patterns, which sets this title at 0,5,0 outside any layer. */
 .apex-main .paragraphs-bundles.pb-sl.pb-sl-two-col h1.pb-content__title.pb-content__title {
   font-size: clamp(2.25rem, 1.6rem + 2vw, 3rem);
   line-height: 1.15;
 }
 
-/* The system pages (page not found, site map): the mockup's system title, 34px growing to 51px on a 1.1 line
-   (`.sys h1.sys__title`, the same on all 12 sites). */
 :is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .apex-main .paragraphs-bundles.pb-sl h1.pb-content__title {
   font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
   line-height: 1.1;
 }
 
-/* News list head (Caption pattern): the picture on top and the title on a full-width primary panel under it, the title
-   28px on a phone growing to 40px (mockup news-list.html, the `#main .pb-sl-hero--caption` block). The mockup's #main
-   id is replaced by the main region class plus the pattern's own classes, which outranks the pattern's 0,4,0 rules. */
+/* The main region class plus the pattern's own classes outrank the pattern's 0,4,0 rules. */
 .apex-main .paragraphs-bundles.pb-sl.pb-sl-hero--caption .hero-bundle-inner {
   display: grid;
   grid-template-rows: auto auto;
@@ -93,8 +77,6 @@ body:not(.page-node-type-pb-content) .apex-main .node--view-mode-full > .node__c
   height: auto;
 }
 
-/* The picture is 300px high on a phone and 500px from 48rem (mockup pb-hero--sh300 / pb-hero--h500; the site's
-   section carries the pattern's default 800px). */
 .apex-main .paragraphs-bundles.pb-sl.pb-sl-hero--caption .hero-bundle-inner :is(.pb-svg svg, img) {
   inline-size: 100%;
   block-size: 300px;
@@ -129,8 +111,7 @@ body:not(.page-node-type-pb-content) .apex-main .node--view-mode-full > .node__c
   color: var(--apex-scheme-ink-light);
 }
 
-/* The line under the title has no margins of its own (mockup: a reset paragraph; the text field added 17px above and
-   below). */
+/* The line under the title has no margins of its own. */
 .apex-main .paragraphs-bundles.pb-sl.pb-sl-hero--caption .pb-hero__text-inner p {
   margin-block: 0;
 }

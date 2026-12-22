@@ -1,24 +1,15 @@
 /**
  * @file
- * APEX Government: the footer columns (headings, menus, social links), layout and type only.
- *
- * Source: the approved mockup, mockups/view/government/v001/home.html (.apex-footer .foot).
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, Government's own look; APEX has no setting for the footer
- * heading size or a menu shown as a column. The column widths are the APEX setting
- * layout__footer_3col, written by mockup-to-spec.py. The contact lines' icon size is
- * a Paragraphs Bundles field, never CSS (the icon list in Paragraphs Bundles replaces them).
+ * APEX Government: the footer columns, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* These regions keep the mockup's 1.125rem text on a phone (its body size at every width); APEX's fluid base would make it smaller. */
   :where(.apex-footer, .apex-nav-footer) {
     --apex-text-base: 1.125rem;
 
     font-size: 1.125rem;
   }
 
-  /* Column headings: 20px (fixed; the APEX lg size follows the base size and gave 22.5px), medium, in the body font, 6px above the first line, as in the mockup. */
   :where(.hx-sc-footer-block, .hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government, .hx-sc-social-links) h2 {
     margin: 0 0 var(--apex-px6);
     font-family: inherit;
@@ -26,14 +17,12 @@
     font-weight: var(--apex-font-medium);
   }
 
-  /* The two footer menus: one link per line, 40px lines, the icon right before its words, as in the mockup. */
   :where(.hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government) .apex-menu__menubar {
     flex-direction: column;
     align-items: flex-start;
     gap: 0;
   }
 
-  /* No link padding of APEX's menu, so the 40px line is the whole row (it measured 50px). */
   :where(.hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government),
   :where(.hx-sc-menu-block-nav-offices, .hx-sc-menu-block-nav-government) .apex-menu {
     --apex-menu-padding-block: 0;
@@ -44,19 +33,17 @@
     min-block-size: calc(var(--apex-px32) + var(--apex-px8));
   }
 
-  /* 10px above the social links, as in the mockup (.gov-social). */
   .hx-sc-social-links {
     margin-block-start: var(--apex-px10);
   }
 
-  /* Social links: small icons beside their names, side by side, as in the mockup. */
+  /* Social links: small icons beside their names, side by side. */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
     gap: var(--apex-px24);
     padding: 0;
   }
 
-  /* The icon is 1.15em with .45em before the name, 40px lines, no underline, as in the mockup. */
   .hx-sc-social-links .apex-social__link {
     display: inline-flex;
     align-items: center;
@@ -75,7 +62,7 @@
     block-size: 1.15em;
   }
 
-  /* Links of the contact block: no underline until hover, as in the mockup. */
+  /* Links of the contact block: no underline until hover. */
   .hx-sc-footer-block a {
     text-decoration: none;
   }
@@ -84,12 +71,10 @@
     text-decoration: underline;
   }
 
-  /* A 5px line along the top of the footer, as in the mockup (color: css/scheme/apex_government-scheme.css). */
   .apex-footer {
     border-block-start: calc(var(--apex-px4) + var(--apex-border-thin)) solid;
   }
 
-  /* 36px above and below the columns, none inside each column (APEX pads both by 24px), 28px between columns, as in the mockup. */
   .apex-footer__inner.apex-grid {
     padding-block: calc(var(--apex-px32) + var(--apex-px4));
     gap: calc(var(--apex-px24) + var(--apex-px4));
@@ -101,7 +86,6 @@
     padding-block: 0;
   }
 
-  /* The copyright line: 16px type (APEX's block uses its extra-small size) and 16px above and below, as in the mockup. */
   .apex-copyright__inner {
     padding-block: var(--apex-px16);
   }
@@ -110,20 +94,18 @@
     font-size: var(--apex-px16);
   }
 
-  /* 6px between the wrapped lines of the copyright line (mockup .copy gap 6px 32px); APEX's collapse at 768px uses its xs space. */
   .apex-copyright .apex-copyright-block__content,
   .apex-copyright .apex-copyright-block__primary {
     gap: var(--apex-px6) var(--apex-px32);
   }
 
-  /* Footer columns 1.6fr, 1fr and 1fr from APEX's 992px footer breakpoint, as in the mockup; APEX's presets are whole numbers. */
+  /* APEX presets are whole numbers, so the columns are set here. */
   @media (min-width: 62rem) {
     .apex-footer__inner.apex-grid {
       grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr);
     }
   }
 
-  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
   @media (max-width: 47.99rem) {
     .hx-sc-copyright .apex-copyright-block {
       text-align: start;

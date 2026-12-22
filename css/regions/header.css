@@ -1,22 +1,13 @@
 /**
  * @file
- * APEX Government: the header region (logo, site name, search), layout and type only.
- *
- * Source: the approved mockup, mockups/view/government/v001/home.html (.apex-header).
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87); the
- * logo tile takes its color in css/scheme/apex_government-scheme.css.
- * Verdicts (CSS-10): SUB, Government's own look; APEX has no setting for the
- * logo size, the logo tile or the search field and button on one line. The
- * fonts and the site name size are APEX settings, written by mockup-to-spec.py.
+ * APEX Government: the header region, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* A 5px line under the header, as in the mockup (color: css/scheme/apex_government-scheme.css). */
   .apex-header {
     border-block-end: calc(var(--apex-px4) + var(--apex-border-thin)) solid;
   }
 
-  /* Logo 44px high on a tile with 6px and 8px around it (72 by 56), as in the mockup. */
   .hx-sc-site-logo .apex-branding__logo-svg {
     padding: var(--apex-px6) var(--apex-px8);
   }
@@ -36,13 +27,11 @@
     font-weight: var(--apex-font-medium);
   }
 
-  /* The search field and its button on one line, 48px high, square, as in the mockup. */
-  /* The search block may shrink in the header row (APEX sets flex-shrink: 0 on every header child). */
+  /* The search block may shrink in the header row. */
   .apex-header__inner > .hx-sc-search {
     flex-shrink: 1;
   }
 
-  /* At most 420 wide; on a phone the field shrinks so the form never passes the screen edge (mockup: flex: 1, min-width: 0). */
   .hx-sc-search .apex-search-block-form {
     display: flex;
     align-items: stretch;
@@ -56,7 +45,6 @@
     border-radius: var(--apex-radius-none);
   }
 
-  /* No gap between field and button, and no space under the field (APEX's form item margin): the form is 420 wide and 48 high, as in the mockup. */
   .hx-sc-search .apex-search-block-form {
     gap: 0;
   }
@@ -67,7 +55,6 @@
     margin: 0;
   }
 
-  /* Drupal's form actions wrapper, which the block has no class of its own for: no line or space above the button. */
   .hx-sc-search :where(.form-actions) {
     margin: 0;
     padding: 0;

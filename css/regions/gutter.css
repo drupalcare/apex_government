@@ -1,13 +1,6 @@
 /**
  * @file
- * APEX Government: the side gutter of every region, stepped as in the mockup.
- *
- * Source: the approved mockup, mockups/view/government/v001/home.html (.wrap: 16px,
- * 24px from 48rem, 32px from 75rem). Verdict (CSS-10): SUB; APEX's region
- * padding setting (width__region_padding_inline_*) is one fixed value or a
- * fluid scale that stays at 16px, not steps. This sets the variable APEX's
- * regions read (--apex-region-padding-inline, apex_theme/css/base/apex-tokens.css),
- * inside the page only (.apex-page). Below 48rem 16px, as in the mockup (APEX's own fluid value is about 10px on a phone).
+ * APEX Government: the side gutter of every region, stepped.
  */
 
 @layer apex.subtheme {

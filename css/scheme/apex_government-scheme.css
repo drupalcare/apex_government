@@ -1,19 +1,14 @@
 /* cspell:ignore vvjf */
 /**
  * @file
- * APEX Government: color declarations of the theme's own CSS (website rule CSS-87).
- *
- * Only the scheme's own variables are read here; no color value and no new
- * color variable (CSS-98). Attached last, as the apex_government/scheme library.
+ * APEX Government: color declarations of the theme's own CSS.
  */
 
-/* The logo tile (css/regions/header.css sets its size): the scheme's light ink. */
+/* The logo tile: the scheme's light ink. */
 .hx-sc-site-logo .apex-branding__logo-svg {
   background-color: var(--apex-scheme-ink-light);
 }
 
-/* Main menu underline (css/regions/main-menu.css sets its width): none, and the
-   scheme's secondary seed on the current page, as the mockup draws it. */
 .hx-sc-main-menu :where(.apex-menu__link) {
   border-color: transparent;
 }
@@ -23,7 +18,6 @@
   border-color: transparent transparent var(--apex-scheme-secondary);
 }
 
-/* The search button: filled in the header region's button roles, as the mockup draws it. */
 .hx-sc-search .apex-search-box__submit {
   color: var(--r-button-text);
   border-color: var(--r-button-background);
@@ -36,7 +30,6 @@
   background-color: var(--r-button-background-hover);
 }
 
-/* The lines under the header and the menu bar, and above the footer menu row: the region's own roles, as in the mockup. */
 .apex-header {
   border-color: var(--r-button-background);
 }
@@ -46,12 +39,11 @@
   border-color: var(--r-border);
 }
 
-/* The line along the top of the footer: the region's button color, as in the mockup. */
 .apex-footer {
   border-color: var(--r-button-background);
 }
 
-/* Front-page task finder (css/components/task-finder.css sets its layout). */
+/* Front-page task finder. */
 .apex-gov-task-finder__button {
   color: var(--r-button-text);
   background-color: var(--r-button-background);
@@ -71,7 +63,7 @@
   color: var(--r-link-hover);
 }
 
-/* Service-page step-by-step (css/components/step-tracker.css sets its layout). */
+/* Service-page step-by-step. */
 .apex-gov-steps__step {
   border-inline-start-color: var(--r-border);
 }
@@ -104,10 +96,6 @@
   outline-color: var(--apex-focus-ring-color);
 }
 
-/* ---- Home page content sections (css/pb/sections.css sets their layout) ----
-   Grounds are the mockup's: navy bands (project sheet, closing band), tint bands
-   (topic shelf, meeting cards), the street notice on the accent. Only the scheme's
-   own seeds are read (CSS-98); the tint is the secondary seed mixed into the light ink. */
 .hx-sc-callout-alert-strip,
 .hx-sc-callout-alert-strip > .pb-ui-inner {
   --r-text: var(--apex-scheme-ink-light);
@@ -122,9 +110,6 @@
   background-color: var(--apex-scheme-accent);
 }
 
-/* The tint is the mockup's own #e6eff2 (.gov-tint, home.html:57); the old mix came out near #e0eded.
-   The link is the mockup's #00686a (5.64:1 on the tint, measured by script 2026-12-13). The meetings
-   intro paragraph (heading and lede) sits in the same band, so it takes the same roles. */
 .hx-sc-gallery-carousel-shelf,
 .hx-sc-rows-vvjf-hand,
 .hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-hand) {
@@ -194,9 +179,7 @@
   background-color: var(--apex-scheme-primary);
 }
 
-/* Shared look (round 19): VVJ accordion and tab controls. apex_form's apex-form-pb-button-revert.css gives every .button
-   inside a Paragraphs Bundles paragraph the theme's button surface (0,4,0, outside the layers), which also painted these
-   controls solid. Each rule below restores what the pattern's own stylesheet sets. */
+/* Beats the solid button surface apex_form gives every button in a paragraph (0,4,0, outside the layers). */
 .apex-page .paragraphs-bundles .vvj-pattern .vvja-button.vvja-button {
   color: inherit;
   background-color: transparent;
@@ -226,22 +209,18 @@
   }
 }
 
-/* A heading's own field wrapper takes the heading's color; the bridge file gives a section's text color to every div. */
 .apex-page .paragraphs-bundles.paragraphs-bundles :is(h1, h2, h3, h4) :where(.apex-field, .field, .field__item) {
   color: inherit;
 }
 
-/* Section headings take the heading role, as in the mockups; Paragraphs Bundles sets them to the text color. */
 .apex-page .apex-main .paragraphs-bundles .pb-ui-inner :where(h2, h3, h4) {
   color: var(--r-heading);
 }
 
-/* Flip card figures take the pattern's own color for its dark ground, not the page's text color. */
 .apex-page .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures :is(.flipbox-front, .flipbox-back, .vvj-count) {
   color: var(--vvj-stage-color);
 }
 
-/* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
 .apex-page .apex-main .pb-3d-flip-box__front:is(.hx-sc-band-grid, .hx-sc-band-grid *) {
   background: var(--r-form-background);
 }
@@ -300,10 +279,7 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
     background: none;
   }
 }
-/* End of the ported pattern colors. */
 
-/* Band grounds of the inner pages (round 19), generated from the mockups by lead_tones.py: the colors each band draws,
-   as the region's own roles on that section; the ground runs to both screen edges. */
 .apex-page .hx-pg-about-design .hx-sc-intro-simple-inset,
 .apex-page .hx-pg-home .hx-sc-callout-alert-strip,
 .apex-page .hx-pg-home .hx-sc-band-tabs-dock,
@@ -348,22 +324,16 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
   clip-path: inset(0 -100vmax);
 }
 
-/* End of the generated band grounds. */
-
 /* Footer icons follow the footer text color. */
 .apex-page .apex-footer .pb-icon .pb-svg svg,
 .apex-page [class*="footer"] .pb-icon .pb-svg svg {
   color: var(--r-text);
 }
 
-/* Round 22, home page by its mockup (home.html) */
-
-/* Meeting cards: the front face is navy and the day block is teal, so month, day, weekday and board name read in the button text color (the bridge sets inherited dark text on every span and div). */
 .apex-page .hx-pg-home .hx-sc-rows-vvjf-hand .flipbox-front :is(.gov-day, .gov-day span, .gov-day b, .vvj-kicker, .vvj-title) {
   color: var(--r-button-text);
 }
 
-/* The topic shelf and the meetings band (heading, cards, link) sit on the mockup's light blue ground (.gov-tint, #e6eff2); the round 19 band block above gave them the page ground. */
 .apex-page .hx-pg-home :is(.hx-sc-gallery-carousel-shelf, .hx-sc-rows-vvjf-hand, .hx-sc-prose-simple:nth-child(10), .hx-sc-prose-simple:nth-child(12)) {
   --r-background: #e6eff2;
   --r-text: var(--apex-scheme-ink-dark);
@@ -379,7 +349,6 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
   clip-path: inset(0 -100vmax);
 }
 
-/* Offices and counters: the heading sits on the page ground, as in the mockup; the panel text on the navy fade reads light. */
 .apex-page .hx-pg-home .hx-sc-band-tabs-dock > .pb-ui-inner {
   background: transparent;
 }
@@ -398,7 +367,6 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
   background-color: var(--r-form-background, #fff);
 }
 
-/* Closing band: a boxed band on the page ground (the shared navy ground above is for the project sheet); the "ask us a question" link is a plain link, only the button is filled. */
 .apex-page .hx-pg-home .hx-sc-prose-simple-action-band {
   background-color: transparent;
   box-shadow: none;
@@ -409,9 +377,6 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
   background-color: transparent;
 }
 
-/* Round 26, inner pages by their mockups */
-
-/* Meetings: the board tabs sit on the light blue ground (.gov-tint) with a white panel. */
 .apex-page .hx-pg-listing-meetings .hx-sc-band-tabs-folder.hx-sc-band-tabs-folder {
   --r-background: #e6eff2;
   --r-border: #bccad2;
@@ -426,14 +391,12 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
   background-color: transparent;
 }
 
-/* Inner pages: the closing band is a boxed band on the page ground (as on the home page); the lighter navy box carries the color. */
 .apex-page :is(.hx-pg-page-meeting, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan, .hx-pg-project-court-street, .hx-pg-page-person, .hx-pg-page-city-manager, .hx-pg-page-director, .hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation, .hx-pg-listing-projects, .hx-pg-listing-documents) .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
   background-color: transparent;
   box-shadow: none;
   clip-path: none;
 }
 
-/* Meeting page: the agenda and the other meetings sit on the light blue ground (.gov-tint). */
 .apex-page .hx-pg-page-meeting :is(.hx-sc-band-accordion-agenda, .hx-sc-gallery-carousel-text-row).hx-sc-band-accordion-agenda,
 .apex-page .hx-pg-page-meeting .hx-sc-gallery-carousel-text-row.hx-sc-gallery-carousel-text-row {
   --r-background: #e6eff2;
@@ -448,14 +411,13 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
   background-color: transparent;
 }
 
-/* The closing band link is an outlined pill on the box, as in the mockup. */
+/* The closing band link is an outlined pill on the box. */
 .apex-page .hx-pg-page-meeting .hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band .field--name-pb-content-body a {
   color: var(--r-heading);
   border-color: var(--r-heading);
   background-color: transparent;
 }
 
-/* Documents library: the search band is navy and the kinds band is light blue, as in the mockup. */
 .apex-page .hx-pg-listing-documents .hx-sc-facts-widget-search.hx-sc-facts-widget-search,
 .apex-page .hx-pg-listing-documents .hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-facts-widget-search) {
   --r-background: var(--apex-scheme-primary);
@@ -481,7 +443,6 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
   clip-path: inset(0 -100vmax);
 }
 
-/* Grounds that run to both edges (layout: css/pb/sections.css). */
 .apex-page .apex-main article.apex-ct-sections.hx-pg-page-meeting > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-accordion-agenda) {
   background-color: #e6eff2;
   box-shadow: 0 0 0 100vmax #e6eff2;
@@ -505,7 +466,6 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
   border: 1px solid var(--r-heading);
 }
 
-/* Icons stand bare on the card, as the mockups draw them; layout in css/pb/sections.css. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards.hx-sc-features-grid-icon-cards .pb-icon__header .icon-wrapper {
   --apex-icon-ground: transparent;
 
@@ -517,7 +477,6 @@ body.hx-pg-landing-transparency .apex-main .pb-sl-grid--stats .icon-wrapper :is(
   color: #00686a;
 }
 
-/* Inner pages, round 30: grounds. */
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-listing-leaders, .hx-pg-landing-report-311, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan, .hx-pg-service-pay) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-band-grid),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-landing-careers, .hx-pg-article-question, .hx-pg-page-built-without-permit, .hx-pg-page-paint-and-batteries, .hx-pg-page-pay-in-installments, .hx-pg-page-water-bill-higher, .hx-pg-project-court-street, .hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(h2):has(+ .hx-sc-prose-simple ol),
 body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-listing-documents .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-tabs-index),
@@ -712,7 +671,6 @@ body.hx-pg-home .apex-page .apex-main .hx-sc-prose-simple .field--name-pb-conten
   color: var(--r-text);
 }
 
-/* Log in, round 32: the panel wears the heading color, its words the page ground. */
 body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
   border-color: var(--r-border);
 }
@@ -749,9 +707,6 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
   color: var(--r-link);
 }
 
-/* End of log in. */
-
-/* Last details, round 37. */
 body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro.hx-sc-intro-simple-intro {
   background: var(--r-heading);
 }
@@ -760,7 +715,6 @@ body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bund
   color: var(--r-background);
 }
 
-/* On phones the opening keeps its dark ground under the picture. */
 @media (max-width: 61.99rem) {
   body .apex-page .apex-main .hx-pg-listing-meetings .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture,
   body .apex-page .apex-main .hx-pg-listing-projects .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-hero.hx-sc-hero-aperture.hx-sc-hero-aperture.hx-sc-hero-aperture,
@@ -778,7 +732,6 @@ body .apex-page .apex-main .hx-pg-error-page .paragraphs-bundles.paragraphs-bund
   }
 }
 
-/* Round 69, pages by their mockups */
 .apex-page .apex-main :is(.hx-pg-landing-department-detail, .hx-pg-landing-development, .hx-pg-landing-finance, .hx-pg-landing-parks-recreation) .hx-sc-features-two-columns-facing .field--name-pb-content-link a {
   color: #fff;
   background-color: #008082;

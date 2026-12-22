@@ -1,16 +1,9 @@
 /**
  * @file
- * APEX Government: the main menu (in the primary navigation bar), layout and type only.
- *
- * Source: the approved mockup, mockups/view/government/v001/home.html (.apex-nav-primary).
- * Verdicts (CSS-10): SUB; the spacing uses the variables apex_menu reads (CSS-94);
- * no APEX setting gives the label weight or the underline. The underline color
- * is in css/scheme/apex_government-scheme.css (CSS-87); the start alignment is
- * the block setting menu__alignment, written by mockup_frame.py.
+ * APEX Government: the main menu, layout and type only.
  */
 
 @layer apex.subtheme {
-  /* The arrow right after its label (28px), labels with no side padding, and the items spread across the whole bar with at least 24px between them, so all eight fit on one row at 1440 as in the mockup. */
   .hx-sc-main-menu {
     --apex-menu-toggler-size: calc(var(--apex-px24) + var(--apex-px4));
     --apex-menu-toggler-icon-size: var(--apex-px16);
@@ -23,12 +16,10 @@
     justify-content: space-between;
   }
 
-  /* A 1px line under the menu bar, as in the mockup (color: css/scheme/apex_government-scheme.css). */
   .apex-nav-primary {
     border-block-end: var(--apex-border-thin) solid;
   }
 
-  /* Regular labels, semibold on the current page only, and a 4px underline on the current page; 52px high with no padding, as in the mockup. */
   .hx-sc-main-menu .apex-menu__link {
     align-items: center;
     min-block-size: calc(var(--apex-px48) + var(--apex-px4));
@@ -43,31 +34,25 @@
     font-weight: var(--apex-font-semibold);
   }
 
-  /* Below the fold the menu button is a compact control (71px wide in the mockup), not APEX's full-width bar
-   * (apex_menu apex-menu-standard.css sets the wrapper and button to inline-size 100%). Hidden above the fold by APEX. */
   .hx-sc-main-menu .apex-menu__mobile,
   .hx-sc-main-menu .mobile-menubar-toggler-button {
     inline-size: auto;
   }
 
-  /* The mockup's menu button starts the bar on the left (x16); APEX's wrapper ends it (justify-content: flex-end). */
   .hx-sc-main-menu .apex-menu__mobile {
     align-self: flex-start;
   }
 
-  /* The phone menu button is 48px high (mockup menu button min-height), not APEX's 44px floor. */
   .hx-sc-main-menu .mobile-menubar-toggler-button {
     min-block-size: var(--apex-px48);
   }
 
-  /* The open phone list: 44px rows, as in the mockup (the 52px row is the desktop bar's). */
   @media (max-width: 61.99rem) {
     .hx-sc-main-menu .apex-menu__link {
       min-block-size: calc(var(--apex-px48) - var(--apex-px4));
     }
   }
 
-  /* Labels 17px (the mockup's 1.0625rem), 16px between 62rem and 80rem. */
   @media (min-width: 62rem) and (max-width: 79.99rem) {
     .hx-sc-main-menu .apex-menu__link {
       font-size: 1rem;

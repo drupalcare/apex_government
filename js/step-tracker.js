@@ -2,19 +2,8 @@
  * @file
  * APEX Government: service-page steps shown as a step-by-step (feature GV2).
  *
- * Follows the GOV.UK step-by-step navigation pattern
- * (https://design-system.service.gov.uk/patterns/step-by-step-navigation/):
- * each step gets a "Step N of M" label, its detail opens and closes from the
- * step's own button, and one "Show all steps" button opens or closes them all.
- *
- * Hook: a bare <ol> (no class) of two or more steps in the main content of a
- * service page. Each <li> starts with the step's title as inline content and
- * may follow it with block content (the detail), as the service pages write
- * it: <li>Apply<p>Fill in the application ...</p></li>. A list that does not
- * read that way is left exactly as it is.
- *
- * Nothing is saved: no localStorage, no cookies. Without JavaScript the page
- * shows the numbered list as written.
+ * Turns a bare <ol> of two or more steps into a step-by-step with a button per
+ * step and a "Show all steps" button. Without JavaScript the list shows as written.
  */
 
 (function (Drupal, once) {

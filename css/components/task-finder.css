@@ -1,9 +1,6 @@
 /**
  * @file
  * APEX Government: the front-page task finder, layout and type only.
- *
- * Markup: templates/partials/_task-finder.html.twig. Colors are not here:
- * the scheme file sets them (CSS-87, CSS-98).
  */
 
 @layer apex.subtheme {
