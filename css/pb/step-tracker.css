@@ -18,8 +18,9 @@
 
 .paragraphs-bundles .apex-gov-steps__header {
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: auto auto;
   align-items: center;
+  justify-content: start;
   margin: 0;
   padding: 0;
   column-gap: var(--apex-px16);
