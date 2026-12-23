@@ -1,0 +1,11 @@
+/* cspell:ignore vvjf */
+/**
+ * @file
+ * APEX Government: Articles, news and insights.
+ */
+
+/* Two buttons side by side under the opening words. */
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main :is(.hx-pg-article-court-street, .hx-pg-article-how-a-works, .hx-pg-article-leaf-october, .hx-pg-article-neighborhood-open, .hx-pg-article-reading-your-bill) .hx-sc-cards-card-pair .pb-card__image .pb-svg svg[viewBox="0 0 1440 620"] {
+  inset-inline-start: 0;
+  translate: 0 -50%;
+}

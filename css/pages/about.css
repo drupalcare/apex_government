@@ -1,0 +1,10 @@
+/* cspell:ignore vvjf */
+/**
+ * @file
+ * APEX Government: About pages.
+ */
+
+/* The log-in page drops the stacked wrapper spacing. */
+body.hx-pg-about .apex-main .paragraphs-bundles.pb-sl-two-col--facing.pb-sl-two-col--facing .pb-simple__inner .field--name-pb-content-body > p {
+  margin-block: 0;
+}

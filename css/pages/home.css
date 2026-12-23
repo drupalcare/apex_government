@@ -1,0 +1,660 @@
+/* cspell:ignore vvjf */
+/**
+ * @file
+ * APEX Government: The home page.
+ */
+
+/* Section headings take the heading role. */
+.hx-pg-home .hx-sc-features-two-columns-layout .pb-ui-inner h2,
+.hx-pg-home .hx-sc-band-slideshow-ledger .pb-ui-inner h2,
+.hx-pg-home .paragraphs-bundles.hx-sc-prose-simple:not(.hx-sc-footer-block *) .pb-ui-inner h2 {
+  color: var(--r-heading);
+}
+
+/* Office dock height. */
+.hx-pg-home .hx-sc-prose-simple .pb-content__full > h2 {
+  font-weight: 500;
+}
+
+/* The task finder is hidden on the home page, not removed. */
+.hx-pg-home .apex-gov-task-finder {
+  display: none;
+}
+
+/* The page class is repeated and .vvj-pattern added to beat the hand pattern's 0,5,0 margin and gap rules. */
+.hx-pg-home.hx-pg-home .hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern {
+  max-inline-size: none;
+  padding-block: 12px 0;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home.hx-pg-home .hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .flipbox-inner {
+    padding-block-end: 52px;
+  }
+}
+
+@container vvj-region (max-width: 74.99rem) {
+  .hx-pg-home.hx-pg-home .hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .flipbox-inner {
+    gap: 16px;
+    padding-block: 8px;
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .flipbox-item {
+    flex-basis: 100%;
+    height: 124px;
+    margin: 0;
+  }
+}
+
+@container vvj-region (max-width: 38rem) {
+  .hx-pg-home.hx-pg-home .hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .flipbox-item {
+    height: 192px;
+  }
+}
+
+@container vvj-region (max-width: 20rem) {
+  .hx-pg-home.hx-pg-home .hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .flipbox-item {
+    height: 224px;
+  }
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home.hx-pg-home .hx-sc-prose-simple .field--name-pb-content-body > ol {
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    min-inline-size: 0;
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-prose-simple .field--name-pb-content-body > ol > li {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    gap: var(--apex-space-3xs);
+    min-inline-size: 0;
+    margin: 0;
+    padding-block: var(--apex-space-xs) 0;
+    padding-inline: 0 var(--apex-space-s);
+    border-block-start: var(--apex-border-medium) solid var(--r-border);
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-prose-simple .field--name-pb-content-body > ol > li:last-child {
+    padding-inline-end: 0;
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-prose-simple .field--name-pb-content-body > ol > li:first-child {
+    border-block-start-style: dashed;
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-prose-simple .field--name-pb-content-body > ol > li:nth-child(2) {
+    border-block-start-color: var(--r-link);
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-prose-simple .field--name-pb-content-body > ol > li > p {
+    margin: 0;
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-prose-simple:has(.field--name-pb-content-body > ol) {
+    margin-block-end: 56px;
+  }
+}
+
+/* Home, meetings cards: the day block beside the name. */
+.hx-pg-home.hx-pg-home .hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .vvj-media {
+  display: grid;
+  place-items: center;
+  background: var(--r-button-background);
+}
+
+.hx-pg-home .hx-sc-rows-vvjf-hand .gov-day {
+  display: grid;
+  justify-items: center;
+  color: var(--r-button-text);
+  line-height: 1;
+}
+
+.hx-pg-home .hx-sc-rows-vvjf-hand .gov-day span {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.hx-pg-home .hx-sc-rows-vvjf-hand .gov-day b {
+  font-size: 6rem;
+  font-weight: 500;
+}
+
+@media (max-width: 74.99rem) {
+  .hx-pg-home.hx-pg-home .hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .vvj-media {
+    flex-basis: 26%;
+  }
+
+  .hx-pg-home .hx-sc-rows-vvjf-hand .gov-day span {
+    font-size: 1.125rem;
+  }
+
+  .hx-pg-home .hx-sc-rows-vvjf-hand .gov-day b {
+    font-size: 3.25rem;
+  }
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(12) {
+  padding-block-start: 4rem;
+}
+
+.hx-pg-home .hx-sc-features-two-columns-hero-text p a.pb-hero__button[href] {
+  text-decoration-line: none;
+}
+
+/* Beats the shipped strip rule, which is 0,7,0 with :has counted. */
+.hx-pg-home.hx-pg-home .paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip > .pb-ui-inner:has(> .pb-alert--top) {
+  overflow: hidden;
+  margin-block: 24px;
+  margin-inline: 16px;
+  border-radius: 8px;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.pb-alert.pb-sl-alert.pb-sl-alert--strip.hx-sc-callout-alert-strip > .pb-ui-inner:has(> .pb-alert--top) {
+    margin-inline: 32px;
+  }
+}
+
+/* Hero: the drawing fills the height of the card. */
+@media (min-width: 48rem) {
+  .hx-pg-home.hx-pg-home .hx-sc-features-two-columns-hero-text .pb-hero .pb-u-image-full {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-features-two-columns-hero-text .pb-hero .pb-u-image-full .pb-svg--art {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    inset: 0;
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-features-two-columns-hero-text .pb-hero .pb-u-image-full .pb-svg--art svg {
+    flex: none;
+    width: auto;
+    max-width: none;
+    height: 100%;
+    aspect-ratio: 3 / 2;
+  }
+}
+
+/* Hero: the drawing fills the height of the card. */
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-col-right .pb-layout-col__content {
+  gap: 0;
+  padding: 24px;
+  border: 2px solid;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-col-right .paragraphs-bundles.pb-sl-form--panel,
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-col-right .paragraphs-bundles.pb-sl-form--panel > .pb-ui-inner,
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-col-right .pb-simple__inner {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-col-right .pb-content__title {
+  margin: 0 0 8px;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-col-right .field--name-pb-content-body ul {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-col-right .field--name-pb-content-body li {
+  margin: 0;
+  padding-block: 13px;
+  border-block-start: 1px solid var(--r-border);
+}
+
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout .pb-col-right .pb-sl-form--panel {
+  margin-block-start: 12px;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home.hx-pg-home .hx-sc-gallery-carousel-shelf.pb-sl-carousel--shelf {
+    padding-inline: 32px;
+  }
+
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.pb-sl-carousel.hx-sc-gallery-carousel-shelf .pb-carousel__viewport {
+    padding-inline: 0;
+  }
+
+  /* The section already pads 32px, so the heading and cards must not add another 32px each. */
+  body:not(.path-admin) .apex-page .hx-pg-home .paragraphs-bundles.pb-sl-carousel.hx-sc-gallery-carousel-shelf.hx-sc-gallery-carousel-shelf .pb-carousel__viewport,
+  body:not(.path-admin) .apex-page .hx-pg-home .paragraphs-bundles.pb-sl-carousel.hx-sc-gallery-carousel-shelf.hx-sc-gallery-carousel-shelf .pb-carousel__track-inner > h2.pb-content__title {
+    padding-inline: 0;
+    letter-spacing: 0.01em;
+    font-size: clamp(1.625rem, 1.4rem + 0.8vw, 2rem);
+    font-weight: var(--apex-font-medium);
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-gallery-carousel-shelf .pb-carousel__slide {
+    min-width: 25%;
+  }
+
+  .hx-pg-home.hx-pg-home .hx-sc-band-image-background-side-sheet {
+    padding-block: 0;
+  }
+
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.pb-image-background.pb-pattern--image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-svg--background {
+    display: flex;
+    justify-content: center;
+    inset-inline: 32px calc(32px + var(--pb-pattern-sheet));
+  }
+
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.pb-image-background.pb-pattern--image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-svg--background svg {
+    flex: none;
+    width: auto;
+    max-width: none;
+    height: 100%;
+    aspect-ratio: 1000 / 800;
+  }
+
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.pb-image-background.pb-pattern--image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-ui-inner.pb-image-background__inner {
+    margin-inline-end: 32px;
+    padding-block: 56px;
+  }
+
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.pb-tabs.pb-pattern--tabs-dock.hx-sc-band-tabs-dock .pb-tabs__panel > :first-child:is(.pb-image)::after {
+    background: linear-gradient(to right, var(--pb-pattern-dock-ground) 0, var(--pb-pattern-dock-ground) calc(32px + 28rem), transparent calc(32px + 40rem));
+  }
+
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.pb-tabs.pb-pattern--tabs-dock.hx-sc-band-tabs-dock .pb-tabs__panel > :not(:first-child:is(.pb-image)) {
+    width: calc(32px + 27rem);
+    max-width: none;
+    padding-inline: 32px 0;
+  }
+
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.pb-tabs.pb-pattern--tabs-dock.hx-sc-band-tabs-dock .pb-content__full > .pb-content__title:not(.pb-tabs__panel *) {
+    padding-inline: 32px;
+  }
+}
+
+/* Office dock heading: at the gutter. */
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(10) {
+  padding-block-start: 40px;
+}
+
+.apex-page .hx-pg-home .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(12) {
+  padding-block-end: 40px;
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band {
+    margin-inline: 32px;
+    padding-block: 0;
+  }
+
+  .hx-pg-home.hx-pg-home .paragraphs-bundles.pb-pattern--simple-action-band.hx-sc-prose-simple-action-band > .pb-ui-inner.pb-simple__inner {
+    padding-block: 48px;
+    border-radius: 12px;
+  }
+}
+
+/* Office dock heading: at the gutter. */
+.hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout,
+.hx-pg-home.hx-pg-home .hx-sc-gallery-carousel-shelf,
+.hx-pg-home.hx-pg-home .hx-sc-band-slideshow-ledger,
+.hx-pg-home.hx-pg-home .hx-sc-band-image-background-side-sheet,
+.hx-pg-home.hx-pg-home .hx-sc-prose-simple:nth-child(8),
+.hx-pg-home.hx-pg-home .hx-sc-prose-simple:nth-child(10),
+.hx-pg-home.hx-pg-home .hx-sc-band-tabs-dock,
+.hx-pg-home.hx-pg-home .hx-sc-prose-simple-action-band {
+  margin-block-start: 40px;
+}
+
+@media (min-width: 48rem) {
+  .hx-pg-home.hx-pg-home .hx-sc-features-two-columns-layout,
+  .hx-pg-home.hx-pg-home .hx-sc-gallery-carousel-shelf,
+  .hx-pg-home.hx-pg-home .hx-sc-band-slideshow-ledger,
+  .hx-pg-home.hx-pg-home .hx-sc-band-image-background-side-sheet,
+  .hx-pg-home.hx-pg-home .hx-sc-prose-simple:nth-child(8),
+  .hx-pg-home.hx-pg-home .hx-sc-prose-simple:nth-child(10),
+  .hx-pg-home.hx-pg-home .hx-sc-band-tabs-dock,
+  .hx-pg-home.hx-pg-home .hx-sc-prose-simple-action-band {
+    margin-block-start: 56px;
+  }
+}
+
+/* Home: meeting day figures. */
+body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand .vvj-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand .vvj-figure strong {
+  font-size: 6rem;
+  font-weight: 500;
+}
+
+body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand .flipbox-front .vvj-title {
+  font-size: 1.375rem;
+  line-height: 1.2;
+}
+
+body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand .vvj-kicker {
+  letter-spacing: 0;
+  font-size: 1rem;
+}
+
+@media (max-width: 74.99rem) {
+  body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand .vvj-figure {
+    font-size: 1.125rem;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand .vvj-figure strong {
+    font-size: 3.25rem;
+  }
+}
+
+/* Home: meeting day figures. */
+body.hx-pg-home .apex-page .apex-main .hx-sc-band-tabs-dock.hx-sc-band-tabs-dock.hx-sc-band-tabs-dock.hx-sc-band-tabs-dock .pb-tabs__panel > .pb-image svg * {
+  height: revert-layer;
+}
+
+body.hx-pg-home .apex-page .apex-main .hx-sc-band-tabs-dock.hx-sc-band-tabs-dock.hx-sc-band-tabs-dock .pb-tabs__panel h3.pb-content__title {
+  padding-inline: 0;
+}
+
+/* Home: project sheet facts. */
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  margin-block: 12px;
+  border-block-start: 1px solid;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet :is(dt, dd) {
+  margin: 0;
+  padding-block: 8px;
+  padding-inline: 0 32px;
+  border-block-end: 1px solid;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet .field--name-pb-content-body > p:first-child {
+  inline-size: fit-content;
+  margin-block: 6px;
+  padding: 2px 12px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet .field--name-pb-content-body :is(h3, p) {
+  margin-block: 8px;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet .field--name-pb-content-body h3 a {
+  text-decoration: none;
+}
+
+@media (min-width: 62rem) {
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+    margin-inline: 32px;
+    box-shadow: none;
+    min-block-size: 662px;
+    inline-size: auto;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-svg--background {
+    inset-inline: 0 40%;
+    overflow: hidden;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-svg--background svg {
+    inline-size: 100%;
+    block-size: 105%;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-ui-inner.pb-ui-inner {
+    max-inline-size: 40%;
+    margin-inline: auto 0;
+    padding: 40px 54px;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-pattern--slideshow-ledger.hx-sc-band-slideshow-ledger .pb-image__wrapper > .pb-svg {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    block-size: 508px;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-pattern--slideshow-ledger.hx-sc-band-slideshow-ledger .pb-image__wrapper > .pb-svg svg {
+    position: absolute;
+    inset-inline-start: 50%;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+    translate: -50% 0;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .hx-sc-gallery-carousel-shelf.hx-sc-gallery-carousel-shelf.hx-sc-gallery-carousel-shelf .pb-carousel__track-inner {
+    padding-inline: 0;
+  }
+}
+
+/* Home: the news drawing fills its side of the slide. */
+body.hx-pg-home .apex-page .apex-main .hx-sc-prose-simple .field--name-pb-content-body > ol > li > p {
+  font-weight: 400;
+}
+
+body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand ~ .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple,
+body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand .pb-ui-inner {
+  padding-block-start: 0;
+}
+
+body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+  box-shadow: none;
+}
+
+@media (max-width: 61.99rem) {
+  /* Street notice: the controls in a row, the words below them. */
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-sl-alert--strip.hx-sc-callout-alert-strip > .pb-ui-inner.pb-ui-inner {
+    display: flex;
+    flex-direction: column;
+    padding: 4px 12px 12px;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-sl-alert--strip.hx-sc-callout-alert-strip > .pb-ui-inner .pb-alert--top {
+    justify-content: flex-end;
+    padding: 0;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-sl-alert--strip.hx-sc-callout-alert-strip > .pb-ui-inner .pb-alert__state-icon {
+    margin-inline-end: auto;
+  }
+
+  /* Project sheet: the drawing on top, the navy panel under it. */
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet {
+    display: block;
+    inline-size: auto;
+    margin-inline: 16px;
+    padding-block: 0;
+    min-block-size: 0;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-svg--background {
+    position: static;
+    display: block;
+    block-size: auto;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-svg--background svg {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.pb-image-background.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet.hx-sc-band-image-background-side-sheet > .pb-ui-inner.pb-ui-inner {
+    margin: 0;
+    padding: 20px 18px;
+    background: none;
+    min-block-size: 0;
+  }
+
+  /* Dates in a column beside a rule. */
+  body.hx-pg-home .apex-page .apex-main .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li {
+    margin: 0;
+    padding: 0 0 12px 14px;
+    border-inline-start: 2px solid var(--r-border);
+  }
+
+  body.hx-pg-home .apex-page .apex-main .hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li > p {
+    margin-block: 4px 0;
+  }
+
+  /* Meeting cards: the day beside the words. */
+  body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .flipbox-front .vvj-group {
+    flex-direction: row;
+    block-size: 100%;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .flipbox-front .vvj-media {
+    block-size: auto;
+    flex: 0 0 26%;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .flipbox-front .vvj-caption {
+    flex: 1 1 0;
+    align-self: center;
+    block-size: auto;
+    background: none;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand vvjf-flipbox.vvjf.vvj-pattern .flipbox-front .vvj-title {
+    padding-inline-end: 12px;
+  }
+
+  /* Office dock: the drawing fills the top of the panel. */
+  body.hx-pg-home .apex-page .apex-main .hx-sc-band-tabs-dock.hx-sc-band-tabs-dock.hx-sc-band-tabs-dock.hx-sc-band-tabs-dock .pb-tabs__panel > .pb-image .pb-svg {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    block-size: 460px;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .hx-sc-band-tabs-dock.hx-sc-band-tabs-dock.hx-sc-band-tabs-dock.hx-sc-band-tabs-dock .pb-tabs__panel > .pb-image svg {
+    position: absolute;
+    inset-inline-start: 50%;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+    translate: -50% 0;
+  }
+
+  body.hx-pg-home .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+    margin-inline: 16px;
+    padding: 20px 18px;
+    box-shadow: none;
+    inline-size: auto;
+  }
+}
+
+/* Data sets on phones: each cell has its own label, so the header row is for screen readers. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-home .hx-sc-callout-alert-strip.hx-sc-callout-alert-strip .pb-alert--top {
+    padding-block: 0;
+  }
+
+  /* Home: the alerts card packs tighter. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-simple__inner {
+    row-gap: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .apex-field--text-formatted > p:first-child {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-layout-col__content > .paragraph:last-child p {
+    margin-block: 8px 0;
+  }
+
+  /* Home: the news link sits close under the slideshow. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger + .hx-sc-prose-simple {
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger + .hx-sc-prose-simple p {
+    margin-block: 0;
+  }
+
+  /* Home: the meetings band loses its doubled gaps. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-hand) .pb-content__full > p {
+    margin-block: 6px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand + .hx-sc-prose-simple p {
+    margin-block: 16px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .node__content > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band {
+    padding-block: 0;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  /* Home: the alerts card packs tighter. */
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-simple__inner {
+    row-gap: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .apex-field--text-formatted > p:first-child {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-right .pb-layout-col__content > .paragraph:last-child p {
+    margin-block: 8px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger + .hx-sc-prose-simple {
+    padding-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger + .hx-sc-prose-simple p {
+    margin-block: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-rows-vvjf-hand) .pb-content__full > p {
+    margin-block: 6px 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand {
+    padding-block-end: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-home .hx-sc-rows-vvjf-hand.hx-sc-rows-vvjf-hand + .hx-sc-prose-simple p {
+    margin-block: 16px 0;
+  }
+}
+
+/* Full-width bands: the band bleeds past the content column; kept here, not in the colour-only scheme file. */
+.apex-page .hx-pg-home :is(.hx-sc-gallery-carousel-shelf, .hx-sc-rows-vvjf-hand, .hx-sc-prose-simple:nth-child(10), .hx-sc-prose-simple:nth-child(12)) {
+  clip-path: inset(0 -100vmax);
+}

@@ -1,0 +1,61 @@
+/* cspell:ignore vvjf */
+/**
+ * @file
+ * APEX Government: Service and programme pages.
+ */
+
+/* An empty label field prints an empty pill. */
+.apex-page :is(.hx-pg-service-building-permit, .hx-pg-service-birth-certificate, .hx-pg-service-bulky-collection, .hx-pg-service-business-license, .hx-pg-service-dumpster-permit, .hx-pg-service-exemption, .hx-pg-service-order-or-bin, .hx-pg-service-residential-permit, .hx-pg-service-water-plan) .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(2) {
+  padding-block-end: 2.5rem;
+}
+
+@media (min-width: 62rem) {
+  .apex-page .hx-pg-service-pay .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:nth-child(6) {
+    padding-block-start: 8.5rem;
+  }
+
+  .apex-page .hx-pg-service-pay .paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse {
+    padding-block-start: 9rem;
+  }
+}
+
+/* An empty label field prints an empty pill. */
+.apex-page .hx-pg-service-pay.hx-pg-service-pay .paragraphs-bundles.hx-sc-links-link-contents.hx-sc-links-link-contents h2.pb-content__title > .field--name-pb-content-title {
+  font-size: clamp(1rem, 0.9071rem + 0.381vw, 1.25rem);
+}
+
+/* Two buttons side by side under the opening words. */
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-media-row-reverse.hx-sc-features-two-columns-media-row-reverse .pb-col-left p:nth-of-type(2) {
+  padding: 12px 16px;
+  border-inline-start: 5px solid var(--r-border);
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns p {
+  margin: 0;
+  padding: 12px 16px;
+  border-inline-start: 5px solid var(--r-border);
+}
+
+@media (min-width: 62rem) {
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-tabs-image-top.hx-sc-tabs-image-top .field--name-pb-content-body > ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 28px;
+  }
+}
+
+/* Data sets on phones: each cell has its own label, so the header row is for screen readers. */
+@media (max-width: 47.9375rem) {
+  body .apex-page .apex-main .hx-pg-service-pay .hx-sc-rows-vvjr-index.hx-sc-rows-vvjr-index .reveal-inner .reveal-item {
+    block-size: 148px;
+  }
+
+  body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-service-pay :is(.node__content, .apex-ct-sections) > .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-rows-vvjr-index.hx-sc-rows-vvjr-index .reveal-inner .vvj-head {
+    padding-inline-start: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-service-pay .hx-sc-rows-vvjr-index.hx-sc-rows-vvjr-index .reveal-inner .reveal-item > .front-box {
+    align-content: start;
+    padding: 16px;
+  }
+}

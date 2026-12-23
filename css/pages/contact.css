@@ -1,0 +1,73 @@
+/* cspell:ignore vvjf */
+/**
+ * @file
+ * APEX Government: Contact pages.
+ */
+
+/* PB Content result: title left, excerpt right. */
+@media (min-width: 62rem) {
+  .hx-pg-contact.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-two-columns.pb-two-columns--l3-l9 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+}
+
+/* PB Content result: title left, excerpt right. */
+.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .pb-simple__inner {
+  padding: 32px;
+}
+
+.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .field--name-pb-content-body ul,
+.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .apex-field--text-formatted ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-left .apex-field--text-formatted li {
+  margin: 0;
+  padding-block: 8px;
+  border-block-end: 1px solid var(--r-border);
+}
+
+.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .pb-layout-col__content {
+  gap: 0;
+  padding: 24px;
+  border: 2px solid var(--r-heading);
+}
+
+.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .pb-simple__inner {
+  padding: 0;
+}
+
+.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .hx-it-content-contact-form-contact-i3-title h2 {
+  margin: 0 0 14px;
+}
+
+.hx-pg-contact.hx-pg-contact .pb-sl-two-col .pb-col-right .hx-it-content-contact-form-contact-i4 p {
+  margin: 12px 0 0;
+}
+
+@media (max-width: 61.99rem) {
+  .hx-pg-contact.hx-pg-contact main {
+    --apex-text-base: 1.0625rem;
+    --apex-text-lg: clamp(1.0625rem, 0.8741rem + 0.4296vw, 1.25rem);
+    --apex-text-xl: clamp(1.152rem, 1.0304rem + 0.6081vw, 1.5625rem);
+    --apex-text-2xl: clamp(1.3824rem, 1.2133rem + 0.8455vw, 1.9531rem);
+    --apex-text-3xl: clamp(1.6589rem, 1.427rem + 1.1593vw, 2.4414rem);
+    --apex-text-4xl: clamp(1.9907rem, 1.6763rem + 1.572vw, 3.0518rem);
+  }
+}
+
+/* Tables use the whole width. */
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-right :is(.pb-simple__inner, .pb-default__inner) {
+  border: 0;
+}
+
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-contact .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-sticky-aside.hx-sc-features-two-columns-sticky-aside .pb-col-left li > strong:first-child {
+  display: inline;
+}
+
+/* Forms stand in one frame. */
+body:not(.hx-pg-home, .hx-pg-page-sitemap, .hx-pg-error-page) .apex-page .apex-main .hx-pg-contact .hx-sc-tabs-image-side .pb-tabs__panel .pb-image__wrapper {
+  aspect-ratio: 16 / 9;
+}
