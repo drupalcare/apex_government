@@ -49,7 +49,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Government online: report a problem, pay a bill, renew a license, find your trash day, see public meetings and follow work on your street."}'
+      value: '{"description":"APEX Government online: report a problem, pay a bill, renew a license, find your trash day, see public meetings and follow work on your street.","robots":"index, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -66,9 +66,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_alert_body:
             -
               entity:
@@ -85,9 +82,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>8am to 4pm. Use 11th Street instead. <a href="/public-notices">See all street closures</a></p>'
@@ -149,9 +143,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -168,9 +159,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Most people come here to <a href="/services/residential-parking-permit">buy a parking permit</a>, <a href="/services/order-or-replace-a-bin">order a cart</a>, <a href="/services/business-license">renew a business license</a>, <a href="/report-a-problem-311">report a pothole</a>, <a href="/services/building-permit">apply for a building permit</a>, <a href="/services/birth-or-death-certificate">get a birth certificate</a>, <a href="/services/bulky-waste-collection">book a bulky item pickup</a>, or <a href="/pay-apply-and-renew">pay a bill</a>.</p>'
@@ -218,9 +206,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3>Open today</h3><dl><dt>City Hall</dt><dd>8am to 5pm</dd><dt>Permit Center</dt><dd>7:30am to 4:30pm</dd><dt>Utility Payment Center</dt><dd>8am to 5pm</dd></dl><p>Today is Zone B trash day, so put your carts out by 6am.</p><h3>How long things are taking</h3><dl><dt>Building permits</dt><dd>12 business days</dd><dt>Business licenses</dt><dd>3 business days</dd><dt>Records requests</dt><dd>5 business days</dd></dl>'
@@ -303,9 +288,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -322,9 +304,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_title:
                     -
                       value: 'Most used services'
@@ -356,9 +335,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Parking
@@ -386,9 +362,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: 'Water and sewer'
@@ -416,9 +389,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Streets
@@ -446,9 +416,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Business
@@ -476,9 +443,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Building
@@ -506,9 +470,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Records
@@ -536,9 +497,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Bins
@@ -566,9 +524,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Parking
@@ -596,9 +551,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Bins
@@ -626,9 +578,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_link_section_title:
                             -
                               value: Parking
@@ -656,9 +605,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p><a href="/all-services-and-topics-a">All services and topics</a></p>'
@@ -685,9 +631,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Get alerts for the things that affect you.</p><ul><li>Planned work on your street</li><li>Water, trash and road disruptions</li><li>Public notices open for comment</li></ul>'
@@ -719,9 +662,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_webform:
                     -
                       target_id: fw_home
@@ -746,9 +686,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>This is a demo form. It sends and keeps nothing.</p>'
@@ -822,9 +759,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_carousel_body:
             -
               entity:
@@ -841,9 +775,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Find your trash day or book a bulky item pickup.</p>'
@@ -890,9 +821,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Buy a permit, pay a ticket or appeal one.</p>'
@@ -939,9 +867,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Permits, inspections and zoning.</p>'
@@ -988,9 +913,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Start, license or move a business.</p>'
@@ -1037,9 +959,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Pay a bill, report a leak, start or stop service.</p>'
@@ -1086,9 +1005,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Property tax bills and exemptions.</p>'
@@ -1135,9 +1051,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Birth, death and certified copies.</p>'
@@ -1184,9 +1097,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>See <a href="/budget-spending-and-open-data">what we spend</a> and who decides it.</p>'
@@ -1278,9 +1188,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_slideshow_section:
             -
               entity:
@@ -1297,9 +1204,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1316,9 +1220,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-leaves-2522b3'
@@ -1346,9 +1247,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Check your zone map for the week your street is collected.</p><p><a href="/news/leaf-collection-starts-4-october">Read the full story</a></p>'
@@ -1386,9 +1284,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1405,9 +1300,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-watermain-63afcf'
@@ -1435,9 +1327,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Expect one lane each way until November 19.</p><p><a href="/news/court-street-work-begins">Read the full story</a></p>'
@@ -1475,9 +1364,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1494,9 +1380,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-grants-ef3707'
@@ -1524,9 +1407,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>The program closes to new applications on September 30.</p><p><a href="/news/neighborhood-grant-2028-open">Read the full story</a></p>'
@@ -1591,9 +1471,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/news-and-press-releases">All news and press releases</a></p>'
@@ -1619,9 +1496,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_main:
             -
               entity:
@@ -1638,9 +1512,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>In progress, phase 2 of 3</p><h3><a href="/news/court-street-work-begins">Court Street water main replacement</a></h3><dl><dt>Cost</dt><dd>18.4 million dollars</dd><dt>Dates</dt><dd>March 2026 to November 2028</dd></dl><p>We are replacing 3.2 miles of 1938 cast-iron main that broke 14 times in 6 years. Court Street is one lane each way between 6th and 11th until November 19, 2027.</p>'
@@ -1705,9 +1576,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>Court Street, date by date</h2>'
@@ -1733,9 +1601,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<ol><li>March 2026<p>Work starts on 3.2 miles of water main laid in 1938.</p><p>Done</p></li><li>August 16, 2027<p>Crews begin the Court Street section, phase 2 of 3.</p><p>In progress</p></li><li>November 19, 2027<p>Court Street goes back to its normal lanes between 6th and 11th.</p><p>Next</p></li><li>November 2028<p>The whole main is replaced.</p><p>Planned</p></li></ol>'
@@ -1761,9 +1626,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Turn a card over to see how to attend. Every meeting is open to the public.</p>'
@@ -1795,9 +1657,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_views:
             -
               target_id: fw_cards_meetings
@@ -1824,9 +1683,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p><a href="/public-meetings-and-events">All public meetings</a></p>'
@@ -1852,9 +1708,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -1871,9 +1724,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -1890,9 +1740,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-cityhall-83fbb5'
@@ -1920,9 +1767,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Open 8am to 5pm, Monday to Friday, at 200 Civic Center Plaza. Pay property tax and speak to any department.</p><p><a href="/locations/city-hall">Directions and hours</a></p>'
@@ -1963,9 +1807,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -1982,9 +1823,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-permit-c897c5'
@@ -2012,9 +1850,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Open 7:30am to 4:30pm at 415 Water Street. Apply for food, sign, dog and event permits, or book an inspection.</p><p><a href="/locations/permit-center">Directions and hours</a></p>'
@@ -2055,9 +1890,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -2074,9 +1906,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-utility-cb04b1'
@@ -2104,9 +1933,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Open 8am to 5pm, Monday to Friday, at 88 River Road. Pay with cash, check, card or money order, with no fee.</p><p><a href="/locations/utility-payment-center">Directions and hours</a></p>'
@@ -2147,9 +1973,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -2166,9 +1989,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-records-c285e3'
@@ -2196,9 +2016,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Order a certified copy of a record for $12. Requests are taking 5 business days.</p><p><a href="/locations/records-annex">Directions and hours</a></p>'
@@ -2239,9 +2056,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -2258,9 +2072,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-northside-ea74de'
@@ -2288,9 +2099,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Drop off household hazardous waste here on the second Saturday of the month.</p><p><a href="/locations/northside-service-center">Directions and hours</a></p>'
@@ -2355,9 +2163,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Browse all 17 departments and the 10 boards and commissions, or <a href="/help-faq">ask us a question</a>.</p>'
