@@ -40,7 +40,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"Bring what you know about the work to the Permit Center, 415 Water Street. See what to gather and what to ask when you get there."}'
+      value: '{"description":"Bring what you know about the work to the Permit Center, 415 Water Street. See what to gather and what to ask when you get there.","title":"What if something was built without a permit?"}'
   pb_content_type_body:
     -
       entity:
@@ -57,9 +57,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -76,9 +73,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_government:government-building-site-c8a4ac'
@@ -107,9 +101,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Bring what you know about the work to the Permit Center, 415 Water Street. Staff will tell you what to do next.</p><p>Planning to build something new? Read how to get a <a href="/services/building-permit">building permit</a> first.</p>'
@@ -192,9 +183,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>What to do</h2>'
@@ -220,9 +208,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<ol><li>Gather what you know<p>Write down what was built, where, and when you think it was done.</p></li><li>Visit the Permit Center<p>Take your notes, the property address and a photo ID to 415 Water Street.</p></li><li>Ask what is next<p>Staff will tell you what to bring and what to do. Keep a copy of anything you sign.</p></li></ol>'
@@ -248,9 +233,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_title:
             -
               value: 'Related questions'
@@ -279,9 +261,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'How do I appeal a parking ticket?'
@@ -306,9 +285,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Can I pay in installments?'
@@ -333,9 +309,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'Why is my water bill higher than usual?'
@@ -360,9 +333,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_link_section_url:
                     -
                       title: 'What do I do with paint and batteries?'

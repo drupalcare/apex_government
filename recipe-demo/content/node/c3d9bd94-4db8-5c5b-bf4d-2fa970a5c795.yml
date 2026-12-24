@@ -49,7 +49,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"APEX Government online: report a problem, pay a bill, renew a license, find your trash day, see public meetings and follow work on your street.","robots":"index, follow"}'
+      value: '{"description":"APEX Government online: report a problem, pay a bill, renew a license, find your trash day, see public meetings and follow work on your street."}'
   pb_content_type_body:
     -
       entity:
