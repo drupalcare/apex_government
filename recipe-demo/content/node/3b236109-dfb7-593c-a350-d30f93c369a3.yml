@@ -20,7 +20,7 @@ default:
       value: 'About this design'
   created:
     -
-      value: 1797225880
+      value: 1798174614
   promote:
     -
       value: false
@@ -39,7 +39,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"This site is a demo of the APEX Government theme for Drupal. The city is fictional; see what the theme shows and who made it."}'
+      value: '{"description":"This site is a demo of the APEX Government theme for Drupal. The city is fictional; see what the theme shows and who made it.","robots":"noindex, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -56,6 +56,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>You are looking at a demo of APEX Government, a theme for Drupal. The city, its people, prices and results are invented.</p>'
@@ -107,6 +110,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_grid_body:
             -
               entity:
@@ -123,6 +129,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>The site opens on what people come to do: pay, report, apply. News and offices come after.</p>'
@@ -163,6 +172,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Navy, teal and one alert red. The red is kept for what is urgent and for small touches in the drawings.</p>'
@@ -203,6 +215,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Every picture is a small SVG drawn for this site, so it stays sharp on any screen.</p>'
@@ -267,6 +282,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p><strong>Made by Flash Web Center</strong></p><p>APEX Government is <a href="https://www.drupal.org/project/apex_government">free on Drupal.org</a>. <a href="https://flashwebcenter.com/">Flash Web Center</a> builds Drupal sites like this one.</p>'

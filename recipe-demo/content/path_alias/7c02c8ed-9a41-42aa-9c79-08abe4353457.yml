@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 7c02c8ed-9a41-42aa-9c79-08abe4353457
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_alerts
+  alias:
+    -
+      value: /form/fw-alerts
+  status:
+    -
+      value: true

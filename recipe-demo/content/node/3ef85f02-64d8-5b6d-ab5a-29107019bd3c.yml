@@ -20,7 +20,7 @@ default:
       value: 'Bids, contracts and procurement'
   created:
     -
-      value: 1797225880
+      value: 1798174614
   promote:
     -
       value: false
@@ -182,7 +182,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<h2>All bids and contracts, newest first</h2><table><thead><tr><th scope="col">Title</th><th scope="col">Kind</th><th scope="col">Posted</th><th scope="col">Deadline or last day</th></tr></thead><tbody><tr><td>Street signs for Court Street, supply and delivery</td><td>Bid</td><td>August 9, 2027</td><td>September 10, 2027</td></tr><tr><td>Replacement carts for the 2028 collection round</td><td>Bid</td><td>August 4, 2027</td><td>September 3, 2027</td></tr><tr><td>Water main pipe and fittings, Court Street phase 3</td><td>Bid</td><td>July 27, 2027</td><td>September 1, 2027</td></tr><tr><td>Elm Street streetscape design services</td><td>Contract</td><td>July 12, 2027</td><td>Open until filled</td></tr><tr><td>Court Street water main phase 2, award notice</td><td>Award</td><td>June 28, 2027</td><td>Not applicable</td></tr><tr><td>Paper and print services, annual contract</td><td>Contract</td><td>June 14, 2027</td><td>Open until filled</td></tr></tbody></table>'
+              value: '<h2>All bids and contracts, newest first</h2><table><caption>Bids and contracts with dates and deadlines</caption><thead><tr><th scope="col">Title</th><th scope="col">Kind</th><th scope="col">Posted</th><th scope="col">Deadline or last day</th></tr></thead><tbody><tr><td>Street signs for Court Street, supply and delivery</td><td>Bid</td><td>August 9, 2027</td><td>September 10, 2027</td></tr><tr><td>Replacement carts for the 2028 collection round</td><td>Bid</td><td>August 4, 2027</td><td>September 3, 2027</td></tr><tr><td>Water main pipe and fittings, Court Street phase 3</td><td>Bid</td><td>July 27, 2027</td><td>September 1, 2027</td></tr><tr><td>Elm Street streetscape design services</td><td>Contract</td><td>July 12, 2027</td><td>Open until filled</td></tr><tr><td>Court Street water main phase 2, award notice</td><td>Award</td><td>June 28, 2027</td><td>Not applicable</td></tr><tr><td>Paper and print services, annual contract</td><td>Contract</td><td>June 14, 2027</td><td>Open until filled</td></tr></tbody></table>'
               format: fw_full
           pb_display_bg_opacity:
             -

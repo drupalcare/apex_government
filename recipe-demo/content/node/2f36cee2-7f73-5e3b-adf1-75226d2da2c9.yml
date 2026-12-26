@@ -16,10 +16,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'Court Street water main replacement'
+      value: 'Court Street water main replacement (Sample)'
   created:
     -
-      value: 1797225880
+      value: 1798174614
   promote:
     -
       value: false
@@ -59,9 +59,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>We are replacing 3.2 miles of cast-iron main that broke 14 times in 6 years. Court Street stays open, one lane each way.</p>'
@@ -108,9 +105,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<dl><dt>Where</dt><dd>Court Street, between 6th and 11th, then west to 15th</dd><dt>Started</dt><dd>March 2026</dd><dt>Ends</dt><dd>Court Street section: November 19, 2027. The whole main: November 2028</dd><dt>Cost</dt><dd>18.4 million dollars (Sample)</dd><dt>Contact</dt><dd>Public Works, water and sewer team, <a href="/contact-us">through the contact page</a>, or call 311</dd></dl>'
@@ -142,9 +136,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>Date by date</h2>'
@@ -170,9 +161,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<ol><li>March 2026<p>Work starts on 3.2 miles of water main laid in 1938.</p><p>Done</p></li><li>August 16, 2027<p>Crews begin the Court Street section, phase 2 of 3.</p><p>In progress</p></li><li>November 19, 2027<p>Court Street goes back to its normal lanes between 6th and 11th.</p><p>Next</p></li><li>November 2028<p>The whole main is replaced.</p><p>Planned</p></li></ol>'
@@ -198,9 +186,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_tab_section:
             -
               entity:
@@ -217,9 +202,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -236,9 +218,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -255,9 +234,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_government:government-main-before-51a6a9'
@@ -286,9 +262,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>The old main is cast iron. It has rusted from the inside, and each break closes a lane and cuts off the water while a crew digs.</p><ul><li><strong>14 breaks in 6 years</strong></li><li><strong>Iron, 1938</strong></li></ul>'
@@ -377,9 +350,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -396,9 +366,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -415,9 +382,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_government:government-courtstreet-cf94af'
@@ -446,9 +410,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Crews open one block, lay the new pipe beside the old one, test it, move each home across and fill the trench before they open the next.</p><ul><li><strong>One lane open each way</strong></li><li><strong>Phase 2 of 3</strong></li></ul>'
@@ -537,9 +498,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_tab_body:
                     -
                       entity:
@@ -556,9 +514,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -575,9 +530,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_government:government-main-after-a1c310'
@@ -606,9 +558,6 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
-                                  revision_translation_affected:
-                                    -
-                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>The first phase replaced the 1938 cast iron with a new main and a new road surface across the full width of the street.</p><ul><li><strong>All lanes open again</strong></li><li><strong>New road surface</strong></li></ul>'
@@ -721,9 +670,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_accordion_section:
             -
               entity:
@@ -740,9 +686,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -759,9 +702,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>For part of one day, when a home is moved to the new pipe. In phase 1, neighbors filled a jug beforehand for drinking and flushing.</p>'
@@ -790,9 +730,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -809,9 +746,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Not between 6th and 11th while crews are working. Use the side streets, and move your car by 7am if you see a red sign.</p>'
@@ -840,9 +774,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -859,9 +790,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p>Stops on the work side move to the next corner. Look for the sign on the old stop, which points to the new one.</p>'
@@ -890,9 +818,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -909,9 +834,6 @@ default:
                           behavior_settings:
                             -
                               value: {  }
-                          revision_translation_affected:
-                            -
-                              value: true
                           pb_content_body:
                             -
                               value: '<p><a href="/report-a-problem-311">Report it to 311</a> with the house number and a short description.</p>'
@@ -967,9 +889,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Call 311, or write to Public Works with your address and your question.</p>'

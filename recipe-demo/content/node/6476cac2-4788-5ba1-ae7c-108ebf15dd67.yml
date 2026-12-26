@@ -18,7 +18,7 @@ default:
       value: 'Public notices'
   created:
     -
-      value: 1797225880
+      value: 1798174614
   promote:
     -
       value: false
@@ -179,7 +179,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<h2 id="notices">All notices, newest first</h2><table><thead><tr><th scope="col">Title</th><th scope="col">Kind</th><th scope="col">Posted</th><th scope="col">Deadline or last day</th></tr></thead><tbody><tr><td><a href="/meetings/city-council-14-september-2027">2028 Neighborhood Grants: how the program will run</a></td><td>Hearing</td><td>August 20, 2027</td><td>September 14, 2027</td></tr><tr><td><a href="/meetings/historic-preservation-16-september-2027">Design review for a porch at 14 Mill Row</a></td><td>Hearing</td><td>August 19, 2027</td><td>September 16, 2027</td></tr><tr><td><a href="/service-status-and-outages">12th Street closed for the street fair</a></td><td>Closure</td><td>August 16, 2027</td><td>August 28, 2027</td></tr><tr><td><a href="/meetings/planning-commission-9-september-2027">Rezoning of a corner lot at 8th and Elm</a></td><td>Hearing</td><td>August 13, 2027</td><td>September 9, 2027</td></tr><tr><td><a href="/news/court-street-work-begins">Court Street lane closure, 6th to 11th</a></td><td>Closure</td><td>August 3, 2027</td><td>November 19, 2027</td></tr><tr><td><a href="/news/neighborhood-grant-2028-open">2028 Neighborhood Grant Program</a></td><td>Grant</td><td>July 30, 2027</td><td>September 30, 2027</td></tr></tbody></table>'
+              value: '<h2 id="notices">All notices, newest first</h2><table><caption>Public notices with posting dates and deadlines</caption><thead><tr><th scope="col">Title</th><th scope="col">Kind</th><th scope="col">Posted</th><th scope="col">Deadline or last day</th></tr></thead><tbody><tr><td><a href="/meetings/city-council-14-september-2027">2028 Neighborhood Grants: how the program will run</a></td><td>Hearing</td><td>August 20, 2027</td><td>September 14, 2027</td></tr><tr><td><a href="/meetings/historic-preservation-16-september-2027">Design review for a porch at 14 Mill Row</a></td><td>Hearing</td><td>August 19, 2027</td><td>September 16, 2027</td></tr><tr><td><a href="/service-status-and-outages">12th Street closed for the street fair</a></td><td>Closure</td><td>August 16, 2027</td><td>August 28, 2027</td></tr><tr><td><a href="/meetings/planning-commission-9-september-2027">Rezoning of a corner lot at 8th and Elm</a></td><td>Hearing</td><td>August 13, 2027</td><td>September 9, 2027</td></tr><tr><td><a href="/news/court-street-work-begins">Court Street lane closure, 6th to 11th</a></td><td>Closure</td><td>August 3, 2027</td><td>November 19, 2027</td></tr><tr><td><a href="/news/neighborhood-grant-2028-open">2028 Neighborhood Grant Program</a></td><td>Grant</td><td>July 30, 2027</td><td>September 30, 2027</td></tr></tbody></table>'
               format: fw_full
           pb_display_bg_opacity:
             -

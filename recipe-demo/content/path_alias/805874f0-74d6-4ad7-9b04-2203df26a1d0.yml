@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 805874f0-74d6-4ad7-9b04-2203df26a1d0
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_report
+  alias:
+    -
+      value: /form/fw-report
+  status:
+    -
+      value: true

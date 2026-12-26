@@ -25,7 +25,7 @@ default:
       value: 'Police Civilian Review Board, September 2, 2027'
   created:
     -
-      value: 1797225880
+      value: 1798174614
   promote:
     -
       value: false
@@ -80,6 +80,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Residents on the board look at complaints and police policy. The public may listen and speak.</p>'
@@ -132,6 +135,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<dl><dt>When</dt><dd>Thursday, September 2, 2027, 6pm</dd><dt>Where</dt><dd>Meeting Room A, first floor, City Hall, 200 Civic Center Plaza</dd><dt>From home</dt><dd>Open to the public, in person only. Read the packet before you come</dd><dt>To speak</dt><dd>Fill in a speaker card at the door, with your name and the item number</dd><dt>Access</dt><dd>Call 555-0177 about disability access and sign language, or 555-0188 about interpreters</dd></dl>'
@@ -163,6 +169,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_accordion_section:
             -
               entity:
@@ -179,6 +188,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -195,6 +207,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>The clerk calls the roll, and the board approves the minutes of its last meeting.</p>'
@@ -223,6 +238,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -239,6 +257,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Residents speak on anything that is not on the agenda. The chair calls the speaker cards in order.</p>'
@@ -267,6 +288,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -283,6 +307,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>The board reviews the complaints it has received since its last meeting.</p>'
@@ -311,6 +338,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -327,6 +357,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>The board discusses a policy on the agenda and hears from residents.</p>'
@@ -355,6 +388,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -371,6 +407,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Staff explain how a resident can bring a complaint to the board.</p>'
@@ -405,6 +444,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -421,6 +463,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>The chair sets the date of the next meeting.</p>'
@@ -476,6 +521,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Forms, maps, reports and guides are kept in one place.</p>'
@@ -516,6 +564,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_carousel_body:
             -
               entity:
@@ -532,6 +583,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Wednesday, September 1</p><p>Parks, playing fields, pools and trails.</p>'
@@ -572,6 +626,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Thursday, September 9</p><p>What gets built in the city, and where.</p>'
@@ -612,6 +669,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Tuesday, September 14</p><p>Votes on city plans and programs.</p>'
@@ -652,6 +712,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Thursday, September 16</p><p>Old buildings and what happens to them.</p>'

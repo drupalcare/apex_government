@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: ca3f5420-e492-45a4-bf8c-0036f64daebc
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_news/drafts
+  alias:
+    -
+      value: /form/fw-news/drafts
+  status:
+    -
+      value: true

@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 0502220b-e669-4e48-a52d-efeb643454c1
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_records/drafts
+  alias:
+    -
+      value: /form/fw-records/drafts
+  status:
+    -
+      value: true

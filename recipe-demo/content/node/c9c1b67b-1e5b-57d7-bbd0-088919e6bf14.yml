@@ -18,7 +18,7 @@ default:
       value: 'Report a problem (311)'
   created:
     -
-      value: 1797225880
+      value: 1798174614
   promote:
     -
       value: false
@@ -51,6 +51,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>See something broken on a street, a sidewalk or a park? Tell us what it is and where, and we will send a crew.</p>'
@@ -102,6 +105,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Turn a card over to see what to tell us.</p>'
@@ -133,6 +139,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_grid_body:
             -
               entity:
@@ -149,6 +158,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -165,6 +177,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Give the nearest house number and the lane it is in.</p><p><a href="#report">Report it now</a></p>'
@@ -200,6 +215,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-311-pothole-316b87'
@@ -227,6 +245,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>A hole or a crack in the road</p>'
@@ -273,6 +294,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -289,6 +313,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Give the number on the pole, and say if the light is out or flickering.</p><p><a href="#report">Report it now</a></p>'
@@ -324,6 +351,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-311-streetlight-cf5ffc'
@@ -351,6 +381,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Out, flickering or on all day</p>'
@@ -397,6 +430,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -413,6 +449,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Tell us if it is on public or private property, and how big it is.</p><p><a href="#report">Report it now</a></p>'
@@ -448,6 +487,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-311-graffiti-29e4e9'
@@ -475,6 +517,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>On a wall, a sign or a bridge</p>'
@@ -521,6 +566,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -537,6 +585,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Leave the cart at the curb and tell us your street address.</p><p><a href="#report">Report it now</a></p>'
@@ -572,6 +623,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-311-missed-1414f7'
@@ -599,6 +653,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Trash, recycling or yard waste</p>'
@@ -645,6 +702,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -661,6 +721,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Tell us what was left and where. Do not move it yourself.</p><p><a href="#report">Report it now</a></p>'
@@ -696,6 +759,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-311-dumping-19f30f'
@@ -772,6 +838,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -788,6 +857,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Name the two streets at the corner, and say which sign it is.</p><p><a href="#report">Report it now</a></p>'
@@ -823,6 +895,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_government:government-311-sign-076622'
@@ -850,6 +925,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Bent, missing or hard to read</p>'
@@ -911,6 +989,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -927,6 +1008,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_government:government-311-map-d38e89'
@@ -954,6 +1038,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="report">What happens next</h2><ol><li><strong>Sent.</strong> You get a report number.</li><li><strong>Checked.</strong> A crew goes to look at the problem.</li><li><strong>Fixed.</strong> We close the report and email you, if you left an address.</li></ol><p>For an emergency, call <a href="tel:911">911</a>.</p>'
@@ -980,6 +1067,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_title:
                     -
                       value: 'Send us a report'
@@ -1010,6 +1100,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>This is a demo form. It sends and keeps nothing.</p>'
@@ -1083,6 +1176,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>What people report most</h2>'
@@ -1108,6 +1204,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_display_css_classes:
             -
               value: 'pb-sl-widget pb-sl-widget--bars hx-sc-facts-widget-bars'
@@ -1175,6 +1274,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_accordion_section:
             -
               entity:
@@ -1191,6 +1293,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -1207,6 +1312,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>No. You can send a report without your name or your email address. We only use the address to tell you when the problem is fixed.</p>'
@@ -1235,6 +1343,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -1251,6 +1362,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Yes. Call <a href="tel:311">311</a>, or <a href="tel:555-0111">555-0111</a> from outside the county. Interpreters are on 555-0188.</p>'
@@ -1279,6 +1393,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -1295,6 +1412,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Tell us anyway. We pass it to the right team, and they speak to the owner.</p>'
@@ -1323,6 +1443,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_accordion_body:
                     -
                       entity:
@@ -1339,6 +1462,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Send a new report and put the old report number in the description, so the crew can see what was done before.</p>'
@@ -1394,6 +1520,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>For a bill, a permit or a record, our switchboard can find the right office for you.</p>'
