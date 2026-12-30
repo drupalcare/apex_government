@@ -5,9 +5,8 @@
 
 @layer apex.subtheme {
   .hx-sc-main-menu {
-    --apex-menu-toggler-size: calc(var(--apex-px24) + var(--apex-px4));
+    --apex-menu-toggler-size: calc(var(--apex-menu-toggler-icon-size) + 2 * var(--apex-menu-padding-inline));
     --apex-menu-toggler-icon-size: var(--apex-px16);
-    --apex-menu-padding-inline: 0;
     --apex-menu-padding-block: 0;
   }
 
@@ -50,6 +49,15 @@
   @media (max-width: 61.99rem) {
     .hx-sc-main-menu .apex-menu__link {
       min-block-size: calc(var(--apex-px48) - var(--apex-px4));
+    }
+  }
+
+  /* The first and last items stay in line with the page edge; their hover
+     ground reaches past it. */
+  @media (min-width: 62rem) {
+    .hx-sc-main-menu .apex-menu__menubar {
+      column-gap: var(--apex-px8);
+      margin-inline: calc(-1 * var(--apex-menu-padding-inline));
     }
   }
 
