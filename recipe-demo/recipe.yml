@@ -31,6 +31,120 @@ install:
 config:
   strict: true
   actions:
+    block.block.apex_government_page_title:
+      setProperties:
+        visibility:
+          request_path:
+            id: request_path
+            negate: true
+            pages: |-
+              <front>
+              /about-the-agency
+              /about-this-design
+              /all-services-and-topics-a
+              /bids-contracts-and-procurement
+              /budget-spending-and-open-data
+              /careers
+              /contact-us
+              /departments-and-agencies
+              /departments/finance
+              /departments/parks-and-recreation
+              /departments/planning-and-development
+              /departments/public-works
+              /documents/annual-report-in-brief
+              /documents/bin-collection-zone-map
+              /documents/business-license-application
+              /faq/appeal-parking-ticket
+              /faq/built-without-a-permit
+              /faq/paint-and-batteries
+              /faq/pay-in-installments
+              /faq/water-bill-higher
+              /forms-and-documents-library
+              /help-faq
+              /leadership-and-elected-officials
+              /leadership/city-manager
+              /leadership/communications-director
+              /leadership/mayor
+              /locations-and-office-finder
+              /locations/city-hall
+              /locations/northside-service-center
+              /locations/permit-center
+              /locations/records-annex
+              /locations/utility-payment-center
+              /meetings/city-council-14-september-2027
+              /meetings/historic-preservation-16-september-2027
+              /meetings/parks-advisory-1-september-2027
+              /meetings/planning-commission-9-september-2027
+              /meetings/police-civilian-review-2-september-2027
+              /news-and-press-releases
+              /news/court-street-work-begins
+              /news/how-a-rezoning-works
+              /news/leaf-collection-starts-4-october
+              /news/neighborhood-grant-2028-open
+              /news/reading-your-property-tax-bill
+              /pay-apply-and-renew
+              /projects-and-initiatives
+              /projects/12th-street-resurfacing
+              /projects/court-street-water-main
+              /projects/elm-street-streetscape
+              /public-meetings-and-events
+              /public-notices
+              /public-records-foia-requests
+              /report-a-problem-311
+              /search
+              /service-status-and-outages
+              /services/birth-or-death-certificate
+              /services/building-permit
+              /services/bulky-waste-collection
+              /services/business-license
+              /services/dumpster-permit
+              /services/homestead-exemption
+              /services/order-or-replace-a-bin
+              /services/residential-parking-permit
+              /services/water-hardship-plan
+              /sitemap
+              /topic-life-event-hub
+              /user/login
+    metatag.metatag_defaults.front:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.title: 'Drupal Government Theme Demo | APEX Government'
+    metatag.metatag_defaults.global:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.description: 'APEX Government: an introduction to the site, its pages and how to get in touch.'
+        tags.og_image: '[site:url]themes/contrib/apex_government/images/social-card.png'
+        tags.twitter_cards_image: '[site:url]themes/contrib/apex_government/images/social-card.png'
+    simple_sitemap.bundle_settings.default.node.apex_announcement:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_article:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_case_study:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_event:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_landing_page:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_location:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_person:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_resource:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_service:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.pb_content:
+      simpleConfigUpdate:
+        index: false
     views.view.apex_vl_announcement:
       setProperties:
         display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Announcement (card layout) on the APEX Government site: browse the full list and open any entry to read it in full.'

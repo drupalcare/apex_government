@@ -138,10 +138,10 @@
       detail.forEach((node) => panel.appendChild(node));
       item.append(panel);
 
-      // The visible Show / Hide word; screen readers hear aria-expanded.
+      // The visible Show / Hide word is part of the button's name, so voice
+      // control finds it (WCAG 2.5.3).
       const state = document.createElement('span');
       state.className = 'apex-gov-steps__state';
-      state.setAttribute('aria-hidden', 'true');
       header.append(state);
       header.type = 'button';
       header.setAttribute('aria-controls', panel.id);

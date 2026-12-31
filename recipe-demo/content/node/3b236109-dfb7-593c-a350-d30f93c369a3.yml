@@ -287,7 +287,7 @@ default:
               value: true
           pb_content_body:
             -
-              value: '<p><strong>Made by Flash Web Center</strong></p><p>APEX Government is <a href="https://www.drupal.org/project/apex_government">free on Drupal.org</a>. <a href="https://flashwebcenter.com/">Flash Web Center</a> builds Drupal sites like this one.</p>'
+              value: '<p><strong>Made by Flash Web Center</strong></p><p>APEX Government is <a href="https://www.drupal.org/project/apex_government">free on Drupal.org</a>. <a href="https://flashwebcenter.com/" rel="nofollow">Flash Web Center</a> builds Drupal sites like this one.</p>'
               format: fw_basic
           pb_display_bg_opacity:
             -
